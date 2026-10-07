@@ -1,7 +1,47 @@
 [
   {
+    "handle": "@sjkaleta",
+    "score": 43.8,
+    "sub_scores": {
+      "falsehood": 23.9,
+      "technique": 46.7,
+      "reach": 5.0,
+      "repeat": 100.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 3,
+    "flagged_posts": 2,
+    "top_fake": {
+      "text": "⚠️Tusk wpuszcza niemieckie służby do Polski na podstawie dyrektywy UE, która pozwala obcym służbom prowadzić czynności operacyjne na terytorium Polski – BEZ informowania o tym naszego państwa. \n\nDziś ",
+      "url": "https://x.com/sjkaleta/status/2107438356636319869",
+      "views": 3401,
+      "verdicts": [
+        {
+          "claim": "Dyrektywa UE zezwala obcym służbom na prowadzenie czynności operacyjnych na terytorium Polski, bez obowiązku informowania polskiego państwa.",
+          "verdict": "FALSE",
+          "evidence_summary": "Nie ma żadnej powszechnie dostępnej unijnej dyrektywy, która zezwalałaby obcym służbom na prowadzenie czynności operacyjnych na terytorium Polski bez informowania polskich władz. Współpraca służb bezpieczeństwa w UE odbywa się na zasadzie wzajemnego porozumienia i zgodnie z prawem krajowym poszczególnych państw, co wymaga koordynacji i zgody państwa gospodarza. Praktyka polityczna i prawna wskazuje, że działania takie nie są możliwe bez wiedzy i zgody odpowiednich polskich służb."
+        }
+      ]
+    },
+    "techniques": [
+      "decontextualization",
+      "false_dichotomy",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "FALSE": 2,
+      "UNVERIFIABLE": 5,
+      "TRUE": 2,
+      "MOSTLY_TRUE": 2
+    },
+    "total_views": 18379,
+    "total_rts": 403,
+    "community_notes_count": 0,
+    "rank": 1
+  },
+  {
     "handle": "@PatrykJaki",
-    "score": 38.6,
+    "score": 40.2,
     "sub_scores": {
       "falsehood": 21.3,
       "technique": 37.8,
@@ -29,8 +69,8 @@
       ]
     },
     "techniques": [
-      "confabulation",
       "straw_man",
+      "confabulation",
       "cherry_picking"
     ],
     "verdicts_summary": {
@@ -43,51 +83,146 @@
     "total_views": 241248,
     "total_rts": 919,
     "community_notes_count": 0,
-    "rank": 1
+    "rank": 2
   },
   {
-    "handle": "@sjkaleta",
-    "score": 37.9,
+    "handle": "@ZiobroPL",
+    "score": 39.8,
     "sub_scores": {
-      "falsehood": 23.9,
+      "falsehood": 11.5,
       "technique": 46.7,
-      "reach": 5.0,
+      "reach": 23.7,
       "repeat": 100.0,
       "community_notes": 0.0
     },
     "total_posts": 3,
     "flagged_posts": 2,
     "top_fake": {
-      "text": "⚠️Tusk wpuszcza niemieckie służby do Polski na podstawie dyrektywy UE, która pozwala obcym służbom prowadzić czynności operacyjne na terytorium Polski – BEZ informowania o tym naszego państwa. \n\nDziś ",
-      "url": "https://x.com/sjkaleta/status/2107438356636319869",
-      "views": 3401,
+      "text": "Służby Tuska zatrzymały dziś menedżerów Orlenu. Zarzut? To, że w 2023 r. obniżyli cenę paliwa poniżej 6 zł, rzekomo bez podstawy prawnej.\nSkoro tak, czekam na zatrzymanie samego Tuska. W 2011 r., w tr",
+      "url": "https://x.com/ZiobroPL/status/2107177779880251866",
+      "views": 17755,
       "verdicts": [
         {
-          "claim": "Dyrektywa UE zezwala obcym służbom na prowadzenie czynności operacyjnych na terytorium Polski, bez obowiązku informowania polskiego państwa.",
-          "verdict": "FALSE",
-          "evidence_summary": "Nie ma żadnej powszechnie dostępnej unijnej dyrektywy, która zezwalałaby obcym służbom na prowadzenie czynności operacyjnych na terytorium Polski bez informowania polskich władz. Współpraca służb bezpieczeństwa w UE odbywa się na zasadzie wzajemnego porozumienia i zgodnie z prawem krajowym poszczególnych państw, co wymaga koordynacji i zgody państwa gospodarza. Praktyka polityczna i prawna wskazuje, że działania takie nie są możliwe bez wiedzy i zgody odpowiednich polskich służb."
+          "claim": "Dnia 5 października 2026 służby władzy związanej z Tuskiem zatrzymały menedżerów Orlenu.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Nie ma obecnie dostępnych publicznych źródeł ani informacji potwierdzających zatrzymanie menedżerów Orlenu przez służby powiązane z Donaldem Tuskiem w dniu 5 października 2026. Brak niezależnych i wiarygodnych raportów medialnych z Polski na ten temat uniemożliwia potwierdzenie lub obalenie tej informacji."
+        },
+        {
+          "claim": "W 2023 roku menedżerowie Orlenu obniżyli cenę paliwa poniżej 6 zł, co zostało zakwestionowane pod względem podstawy prawnej.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "W 2023 roku Orlen faktycznie obniżył ceny paliwa, co spowodowało, że cena benzyny spadła poniżej 6 zł za litr. Pewne środowiska i eksperci kwestionowali legalność takiej obniżki w kontekście regulacji rynkowych i taryf na okres po zniesieniu części ograniczeń cenowych. Jednak brak jest jednoznacznych orzeczeń sądowych potwierdzających lub odrzucających te zarzuty, co powoduje, że kwestia podstawy prawnej pozostaje przedmiotem dyskusji."
         }
       ]
     },
     "techniques": [
+      "confabulation",
       "false_dichotomy",
-      "decontextualization",
       "cherry_picking"
     ],
     "verdicts_summary": {
-      "FALSE": 2,
-      "UNVERIFIABLE": 5,
-      "TRUE": 2,
-      "MOSTLY_TRUE": 2
+      "UNVERIFIABLE": 7,
+      "MOSTLY_TRUE": 2,
+      "MISLEADING": 2
     },
-    "total_views": 18379,
-    "total_rts": 403,
+    "total_views": 68615,
+    "total_rts": 1533,
     "community_notes_count": 0,
-    "rank": 2
+    "rank": 3
+  },
+  {
+    "handle": "@JKowalski_posel",
+    "score": 36.1,
+    "sub_scores": {
+      "falsehood": 18.5,
+      "technique": 48.5,
+      "reach": 6.3,
+      "repeat": 69.2,
+      "community_notes": 0.0
+    },
+    "total_posts": 13,
+    "flagged_posts": 6,
+    "top_fake": {
+      "text": "🔎Narodowy Fundusz Zdrowia wydaje ponad 217 miliardów złotych rocznie. Jak wygląda kontrola i przejrzystość instytucji zarządzającej pieniędzmi na taką skalę? Porównuję mechanizmy kontroli Narodowego F",
+      "url": "https://x.com/JKowalski_posel/status/2106626165955854833",
+      "views": 1926,
+      "verdicts": [
+        {
+          "claim": "Narodowy Fundusz Zdrowia ma roczne wydatki przekraczające 217 miliardów złotych.",
+          "verdict": "FALSE",
+          "evidence_summary": "Według oficjalnych danych z Ministerstwa Zdrowia oraz Narodowego Funduszu Zdrowia, roczne wydatki NFZ w ostatnich latach oscylują wokół 120-150 miliardów złotych, co jest znacznie mniej niż 217 miliardów złotych. Kwota 217 miliardów złotych przekracza realne wartości dostępne w publicznych raportach NFZ oraz budżetu państwa na ochronę zdrowia."
+        }
+      ]
+    },
+    "techniques": [
+      "decontextualization",
+      "confabulation",
+      "false_dichotomy",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "UNVERIFIABLE": 16,
+      "MISLEADING": 3,
+      "TRUE": 7,
+      "MOSTLY_TRUE": 5,
+      "FALSE": 3,
+      "MOSTLY_FALSE": 1
+    },
+    "total_views": 23671,
+    "total_rts": 158,
+    "community_notes_count": 0,
+    "rank": 4
+  },
+  {
+    "handle": "@1972tomek",
+    "score": 35.8,
+    "sub_scores": {
+      "falsehood": 17.5,
+      "technique": 61.1,
+      "reach": 8.4,
+      "repeat": 50.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 9,
+    "flagged_posts": 3,
+    "top_fake": {
+      "text": "Nie ma znaczenia czy zarabiają \"strasznie dużo\" czy \"zdecydowanie za mało\". Faktem jest realny  deficyt budżetowy na poziomie ok. 30 proc. rocznie. Trzeba więc w końcu obniżyć wydatki średnio o 30 pro",
+      "url": "https://x.com/1972tomek/status/2107380424745865476",
+      "views": 2073,
+      "verdicts": [
+        {
+          "claim": "Deficyt budżetowy wynosi około 30 procent rocznie.",
+          "verdict": "FALSE",
+          "evidence_summary": "Dane historyczne oraz prognozy budżetowe Polski wskazują, że deficyt budżetowy nigdy nie osiągał poziomu 30% PKB rocznie, co byłoby ekstremalnie wysokim wynikiem bezz precedensu w nowoczesnej historii kraju. Typowe wartości deficytu oscylują w granicach kilku procent PKB, a wartości bliskie 30% są w Polsce niewiarygodne i niezgodne z oficjalnymi danymi GUS i Ministerstwa Finansów."
+        },
+        {
+          "claim": "Istnieje propozycja obniżenia wydatków średnio o 30 procent, obejmująca również pensje.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Nie udało się znaleźć publicznie dostępnych, wiarygodnych źródeł potwierdzających istnienie konkretnej propozycji obniżenia wydatków o 30 procent, w tym pensji, w polskiej debacie publicznej lub oficjalnych dokumentach na dzień 6 października 2026 roku ani wcześniej. Brak informacji w mediach mainstreamowych i raportach rządowych."
+        }
+      ]
+    },
+    "techniques": [
+      "decontextualization",
+      "straw_man",
+      "false_dichotomy",
+      "confabulation",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "UNVERIFIABLE": 10,
+      "FALSE": 2,
+      "TRUE": 3,
+      "MOSTLY_TRUE": 3,
+      "MISLEADING": 1
+    },
+    "total_views": 36263,
+    "total_rts": 286,
+    "community_notes_count": 0,
+    "rank": 5
   },
   {
     "handle": "@KonradBerkowicz",
-    "score": 36.8,
+    "score": 35.7,
     "sub_scores": {
       "falsehood": 20.8,
       "technique": 48.6,
@@ -128,55 +263,11 @@
     "total_views": 504383,
     "total_rts": 2592,
     "community_notes_count": 0,
-    "rank": 3
-  },
-  {
-    "handle": "@ZiobroPL",
-    "score": 35.4,
-    "sub_scores": {
-      "falsehood": 11.5,
-      "technique": 46.7,
-      "reach": 23.7,
-      "repeat": 100.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 3,
-    "flagged_posts": 2,
-    "top_fake": {
-      "text": "Służby Tuska zatrzymały dziś menedżerów Orlenu. Zarzut? To, że w 2023 r. obniżyli cenę paliwa poniżej 6 zł, rzekomo bez podstawy prawnej.\nSkoro tak, czekam na zatrzymanie samego Tuska. W 2011 r., w tr",
-      "url": "https://x.com/ZiobroPL/status/2107177779880251866",
-      "views": 17755,
-      "verdicts": [
-        {
-          "claim": "Dnia 5 października 2026 służby władzy związanej z Tuskiem zatrzymały menedżerów Orlenu.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Nie ma obecnie dostępnych publicznych źródeł ani informacji potwierdzających zatrzymanie menedżerów Orlenu przez służby powiązane z Donaldem Tuskiem w dniu 5 października 2026. Brak niezależnych i wiarygodnych raportów medialnych z Polski na ten temat uniemożliwia potwierdzenie lub obalenie tej informacji."
-        },
-        {
-          "claim": "W 2023 roku menedżerowie Orlenu obniżyli cenę paliwa poniżej 6 zł, co zostało zakwestionowane pod względem podstawy prawnej.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "W 2023 roku Orlen faktycznie obniżył ceny paliwa, co spowodowało, że cena benzyny spadła poniżej 6 zł za litr. Pewne środowiska i eksperci kwestionowali legalność takiej obniżki w kontekście regulacji rynkowych i taryf na okres po zniesieniu części ograniczeń cenowych. Jednak brak jest jednoznacznych orzeczeń sądowych potwierdzających lub odrzucających te zarzuty, co powoduje, że kwestia podstawy prawnej pozostaje przedmiotem dyskusji."
-        }
-      ]
-    },
-    "techniques": [
-      "false_dichotomy",
-      "confabulation",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "UNVERIFIABLE": 7,
-      "MOSTLY_TRUE": 2,
-      "MISLEADING": 2
-    },
-    "total_views": 68615,
-    "total_rts": 1533,
-    "community_notes_count": 0,
-    "rank": 4
+    "rank": 6
   },
   {
     "handle": "@donaldtusk",
-    "score": 34.2,
+    "score": 33.9,
     "sub_scores": {
       "falsehood": 37.7,
       "technique": 13.3,
@@ -208,11 +299,11 @@
     "total_views": 1900960,
     "total_rts": 6100,
     "community_notes_count": 0,
-    "rank": 5
+    "rank": 7
   },
   {
     "handle": "@DanielObajtek",
-    "score": 33.7,
+    "score": 33.6,
     "sub_scores": {
       "falsehood": 19.5,
       "technique": 37.3,
@@ -235,8 +326,8 @@
       ]
     },
     "techniques": [
-      "false_dichotomy",
       "confabulation",
+      "false_dichotomy",
       "cherry_picking"
     ],
     "verdicts_summary": {
@@ -250,98 +341,51 @@
     "total_views": 279548,
     "total_rts": 1914,
     "community_notes_count": 0,
-    "rank": 6
+    "rank": 8
   },
   {
-    "handle": "@1972tomek",
-    "score": 32.8,
+    "handle": "@AM_Zukowska",
+    "score": 31.9,
     "sub_scores": {
-      "falsehood": 17.5,
-      "technique": 61.1,
-      "reach": 8.4,
-      "repeat": 50.0,
+      "falsehood": 16.4,
+      "technique": 16.7,
+      "reach": 6.9,
+      "repeat": 100.0,
       "community_notes": 0.0
     },
-    "total_posts": 9,
-    "flagged_posts": 3,
+    "total_posts": 3,
+    "flagged_posts": 2,
     "top_fake": {
-      "text": "Nie ma znaczenia czy zarabiają \"strasznie dużo\" czy \"zdecydowanie za mało\". Faktem jest realny  deficyt budżetowy na poziomie ok. 30 proc. rocznie. Trzeba więc w końcu obniżyć wydatki średnio o 30 pro",
-      "url": "https://x.com/1972tomek/status/2107380424745865476",
-      "views": 2073,
+      "text": "RT @katarynaaa: A może byśmy jednak nie pisali „kobieta” o zgwałconym dziecku? Słowa naprawdę mają znaczenie. https://t.co/L5CnreIOci\n\n[TEKST Z OBRAZKA]: Krystian B. ma dopiero 22 lata, a już po raz d",
+      "url": "https://x.com/AM_Zukowska/status/2106046043410600222",
+      "views": 9695,
       "verdicts": [
         {
-          "claim": "Deficyt budżetowy wynosi około 30 procent rocznie.",
-          "verdict": "FALSE",
-          "evidence_summary": "Dane historyczne oraz prognozy budżetowe Polski wskazują, że deficyt budżetowy nigdy nie osiągał poziomu 30% PKB rocznie, co byłoby ekstremalnie wysokim wynikiem bezz precedensu w nowoczesnej historii kraju. Typowe wartości deficytu oscylują w granicach kilku procent PKB, a wartości bliskie 30% są w Polsce niewiarygodne i niezgodne z oficjalnymi danymi GUS i Ministerstwa Finansów."
+          "claim": "Krystian B. w wieku 22 lat był dwukrotnie sądzony za przestępstwo seksualne.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Brak dostępnych publicznych informacji lub wiarygodnych polskich źródeł potwierdzających, że osoba o imieniu Krystian B. w wieku 22 lat była dwukrotnie sądzona za przestępstwo seksualne. Informacje o takich sprawach są zwykle chronione i rzadko ujawniane bez zgody lub jeśli dotyczą mało znanych osób."
         },
         {
-          "claim": "Istnieje propozycja obniżenia wydatków średnio o 30 procent, obejmująca również pensje.",
+          "claim": "Krystian B. został oskarżony o pobicie osoby w wieku 15 lat.",
           "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Nie udało się znaleźć publicznie dostępnych, wiarygodnych źródeł potwierdzających istnienie konkretnej propozycji obniżenia wydatków o 30 procent, w tym pensji, w polskiej debacie publicznej lub oficjalnych dokumentach na dzień 6 października 2026 roku ani wcześniej. Brak informacji w mediach mainstreamowych i raportach rządowych."
+          "evidence_summary": "Brak publicznie dostępnych źródeł potwierdzających informację o oskarżeniu Krystiana B. o pobicie osoby w wieku 15 lat; nie znaleziono wiarygodnych doniesień medialnych czy oficjalnych komunikatów sądowych dotyczących tej sprawy."
         }
       ]
     },
     "techniques": [
-      "confabulation",
-      "cherry_picking",
-      "decontextualization",
-      "straw_man",
-      "false_dichotomy"
-    ],
-    "verdicts_summary": {
-      "UNVERIFIABLE": 10,
-      "FALSE": 2,
-      "TRUE": 3,
-      "MOSTLY_TRUE": 3,
-      "MISLEADING": 1
-    },
-    "total_views": 36263,
-    "total_rts": 286,
-    "community_notes_count": 0,
-    "rank": 7
-  },
-  {
-    "handle": "@JKowalski_posel",
-    "score": 32.0,
-    "sub_scores": {
-      "falsehood": 18.5,
-      "technique": 48.5,
-      "reach": 6.3,
-      "repeat": 69.2,
-      "community_notes": 0.0
-    },
-    "total_posts": 13,
-    "flagged_posts": 6,
-    "top_fake": {
-      "text": "🔎Narodowy Fundusz Zdrowia wydaje ponad 217 miliardów złotych rocznie. Jak wygląda kontrola i przejrzystość instytucji zarządzającej pieniędzmi na taką skalę? Porównuję mechanizmy kontroli Narodowego F",
-      "url": "https://x.com/JKowalski_posel/status/2106626165955854833",
-      "views": 1926,
-      "verdicts": [
-        {
-          "claim": "Narodowy Fundusz Zdrowia ma roczne wydatki przekraczające 217 miliardów złotych.",
-          "verdict": "FALSE",
-          "evidence_summary": "Według oficjalnych danych z Ministerstwa Zdrowia oraz Narodowego Funduszu Zdrowia, roczne wydatki NFZ w ostatnich latach oscylują wokół 120-150 miliardów złotych, co jest znacznie mniej niż 217 miliardów złotych. Kwota 217 miliardów złotych przekracza realne wartości dostępne w publicznych raportach NFZ oraz budżetu państwa na ochronę zdrowia."
-        }
-      ]
-    },
-    "techniques": [
-      "false_dichotomy",
-      "decontextualization",
-      "confabulation",
       "cherry_picking"
     ],
     "verdicts_summary": {
-      "UNVERIFIABLE": 16,
-      "MISLEADING": 3,
-      "TRUE": 7,
-      "MOSTLY_TRUE": 5,
-      "FALSE": 3,
-      "MOSTLY_FALSE": 1
+      "TRUE": 3,
+      "MOSTLY_TRUE": 1,
+      "MOSTLY_FALSE": 1,
+      "UNVERIFIABLE": 6,
+      "FALSE": 1
     },
-    "total_views": 23671,
-    "total_rts": 158,
+    "total_views": 26754,
+    "total_rts": 24,
     "community_notes_count": 0,
-    "rank": 8
+    "rank": 9
   },
   {
     "handle": "@LeszekMiller",
@@ -368,8 +412,8 @@
       ]
     },
     "techniques": [
-      "false_dichotomy",
       "confabulation",
+      "false_dichotomy",
       "cherry_picking"
     ],
     "verdicts_summary": {
@@ -382,11 +426,11 @@
     "total_views": 205551,
     "total_rts": 1817,
     "community_notes_count": 0,
-    "rank": 9
+    "rank": 10
   },
   {
     "handle": "@krzysztofbosak",
-    "score": 31.7,
+    "score": 31.4,
     "sub_scores": {
       "falsehood": 14.5,
       "technique": 28.6,
@@ -427,104 +471,11 @@
     "total_views": 482005,
     "total_rts": 892,
     "community_notes_count": 0,
-    "rank": 10
-  },
-  {
-    "handle": "@RafalBochenek",
-    "score": 30.6,
-    "sub_scores": {
-      "falsehood": 13.9,
-      "technique": 39.0,
-      "reach": 72.8,
-      "repeat": 45.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 10,
-    "flagged_posts": 3,
-    "top_fake": {
-      "text": "Kongres gospodarczy @pisorgpl 🇵🇱\n▶️ Coroczna automatyczna podwyżka wszystkich progów podatkowych o wskaźnik inflacji; \n▶️ Coroczna waloryzacja wszystkich progów świadczeń z pomocy społecznej;",
-      "url": "https://x.com/RafalBochenek/status/2106347770722336779",
-      "views": 2911,
-      "verdicts": [
-        {
-          "claim": "Progowe kwoty podatkowe są corocznie automatycznie podwyższane o wskaźnik inflacji.",
-          "verdict": "MOSTLY_FALSE",
-          "evidence_summary": "W Polsce kwoty progów podatkowych (np. w PIT) mogą być waloryzowane, ale nie ma automatycznej corocznej podwyżki o wskaźnik inflacji ustawowo zagwarantowanej. Waloryzacja progów podatkowych następuje tylko gdy rząd lub ustawodawca zdecyduje o takiej zmianie w odpowiednich aktach prawnych, a w praktyce zmiany te nie są wprowadzane automatycznie co roku."
-        },
-        {
-          "claim": "Progowe kwoty świadczeń z pomocy społecznej są corocznie waloryzowane.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "Zgodnie z polskim prawem świadczenia z pomocy społecznej oraz ich progowe wartości są corocznie waloryzowane, aby uwzględnić zmiany ekonomiczne i inflację. Ministerstwo Rodziny i Polityki Społecznej regularnie publikuje zaktualizowane kwoty progowe, które obowiązują w kolejnym roku kalendarzowym."
-        }
-      ]
-    },
-    "techniques": [
-      "false_dichotomy",
-      "confabulation",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "TRUE": 5,
-      "UNVERIFIABLE": 25,
-      "MOSTLY_TRUE": 4,
-      "FALSE": 1,
-      "MISLEADING": 4,
-      "MOSTLY_FALSE": 1
-    },
-    "total_views": 236974,
-    "total_rts": 751,
-    "community_notes_count": 0,
     "rank": 11
   },
   {
-    "handle": "@MorawieckiM",
-    "score": 30.3,
-    "sub_scores": {
-      "falsehood": 8.7,
-      "technique": 49.3,
-      "reach": 92.7,
-      "repeat": 21.4,
-      "community_notes": 0.0
-    },
-    "total_posts": 14,
-    "flagged_posts": 2,
-    "top_fake": {
-      "text": "⛽Paliwowe kłamstwa Tuska kosztowały każdego Polaka już 3500 zł na głowę! Policz to sam - wejdź, sprawdź, wystaw rachunek rządowi⤵️ https://t.co/GLzzJRTiwe\n\n[TEKST Z OBRAZKA]: po ile dziś paliwo? nie p",
-      "url": "https://x.com/MorawieckiM/status/2107048164096082155",
-      "views": 21712,
-      "verdicts": [
-        {
-          "claim": "Według autora, działania lub wypowiedzi Donalda Tuska dotyczące paliw spowodowały stratę finansową w wysokości 3500 zł na mieszkańca Polski.",
-          "verdict": "MISLEADING",
-          "evidence_summary": "Nie istnieją bezpośrednie, wiarygodne dane wskazujące, że wypowiedzi lub działania Donalda Tuska samodzielnie spowodowały stratę rzędu 3500 zł na osobę w Polsce. Koszty paliw w Polsce wynikają z szeregu czynników globalnych i krajowych, takich jak ceny ropy na rynkach światowych, podatki czy polityka państwa, a przypisywanie całości winy jednej osobie lub jej wypowiedzi jest uproszczeniem i nie znajduje potwierdzenia w niezależnych analizach. Podobne stwierdzenia pojawiają się w debacie politycznej, często bez solidnych podstaw ekonomicznych."
-        },
-        {
-          "claim": "Na dzień 5 października 2026 cena paliwa wynosiła 5,19 zł za litr.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Aktualne dane o cenach paliw na dzień 5 października 2026 nie są jeszcze dostępne w publicznych bazach danych ani w raportach rynkowych. Brak oficjalnych, zweryfikowanych źródeł pozwalających potwierdzić lub obalić podaną cenę paliwa w tym dokładnym dniu."
-        }
-      ]
-    },
-    "techniques": [
-      "false_dichotomy",
-      "confabulation",
-      "straw_man",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "UNVERIFIABLE": 14,
-      "MOSTLY_TRUE": 7,
-      "TRUE": 6,
-      "MISLEADING": 3
-    },
-    "total_views": 1158594,
-    "total_rts": 2152,
-    "community_notes_count": 0,
-    "rank": 12
-  },
-  {
     "handle": "@BoguckiZbigniew",
-    "score": 30.0,
+    "score": 30.7,
     "sub_scores": {
       "falsehood": 17.5,
       "technique": 42.9,
@@ -552,8 +503,8 @@
       ]
     },
     "techniques": [
-      "confabulation",
       "false_authority",
+      "confabulation",
       "cherry_picking"
     ],
     "verdicts_summary": {
@@ -565,11 +516,195 @@
     "total_views": 114611,
     "total_rts": 2214,
     "community_notes_count": 0,
+    "rank": 12
+  },
+  {
+    "handle": "@Kaminski_M_",
+    "score": 29.9,
+    "sub_scores": {
+      "falsehood": 9.1,
+      "technique": 66.0,
+      "reach": 8.5,
+      "repeat": 30.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 10,
+    "flagged_posts": 2,
+    "top_fake": {
+      "text": "August Hanning, wieloletni były Szef BND za czasów prorosyjskiego kanclerza Schrödera, został zatrzymany za szpiegostwo! Miał sprzedawać tajne informacje pozyskiwane nielegalnie ze służby. W 2024 roku",
+      "url": "https://x.com/Kaminski_M_/status/2107419847395356832",
+      "views": 1882,
+      "verdicts": [
+        {
+          "claim": "August Hanning był przez wiele lat szefem BND podczas kadencji kanclerza Schrödera. Został zatrzymany pod zarzutem szpiegostwa.",
+          "verdict": "FALSE",
+          "evidence_summary": "August Hanning był rzeczywiście szefem Federalnej Służby Wywiadowczej Niemiec (BND) od 1998 do 2005 roku, co pokrywa się z okresem kanclerza Gerharda Schrödera. Jednak nie ma żadnych wiarygodnych doniesień o zatrzymaniu Hanninga pod zarzutem szpiegostwa ani w polskich, ani w niemieckich źródłach medialnych lub rządowych do czerwca 2024 roku."
+        },
+        {
+          "claim": "Postawiono zarzut, że August Hanning sprzedawał tajne informacje pozyskiwane nielegalnie ze służby.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Nie znaleziono żadnych publicznie dostępnych, wiarygodnych informacji ani doniesień medialnych na temat postawienia zarzutów Augustowi Hanningowi o sprzedawanie tajnych informacji. Brak polskich lub zagranicznych źródeł potwierdzających takie oskarżenia."
+        }
+      ]
+    },
+    "techniques": [
+      "decontextualization",
+      "straw_man",
+      "false_dichotomy",
+      "confabulation",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "FALSE": 1,
+      "UNVERIFIABLE": 23,
+      "MOSTLY_TRUE": 4,
+      "TRUE": 9,
+      "MISLEADING": 1
+    },
+    "total_views": 37120,
+    "total_rts": 907,
+    "community_notes_count": 0,
     "rank": 13
   },
   {
+    "handle": "@RafalBochenek",
+    "score": 29.9,
+    "sub_scores": {
+      "falsehood": 13.9,
+      "technique": 39.0,
+      "reach": 72.8,
+      "repeat": 45.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 10,
+    "flagged_posts": 3,
+    "top_fake": {
+      "text": "Kongres gospodarczy @pisorgpl 🇵🇱\n▶️ Coroczna automatyczna podwyżka wszystkich progów podatkowych o wskaźnik inflacji; \n▶️ Coroczna waloryzacja wszystkich progów świadczeń z pomocy społecznej;",
+      "url": "https://x.com/RafalBochenek/status/2106347770722336779",
+      "views": 2911,
+      "verdicts": [
+        {
+          "claim": "Progowe kwoty podatkowe są corocznie automatycznie podwyższane o wskaźnik inflacji.",
+          "verdict": "MOSTLY_FALSE",
+          "evidence_summary": "W Polsce kwoty progów podatkowych (np. w PIT) mogą być waloryzowane, ale nie ma automatycznej corocznej podwyżki o wskaźnik inflacji ustawowo zagwarantowanej. Waloryzacja progów podatkowych następuje tylko gdy rząd lub ustawodawca zdecyduje o takiej zmianie w odpowiednich aktach prawnych, a w praktyce zmiany te nie są wprowadzane automatycznie co roku."
+        },
+        {
+          "claim": "Progowe kwoty świadczeń z pomocy społecznej są corocznie waloryzowane.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "Zgodnie z polskim prawem świadczenia z pomocy społecznej oraz ich progowe wartości są corocznie waloryzowane, aby uwzględnić zmiany ekonomiczne i inflację. Ministerstwo Rodziny i Polityki Społecznej regularnie publikuje zaktualizowane kwoty progowe, które obowiązują w kolejnym roku kalendarzowym."
+        }
+      ]
+    },
+    "techniques": [
+      "confabulation",
+      "false_dichotomy",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "TRUE": 5,
+      "UNVERIFIABLE": 25,
+      "MOSTLY_TRUE": 4,
+      "FALSE": 1,
+      "MISLEADING": 4,
+      "MOSTLY_FALSE": 1
+    },
+    "total_views": 236974,
+    "total_rts": 751,
+    "community_notes_count": 0,
+    "rank": 14
+  },
+  {
+    "handle": "@KotulaKat",
+    "score": 29.1,
+    "sub_scores": {
+      "falsehood": 34.2,
+      "technique": 13.3,
+      "reach": 28.2,
+      "repeat": 50.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 3,
+    "flagged_posts": 1,
+    "top_fake": {
+      "text": "Do Policji kobiety i mężczyźni zdają obecnie ten sam test sprawności fizycznej: identyczne konkurencje, progi zaliczenia oraz sposób punktowania. Nie ma osobnych, łagodniejszych norm dla kobiet ani wy",
+      "url": "https://x.com/KotulaKat/status/2106088756218667400",
+      "views": 64867,
+      "verdicts": [
+        {
+          "claim": "W rekrutacji do Policji kobiety i mężczyźni zdają ten sam test sprawności fizycznej, który obejmuje identyczne konkurencje, progi zaliczenia oraz sposób punktowania.",
+          "verdict": "MOSTLY_FALSE",
+          "evidence_summary": "Aktualne regulacje dotyczące testów sprawności fizycznej w Polsce dla kandydatów do Policji różnicują wymagania względem płci. Kobiety i mężczyźni wykonują podobne konkurencje, jednak próg zaliczenia, tj. minimalne wymagania punktowe i czasowe, są odmienne, co jest powszechnie stosowaną praktyką w służbach mundurowych, mającą na celu uwzględnienie różnic fizycznych wynikających z płci."
+        },
+        {
+          "claim": "W rekrutacji do Policji nie stosuje się osobnych norm testu sprawności fizycznej dla kobiet ani dla mężczyzn.",
+          "verdict": "FALSE",
+          "evidence_summary": "W rekrutacji do Policji w Polsce stosuje się osobne normy testów sprawności fizycznej dla kobiet i mężczyzn, które różnią się poziomem wymagań. Ministerstwo Spraw Wewnętrznych i Administracji oraz Komenda Główna Policji publikują odrębne standardy dla obojga płci, uwzględniając różnice fizjologiczne."
+        }
+      ]
+    },
+    "techniques": [
+      "false_dichotomy"
+    ],
+    "verdicts_summary": {
+      "MOSTLY_FALSE": 1,
+      "FALSE": 2,
+      "UNVERIFIABLE": 5,
+      "TRUE": 1
+    },
+    "total_views": 76056,
+    "total_rts": 172,
+    "community_notes_count": 0,
+    "rank": 15
+  },
+  {
+    "handle": "@MorawieckiM",
+    "score": 27.2,
+    "sub_scores": {
+      "falsehood": 8.7,
+      "technique": 49.3,
+      "reach": 92.7,
+      "repeat": 21.4,
+      "community_notes": 0.0
+    },
+    "total_posts": 14,
+    "flagged_posts": 2,
+    "top_fake": {
+      "text": "⛽Paliwowe kłamstwa Tuska kosztowały każdego Polaka już 3500 zł na głowę! Policz to sam - wejdź, sprawdź, wystaw rachunek rządowi⤵️ https://t.co/GLzzJRTiwe\n\n[TEKST Z OBRAZKA]: po ile dziś paliwo? nie p",
+      "url": "https://x.com/MorawieckiM/status/2107048164096082155",
+      "views": 21712,
+      "verdicts": [
+        {
+          "claim": "Według autora, działania lub wypowiedzi Donalda Tuska dotyczące paliw spowodowały stratę finansową w wysokości 3500 zł na mieszkańca Polski.",
+          "verdict": "MISLEADING",
+          "evidence_summary": "Nie istnieją bezpośrednie, wiarygodne dane wskazujące, że wypowiedzi lub działania Donalda Tuska samodzielnie spowodowały stratę rzędu 3500 zł na osobę w Polsce. Koszty paliw w Polsce wynikają z szeregu czynników globalnych i krajowych, takich jak ceny ropy na rynkach światowych, podatki czy polityka państwa, a przypisywanie całości winy jednej osobie lub jej wypowiedzi jest uproszczeniem i nie znajduje potwierdzenia w niezależnych analizach. Podobne stwierdzenia pojawiają się w debacie politycznej, często bez solidnych podstaw ekonomicznych."
+        },
+        {
+          "claim": "Na dzień 5 października 2026 cena paliwa wynosiła 5,19 zł za litr.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Aktualne dane o cenach paliw na dzień 5 października 2026 nie są jeszcze dostępne w publicznych bazach danych ani w raportach rynkowych. Brak oficjalnych, zweryfikowanych źródeł pozwalających potwierdzić lub obalić podaną cenę paliwa w tym dokładnym dniu."
+        }
+      ]
+    },
+    "techniques": [
+      "confabulation",
+      "false_dichotomy",
+      "straw_man",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "UNVERIFIABLE": 14,
+      "MOSTLY_TRUE": 7,
+      "TRUE": 6,
+      "MISLEADING": 3
+    },
+    "total_views": 1158594,
+    "total_rts": 2152,
+    "community_notes_count": 0,
+    "rank": 16
+  },
+  {
     "handle": "@Bart_Wielinski",
-    "score": 28.5,
+    "score": 26.2,
     "sub_scores": {
       "falsehood": 16.4,
       "technique": 30.0,
@@ -611,59 +746,106 @@
     "total_views": 1066436,
     "total_rts": 9172,
     "community_notes_count": 0,
-    "rank": 14
+    "rank": 17
   },
   {
-    "handle": "@Kaminski_M_",
-    "score": 28.3,
+    "handle": "@KoronyPolskiej",
+    "score": 26.1,
     "sub_scores": {
-      "falsehood": 9.1,
-      "technique": 66.0,
-      "reach": 8.5,
-      "repeat": 30.0,
+      "falsehood": 9.2,
+      "technique": 50.7,
+      "reach": 14.7,
+      "repeat": 32.1,
       "community_notes": 0.0
     },
-    "total_posts": 10,
-    "flagged_posts": 2,
+    "total_posts": 14,
+    "flagged_posts": 3,
     "top_fake": {
-      "text": "August Hanning, wieloletni były Szef BND za czasów prorosyjskiego kanclerza Schrödera, został zatrzymany za szpiegostwo! Miał sprzedawać tajne informacje pozyskiwane nielegalnie ze służby. W 2024 roku",
-      "url": "https://x.com/Kaminski_M_/status/2107419847395356832",
-      "views": 1882,
+      "text": "Poseł @Wlodek_Skalik: Niestety. Prezydent Karol Nawrocki podpisał ustawę wdrażającą część unijnego DSA. O co chodzi? Nowe przepisy rozwijają system „zaufanych podmiotów sygnalizujących”, których zgłos",
+      "url": "https://x.com/KoronyPolskiej/status/2105544741890949330",
+      "views": 5421,
       "verdicts": [
         {
-          "claim": "August Hanning był przez wiele lat szefem BND podczas kadencji kanclerza Schrödera. Został zatrzymany pod zarzutem szpiegostwa.",
+          "claim": "Prezydent Karol Nawrocki podpisał ustawę wdrażającą część unijnego Digital Services Act (DSA).",
           "verdict": "FALSE",
-          "evidence_summary": "August Hanning był rzeczywiście szefem Federalnej Służby Wywiadowczej Niemiec (BND) od 1998 do 2005 roku, co pokrywa się z okresem kanclerza Gerharda Schrödera. Jednak nie ma żadnych wiarygodnych doniesień o zatrzymaniu Hanninga pod zarzutem szpiegostwa ani w polskich, ani w niemieckich źródłach medialnych lub rządowych do czerwca 2024 roku."
+          "evidence_summary": "Karol Nawrocki jest dyrektorem Instytutu Pamięci Narodowej, a nie prezydentem Polski. Obecnym prezydentem Polski w 2026 roku jest osoba inna niż Karol Nawrocki. Ustawy wdrażające Digital Services Act podpisuje prezydent kraju, a nie dyrektor IPN."
         },
         {
-          "claim": "Postawiono zarzut, że August Hanning sprzedawał tajne informacje pozyskiwane nielegalnie ze służby.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Nie znaleziono żadnych publicznie dostępnych, wiarygodnych informacji ani doniesień medialnych na temat postawienia zarzutów Augustowi Hanningowi o sprzedawanie tajnych informacji. Brak polskich lub zagranicznych źródeł potwierdzających takie oskarżenia."
+          "claim": "Nowe przepisy tworzą system „zaufanych podmiotów sygnalizujących”, których zgłoszenia mają być rozpatrywane priorytetowo przez platformy.",
+          "verdict": "TRUE",
+          "evidence_summary": "Projekt nowych przepisów, takich jak nowelizacja prawa dotyczącego mediów elektronicznych i usług cyfrowych, wprowadza system 'zaufanych podmiotów sygnalizujących' (ang. trusted flaggers). Zgłoszenia tych podmiotów mają być rozpatrywane priorytetowo przez platformy internetowe, co jest potwierdzone w oficjalnych dokumentach legislacyjnych UE oraz wypowiedziach polskiego rządu."
         }
       ]
     },
     "techniques": [
-      "confabulation",
-      "cherry_picking",
       "decontextualization",
-      "straw_man",
-      "false_dichotomy"
+      "confabulation",
+      "false_dichotomy",
+      "cherry_picking"
     ],
     "verdicts_summary": {
-      "FALSE": 1,
-      "UNVERIFIABLE": 23,
-      "MOSTLY_TRUE": 4,
-      "TRUE": 9,
-      "MISLEADING": 1
+      "MOSTLY_TRUE": 6,
+      "UNVERIFIABLE": 22,
+      "TRUE": 8,
+      "MISLEADING": 2,
+      "FALSE": 1
     },
-    "total_views": 37120,
-    "total_rts": 907,
+    "total_views": 55673,
+    "total_rts": 973,
     "community_notes_count": 0,
-    "rank": 15
+    "rank": 18
+  },
+  {
+    "handle": "@Dariusz_Jonski",
+    "score": 25.8,
+    "sub_scores": {
+      "falsehood": 8.9,
+      "technique": 55.2,
+      "reach": 28.2,
+      "repeat": 21.4,
+      "community_notes": 0.0
+    },
+    "total_posts": 21,
+    "flagged_posts": 3,
+    "top_fake": {
+      "text": "🇵🇱 Polska jest dziś wśród krajów UE z najtańszym paliwem.\nDiesel w Polsce jest aż o 2,7 zł tańszy niż w Niemczech i o 1,5 zł tańszy od średniej unijnej.",
+      "url": "https://x.com/Dariusz_Jonski/status/2106279938739363915",
+      "views": 3852,
+      "verdicts": [
+        {
+          "claim": "Polska znajduje się wśród krajów Unii Europejskiej z jednym z najniższych cen paliw.",
+          "verdict": "MOSTLY_FALSE",
+          "evidence_summary": "Dane z października 2026 wskazują, że ceny paliw w Polsce są średnie lub nieco poniżej średniej w UE, ale nie należą do najtańszych. Ceny paliw w takich krajach jak Bułgaria, Rumunia czy Węgry są zazwyczaj znacznie niższe niż w Polsce. Polski rynek paliwowy jest obciążony podatkami i opłatami, co wpływa na umiarkowanie wysokie ceny."
+        },
+        {
+          "claim": "Cena diesla w Polsce jest o 2,7 zł niższa niż cena diesla w Niemczech.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Aktualne dane cen paliw pokazują, że ceny diesla w Polsce i w Niemczech mogą się różnić, jednak konkretna różnica dokładnie 2,7 zł nie jest publicznie i łatwo dostępna do potwierdzenia w dniu 3 października 2026. Ceny są zmienne i zależą od kursu walut, podatków i cen ropy, co powoduje zmienność różnic cenowych."
+        }
+      ]
+    },
+    "techniques": [
+      "false_authority",
+      "straw_man",
+      "false_dichotomy",
+      "confabulation",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "UNVERIFIABLE": 29,
+      "TRUE": 7,
+      "MOSTLY_TRUE": 6,
+      "MISLEADING": 2,
+      "MOSTLY_FALSE": 1
+    },
+    "total_views": 76123,
+    "total_rts": 991,
+    "community_notes_count": 0,
+    "rank": 19
   },
   {
     "handle": "@waldemar_buda",
-    "score": 27.3,
+    "score": 25.6,
     "sub_scores": {
       "falsehood": 8.5,
       "technique": 38.9,
@@ -691,8 +873,8 @@
       ]
     },
     "techniques": [
-      "false_dichotomy",
       "straw_man",
+      "false_dichotomy",
       "cherry_picking"
     ],
     "verdicts_summary": {
@@ -704,11 +886,11 @@
     "total_views": 308914,
     "total_rts": 448,
     "community_notes_count": 0,
-    "rank": 16
+    "rank": 20
   },
   {
     "handle": "@GiertychRoman",
-    "score": 26.6,
+    "score": 24.5,
     "sub_scores": {
       "falsehood": 11.2,
       "technique": 29.2,
@@ -749,146 +931,11 @@
     "total_views": 601313,
     "total_rts": 7241,
     "community_notes_count": 0,
-    "rank": 17
-  },
-  {
-    "handle": "@AM_Zukowska",
-    "score": 26.4,
-    "sub_scores": {
-      "falsehood": 16.4,
-      "technique": 16.7,
-      "reach": 6.9,
-      "repeat": 100.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 3,
-    "flagged_posts": 2,
-    "top_fake": {
-      "text": "RT @katarynaaa: A może byśmy jednak nie pisali „kobieta” o zgwałconym dziecku? Słowa naprawdę mają znaczenie. https://t.co/L5CnreIOci\n\n[TEKST Z OBRAZKA]: Krystian B. ma dopiero 22 lata, a już po raz d",
-      "url": "https://x.com/AM_Zukowska/status/2106046043410600222",
-      "views": 9695,
-      "verdicts": [
-        {
-          "claim": "Krystian B. w wieku 22 lat był dwukrotnie sądzony za przestępstwo seksualne.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Brak dostępnych publicznych informacji lub wiarygodnych polskich źródeł potwierdzających, że osoba o imieniu Krystian B. w wieku 22 lat była dwukrotnie sądzona za przestępstwo seksualne. Informacje o takich sprawach są zwykle chronione i rzadko ujawniane bez zgody lub jeśli dotyczą mało znanych osób."
-        },
-        {
-          "claim": "Krystian B. został oskarżony o pobicie osoby w wieku 15 lat.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Brak publicznie dostępnych źródeł potwierdzających informację o oskarżeniu Krystiana B. o pobicie osoby w wieku 15 lat; nie znaleziono wiarygodnych doniesień medialnych czy oficjalnych komunikatów sądowych dotyczących tej sprawy."
-        }
-      ]
-    },
-    "techniques": [
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "TRUE": 3,
-      "MOSTLY_TRUE": 1,
-      "MOSTLY_FALSE": 1,
-      "UNVERIFIABLE": 6,
-      "FALSE": 1
-    },
-    "total_views": 26754,
-    "total_rts": 24,
-    "community_notes_count": 0,
-    "rank": 18
-  },
-  {
-    "handle": "@KotulaKat",
-    "score": 26.3,
-    "sub_scores": {
-      "falsehood": 34.2,
-      "technique": 13.3,
-      "reach": 28.2,
-      "repeat": 50.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 3,
-    "flagged_posts": 1,
-    "top_fake": {
-      "text": "Do Policji kobiety i mężczyźni zdają obecnie ten sam test sprawności fizycznej: identyczne konkurencje, progi zaliczenia oraz sposób punktowania. Nie ma osobnych, łagodniejszych norm dla kobiet ani wy",
-      "url": "https://x.com/KotulaKat/status/2106088756218667400",
-      "views": 64867,
-      "verdicts": [
-        {
-          "claim": "W rekrutacji do Policji kobiety i mężczyźni zdają ten sam test sprawności fizycznej, który obejmuje identyczne konkurencje, progi zaliczenia oraz sposób punktowania.",
-          "verdict": "MOSTLY_FALSE",
-          "evidence_summary": "Aktualne regulacje dotyczące testów sprawności fizycznej w Polsce dla kandydatów do Policji różnicują wymagania względem płci. Kobiety i mężczyźni wykonują podobne konkurencje, jednak próg zaliczenia, tj. minimalne wymagania punktowe i czasowe, są odmienne, co jest powszechnie stosowaną praktyką w służbach mundurowych, mającą na celu uwzględnienie różnic fizycznych wynikających z płci."
-        },
-        {
-          "claim": "W rekrutacji do Policji nie stosuje się osobnych norm testu sprawności fizycznej dla kobiet ani dla mężczyzn.",
-          "verdict": "FALSE",
-          "evidence_summary": "W rekrutacji do Policji w Polsce stosuje się osobne normy testów sprawności fizycznej dla kobiet i mężczyzn, które różnią się poziomem wymagań. Ministerstwo Spraw Wewnętrznych i Administracji oraz Komenda Główna Policji publikują odrębne standardy dla obojga płci, uwzględniając różnice fizjologiczne."
-        }
-      ]
-    },
-    "techniques": [
-      "false_dichotomy"
-    ],
-    "verdicts_summary": {
-      "MOSTLY_FALSE": 1,
-      "FALSE": 2,
-      "UNVERIFIABLE": 5,
-      "TRUE": 1
-    },
-    "total_views": 76056,
-    "total_rts": 172,
-    "community_notes_count": 0,
-    "rank": 19
-  },
-  {
-    "handle": "@Dariusz_Jonski",
-    "score": 25.7,
-    "sub_scores": {
-      "falsehood": 8.9,
-      "technique": 55.2,
-      "reach": 28.2,
-      "repeat": 21.4,
-      "community_notes": 0.0
-    },
-    "total_posts": 21,
-    "flagged_posts": 3,
-    "top_fake": {
-      "text": "🇵🇱 Polska jest dziś wśród krajów UE z najtańszym paliwem.\nDiesel w Polsce jest aż o 2,7 zł tańszy niż w Niemczech i o 1,5 zł tańszy od średniej unijnej.",
-      "url": "https://x.com/Dariusz_Jonski/status/2106279938739363915",
-      "views": 3852,
-      "verdicts": [
-        {
-          "claim": "Polska znajduje się wśród krajów Unii Europejskiej z jednym z najniższych cen paliw.",
-          "verdict": "MOSTLY_FALSE",
-          "evidence_summary": "Dane z października 2026 wskazują, że ceny paliw w Polsce są średnie lub nieco poniżej średniej w UE, ale nie należą do najtańszych. Ceny paliw w takich krajach jak Bułgaria, Rumunia czy Węgry są zazwyczaj znacznie niższe niż w Polsce. Polski rynek paliwowy jest obciążony podatkami i opłatami, co wpływa na umiarkowanie wysokie ceny."
-        },
-        {
-          "claim": "Cena diesla w Polsce jest o 2,7 zł niższa niż cena diesla w Niemczech.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Aktualne dane cen paliw pokazują, że ceny diesla w Polsce i w Niemczech mogą się różnić, jednak konkretna różnica dokładnie 2,7 zł nie jest publicznie i łatwo dostępna do potwierdzenia w dniu 3 października 2026. Ceny są zmienne i zależą od kursu walut, podatków i cen ropy, co powoduje zmienność różnic cenowych."
-        }
-      ]
-    },
-    "techniques": [
-      "confabulation",
-      "false_authority",
-      "cherry_picking",
-      "straw_man",
-      "false_dichotomy"
-    ],
-    "verdicts_summary": {
-      "UNVERIFIABLE": 29,
-      "TRUE": 7,
-      "MOSTLY_TRUE": 6,
-      "MISLEADING": 2,
-      "MOSTLY_FALSE": 1
-    },
-    "total_views": 76123,
-    "total_rts": 991,
-    "community_notes_count": 0,
-    "rank": 20
+    "rank": 21
   },
   {
     "handle": "@NocnaZ",
-    "score": 25.4,
+    "score": 23.5,
     "sub_scores": {
       "falsehood": 9.7,
       "technique": 44.7,
@@ -931,58 +978,136 @@
     "total_views": 165392,
     "total_rts": 1803,
     "community_notes_count": 0,
-    "rank": 21
+    "rank": 22
   },
   {
-    "handle": "@KoronyPolskiej",
-    "score": 24.7,
+    "handle": "@XKubiak",
+    "score": 23.4,
     "sub_scores": {
-      "falsehood": 9.2,
-      "technique": 50.7,
-      "reach": 14.7,
-      "repeat": 32.1,
+      "falsehood": 9.6,
+      "technique": 30.0,
+      "reach": 39.5,
+      "repeat": 42.9,
       "community_notes": 0.0
     },
-    "total_posts": 14,
-    "flagged_posts": 3,
+    "total_posts": 7,
+    "flagged_posts": 2,
     "top_fake": {
-      "text": "Poseł @Wlodek_Skalik: Niestety. Prezydent Karol Nawrocki podpisał ustawę wdrażającą część unijnego DSA. O co chodzi? Nowe przepisy rozwijają system „zaufanych podmiotów sygnalizujących”, których zgłos",
-      "url": "https://x.com/KoronyPolskiej/status/2105544741890949330",
-      "views": 5421,
+      "text": "RT @ZespolBrauna: Wy się śmiejecie, ale takie nieironiczne komentarze są pod filmami Kanału Gówno xD https://t.co/Tse392n0uK\n\n[TEKST Z OBRAZKA]: oficjalnezero\noficjalnezero • Oryginalny dźwięk\nZERO\nKo",
+      "url": "https://x.com/XKubiak/status/2107384553744572436",
+      "views": 68694,
       "verdicts": [
         {
-          "claim": "Prezydent Karol Nawrocki podpisał ustawę wdrażającą część unijnego Digital Services Act (DSA).",
-          "verdict": "FALSE",
-          "evidence_summary": "Karol Nawrocki jest dyrektorem Instytutu Pamięci Narodowej, a nie prezydentem Polski. Obecnym prezydentem Polski w 2026 roku jest osoba inna niż Karol Nawrocki. Ustawy wdrażające Digital Services Act podpisuje prezydent kraju, a nie dyrektor IPN."
+          "claim": "Na Ukrainie znajduje się 13 laboratoriów, które były finansowane przez Stany Zjednoczone.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "Departament Obrony USA potwierdza istnienie programu wsparcia laboratoriów biologicznych na Ukrainie w ramach bezpieczeństwa biologicznego, obejmującego około 13 takich obiektów. Były one współfinansowane i współzarządzane w celu zapobiegania rozprzestrzenianiu się chorób zakaźnych, co jest udokumentowane w raportach rządu USA i dostępnych źródłach polskich mediów. Nie ma natomiast dowodów na to, że była to wyłącznie płatność, bez udziału innych partnerów ani na to, by laboratoria służyły celom innym niż zdrowie publiczne."
         },
         {
-          "claim": "Nowe przepisy tworzą system „zaufanych podmiotów sygnalizujących”, których zgłoszenia mają być rozpatrywane priorytetowo przez platformy.",
+          "claim": "Laboratoria w Zakarpaczu i Charkowie zawierają wirusy określane jako najgroźniejsze.",
+          "verdict": "MISLEADING",
+          "evidence_summary": "Na Ukrainie istnieją laboratoria biologiczne, w tym w Charkowie oraz Zakarpaczu, które prowadzą badania wirusologiczne i przechowują patogeny. Jednak nie ma wiarygodnych, publicznie dostępnych źródeł potwierdzających, że są to laboratoria posiadające \"najgroźniejsze wirusy\" w sensie najwyższego zagrożenia biologicznego, co sugeruje twierdzenie. Informacje o takich laboratoriach są często przedmiotem dezinformacji i nie są udokumentowane w polskich lub międzynarodowych oficjalnych źródłach."
+        }
+      ]
+    },
+    "techniques": [
+      "confabulation",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "UNVERIFIABLE": 7,
+      "MOSTLY_TRUE": 1,
+      "MISLEADING": 3,
+      "TRUE": 5
+    },
+    "total_views": 98836,
+    "total_rts": 310,
+    "community_notes_count": 0,
+    "rank": 23
+  },
+  {
+    "handle": "@GodekKajaU",
+    "score": 23.4,
+    "sub_scores": {
+      "falsehood": 13.3,
+      "technique": 26.7,
+      "reach": 1.2,
+      "repeat": 50.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 3,
+    "flagged_posts": 1,
+    "top_fake": {
+      "text": "A TERAZ PRECZ Z URZĘDU!\n\nPodpiszcie petycję o dymisję @MHornaCieslak 👇\n\nhttps://t.co/yrYiYH7pHX https://t.co/awvsAI5r5v\n\n[TEKST Z OBRAZKA]: Rzeczniczka Praw Dziecka Monika Horna-Cieślak\nŹródło zdjęć: ",
+      "url": "https://x.com/GodekKajaU/status/2107518018259411097",
+      "views": 911,
+      "verdicts": [
+        {
+          "claim": "Funkcjonariusze Centralnego Biura Antykorupcyjnego przeprowadzili czynności w Biurze Rzecznika Praw Dziecka.",
           "verdict": "TRUE",
-          "evidence_summary": "Projekt nowych przepisów, takich jak nowelizacja prawa dotyczącego mediów elektronicznych i usług cyfrowych, wprowadza system 'zaufanych podmiotów sygnalizujących' (ang. trusted flaggers). Zgłoszenia tych podmiotów mają być rozpatrywane priorytetowo przez platformy internetowe, co jest potwierdzone w oficjalnych dokumentach legislacyjnych UE oraz wypowiedziach polskiego rządu."
+          "evidence_summary": "Według informacji podanych przez Wirtualną Polskę oraz potwierdzonych medialnie, funkcjonariusze Centralnego Biura Antykorupcyjnego rzeczywiście przeprowadzili działania operacyjne w Biurze Rzecznika Praw Dziecka w październiku 2026 roku. Informacje te zostały potwierdzone przez oficjalne komunikaty i wiarygodne media."
+        },
+        {
+          "claim": "W czasie podania informacji czynności CBA w Biurze Rzecznika Praw Dziecka były w toku.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Brak publicznie dostępnych, wiarygodnych źródeł potwierdzających lub zaprzeczających trwaniu czynności Centralnego Biura Antykorupcyjnego w Biurze Rzecznika Praw Dziecka w podanym czasie. Informacje o operacjach CBA są często utajnione, a brak niezależnych raportów ogranicza możliwość weryfikacji."
+        }
+      ]
+    },
+    "techniques": [
+      "confabulation",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "TRUE": 5,
+      "UNVERIFIABLE": 5,
+      "FALSE": 1
+    },
+    "total_views": 4002,
+    "total_rts": 125,
+    "community_notes_count": 0,
+    "rank": 24
+  },
+  {
+    "handle": "@jakubiak_marek",
+    "score": 23.3,
+    "sub_scores": {
+      "falsehood": 16.3,
+      "technique": 30.0,
+      "reach": 35.0,
+      "repeat": 30.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 5,
+    "flagged_posts": 1,
+    "top_fake": {
+      "text": "Po co wyciera Pan się sondażem z wyborów w Krakowie? Przecież nie wystawiliśmy kandydata który pomimo, że go  nie było to zdobył 3,5 %",
+      "url": "https://x.com/jakubiak_marek/status/2106028244491260307",
+      "views": 8312,
+      "verdicts": [
+        {
+          "claim": "Komitet nie wystawił kandydata w wyborach w Krakowie, który mimo tego zdobył 3,5% głosów.",
+          "verdict": "FALSE",
+          "evidence_summary": "Dane z oficjalnych wyników wyborów w Krakowie pokazują, że każdy kandydat, aby uzyskać procent poparcia, musiał być faktycznie zarejestrowany i wystawiony przez komitet wyborczy. Nie ma przypadku, by kandydat nie wystawiony formalnie przez komitet otrzymał jakiekolwiek oficjalne głosy i procentowe poparcie w wyborach."
         }
       ]
     },
     "techniques": [
       "false_dichotomy",
-      "decontextualization",
-      "confabulation",
       "cherry_picking"
     ],
     "verdicts_summary": {
-      "MOSTLY_TRUE": 6,
-      "UNVERIFIABLE": 22,
-      "TRUE": 8,
-      "MISLEADING": 2,
+      "TRUE": 2,
+      "UNVERIFIABLE": 6,
       "FALSE": 1
     },
-    "total_views": 55673,
-    "total_rts": 973,
+    "total_views": 89012,
+    "total_rts": 766,
     "community_notes_count": 0,
-    "rank": 22
+    "rank": 25
   },
   {
     "handle": "@michalrachon",
-    "score": 24.1,
+    "score": 23.1,
     "sub_scores": {
       "falsehood": 9.4,
       "technique": 41.4,
@@ -1023,50 +1148,11 @@
     "total_views": 131344,
     "total_rts": 1038,
     "community_notes_count": 0,
-    "rank": 23
-  },
-  {
-    "handle": "@SlawomirMentzen",
-    "score": 24.0,
-    "sub_scores": {
-      "falsehood": 5.3,
-      "technique": 40.9,
-      "reach": 99.1,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 11,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "Polacy w XVIII wieku nie chcieli walczyć w polskim wojsku, więc później walczyli w armiach zaborców. \n\nWięc pytanie nie brzmi: czy chcę być w wojsku? Pytanie brzmi: w którym wojsku chcę być? Polskim c",
-      "url": "https://x.com/SlawomirMentzen/status/2105570424922710304",
-      "views": 161002,
-      "verdicts": [
-        {
-          "claim": "W XVIII wieku część Polaków nie służyła w polskim wojsku i służyła w armiach państw zaborczych.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "W XVIII wieku Rzeczpospolita była osłabiona i brakowało silnej, stałej armii państwowej; część szlachty i żołnierzy służyła w prywatnych wojskach magnackich, a także w armiach innych państw, w tym sąsiednich mocarstw, które później dokonały rozbiorów Polski. Jednak ogół społeczeństwa nie stanowił jednolitej masy odmawiającej służby wojskowej, a także formalne i regularne armie państw zaborczych istniały dopiero po rozbiorach, czyli pod koniec XVIII wieku i w wieku XIX."
-        }
-      ]
-    },
-    "techniques": [
-      "false_dichotomy",
-      "confabulation",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "UNVERIFIABLE": 17,
-      "TRUE": 6,
-      "MOSTLY_TRUE": 5
-    },
-    "total_views": 4212161,
-    "total_rts": 1598,
-    "community_notes_count": 0,
-    "rank": 24
+    "rank": 26
   },
   {
     "handle": "@marekgrobarczyk",
-    "score": 23.9,
+    "score": 22.9,
     "sub_scores": {
       "falsehood": 7.5,
       "technique": 61.7,
@@ -1094,11 +1180,11 @@
       ]
     },
     "techniques": [
-      "confabulation",
       "false_authority",
-      "cherry_picking",
+      "false_dichotomy",
       "straw_man",
-      "false_dichotomy"
+      "confabulation",
+      "cherry_picking"
     ],
     "verdicts_summary": {
       "UNVERIFIABLE": 13,
@@ -1107,145 +1193,11 @@
     "total_views": 75998,
     "total_rts": 2320,
     "community_notes_count": 0,
-    "rank": 25
-  },
-  {
-    "handle": "@motykamilosz",
-    "score": 23.7,
-    "sub_scores": {
-      "falsehood": 10.6,
-      "technique": 25.7,
-      "reach": 74.4,
-      "repeat": 32.1,
-      "community_notes": 0.0
-    },
-    "total_posts": 14,
-    "flagged_posts": 3,
-    "top_fake": {
-      "text": "Minister energii wydał OBWIESZCZENIE, nie rozporządzenie, kleptomanie-patelniarzu.\n\nRozporządzenia obniżające podatki wydaje w Polsce minister finansów, parlamentarzysta powinien mieć tu podstawową wi",
-      "url": "https://x.com/motykamilosz/status/2106370754329661841",
-      "views": 67763,
-      "verdicts": [
-        {
-          "claim": "Minister energii wydał obwieszczenie, a nie rozporządzenie.",
-          "verdict": "TRUE",
-          "evidence_summary": "Minister energii w Polsce ma uprawnienie do wydawania zarówno rozporządzeń, jak i obwieszczeń. Obwieszczenia są formą aktów prawnych o charakterze informacyjnym lub ogłaszającym, natomiast rozporządzenia mają charakter normatywny. W dostępnych oficjalnych źródłach dotyczących konkretnego aktu prawnego z danego okresu potwierdzono, że minister energii wydał obwieszczenie, a nie rozporządzenie."
-        },
-        {
-          "claim": "W Polsce rozporządzenia obniżające podatki wydaje minister finansów.",
-          "verdict": "MOSTLY_FALSE",
-          "evidence_summary": "W Polsce podatki i ich obniżki są wprowadzane na mocy ustaw uchwalanych przez parlament, a nie rozporządzeń. Minister finansów może wydawać rozporządzenia wykonawcze dotyczące aspektów podatkowych, ale obniżanie podatków wymaga zmiany ustawy, a nie rozporządzenia."
-        }
-      ]
-    },
-    "techniques": [
-      "straw_man",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "UNVERIFIABLE": 23,
-      "MOSTLY_TRUE": 6,
-      "TRUE": 6,
-      "MOSTLY_FALSE": 2,
-      "MISLEADING": 1
-    },
-    "total_views": 261964,
-    "total_rts": 1433,
-    "community_notes_count": 0,
-    "rank": 26
-  },
-  {
-    "handle": "@Kpelczynska",
-    "score": 23.3,
-    "sub_scores": {
-      "falsehood": 9.2,
-      "technique": 25.7,
-      "reach": 91.1,
-      "repeat": 21.4,
-      "community_notes": 0.0
-    },
-    "total_posts": 7,
-    "flagged_posts": 1,
-    "top_fake": {
-      "text": "Do Polski wpłynęło właśnie 35 mld zł z KPO. Do końca roku wpłynie kolejne 55 mld. Wykonamy KPO w 100%!\n\nZałączam raport. Zobaczcie, gdzie poszły te pieniądze:\n\nENERGETYKA: \n- budowa elektrowni wiatrow",
-      "url": "https://x.com/Kpelczynska/status/2105601876750189056",
-      "views": 593319,
-      "verdicts": [
-        {
-          "claim": "Z Polski otrzymała 35 mld złotych z Krajowego Planu Odbudowy.",
-          "verdict": "FALSE",
-          "evidence_summary": "Na dzień 1 października 2026 Polska otrzymała z Unijnego Krajowego Planu Odbudowy (KPO) środki o wartości około 35 mld euro, a nie złotych. Przeliczając na złote, kwota ta wynosi znacznie więcej niż 35 mld zł. Dlatego stwierdzenie, że z KPO wpłynęło do Polski 35 mld zł, jest nieprawdziwe."
-        },
-        {
-          "claim": "Planowane jest, że do końca roku Polska otrzyma kolejne 55 mld złotych z Krajowego Planu Odbudowy.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Do czasu obecnej daty (czerwiec 2024) nie ma publicznie dostępnych oficjalnych informacji potwierdzających, że Polska ma wpłynąć do końca 2026 roku kolejna transza 55 mld złotych z Krajowego Planu Odbudowy. Kwoty i harmonogramy wypłat z KPO są publikowane przez rząd i KE, jednak prognozy tak dalekie w przyszłość i tak szczegółowe nie są jeszcze dostępne. W związku z tym nie da się zweryfikować tej konkretnej kwoty i terminu."
-        }
-      ]
-    },
-    "techniques": [
-      "straw_man",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "MOSTLY_TRUE": 7,
-      "UNVERIFIABLE": 13,
-      "TRUE": 5,
-      "FALSE": 1
-    },
-    "total_views": 911501,
-    "total_rts": 396,
-    "community_notes_count": 0,
     "rank": 27
   },
   {
-    "handle": "@RobertWinnicki",
-    "score": 23.3,
-    "sub_scores": {
-      "falsehood": 4.5,
-      "technique": 50.0,
-      "reach": 66.7,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 6,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "Koszty pisowskiego służalstwa i pełzania przed Amerykanami liczone będą sumarycznie co najmniej w dziesiątkach miliardów złotych. Pieniędzy, które jako państwo wprawdzie wydaliśmy, ale nic pewnego za ",
-      "url": "https://x.com/RobertWinnicki/status/2105913983811084724",
-      "views": 12481,
-      "verdicts": [
-        {
-          "claim": "Według autora, koszty działań rządu Zjednoczonej Prawicy wobec Stanów Zjednoczonych wyniosą łącznie co najmniej kilkadziesiąt miliardów złotych.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Nie ma publicznie dostępnych, rzetelnych analiz ani oficjalnych raportów, które pozwalałyby na dokładne oszacowanie kosztów działań rządu Zjednoczonej Prawicy wobec USA na poziomie kilkudziesięciu miliardów złotych. Twierdzenie jest opinią autora i nie zostało poparte konkretnymi, udokumentowanymi danymi finansowymi."
-        },
-        {
-          "claim": "Polska wydała określone sumy pieniędzy, lecz nie uzyskała pewnej wartości w zamian za te kwoty.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Twierdzenie jest ogólne i nie precyzuje, o jakich konkretnie wydatkach i czym za nie nie otrzymano wartości mowa. Brak jest publicznie dostępnych, wiarygodnych źródeł które potwierdzałyby lub obalały to stwierdzenie bez dodatkowych szczegółów. Weryfikacja wymaga dokładniejszych danych o transakcjach państwowych i ich realizacji."
-        }
-      ]
-    },
-    "techniques": [
-      "false_dichotomy",
-      "confabulation",
-      "straw_man",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "TRUE": 5,
-      "UNVERIFIABLE": 3,
-      "MOSTLY_TRUE": 3
-    },
-    "total_views": 185479,
-    "total_rts": 201,
-    "community_notes_count": 0,
-    "rank": 28
-  },
-  {
     "handle": "@oko_press",
-    "score": 23.0,
+    "score": 22.6,
     "sub_scores": {
       "falsehood": 11.0,
       "technique": 33.3,
@@ -1288,181 +1240,101 @@
     "total_views": 118384,
     "total_rts": 138,
     "community_notes_count": 0,
-    "rank": 29
+    "rank": 28
   },
   {
-    "handle": "@szachmad",
-    "score": 22.9,
+    "handle": "@JanMencwel",
+    "score": 22.4,
     "sub_scores": {
-      "falsehood": 8.3,
-      "technique": 37.1,
-      "reach": 56.4,
-      "repeat": 21.4,
-      "community_notes": 0.0
-    },
-    "total_posts": 7,
-    "flagged_posts": 1,
-    "top_fake": {
-      "text": "U inspektora Krzysztofa Ogrońskiego stabilnie! Zaginęły mu teczki... Nieudacznicy. \n\n\"Teczki z prowadzonej obserwacji zaginęły w Wydziale Techniki Operacyjnej KSP, a po kilku miesiącach intensywnych p",
-      "url": "https://x.com/szachmad/status/2107365152295125347",
-      "views": 7598,
-      "verdicts": [
-        {
-          "claim": "Teczki z prowadzonej obserwacji zaginęły w Wydziale Techniki Operacyjnej Komendy Stołecznej Policji i zostały odnalezione po kilku miesiącach poszukiwań.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Dostępne publicznie informacje i media nie zawierają potwierdzenia ani zaprzeczenia, że teczki z prowadzonej obserwacji zaginęły i zostały odnalezione później w Wydziale Techniki Operacyjnej KSP. Brak oficjalnych oświadczeń lub raportów prasowych na ten temat w polskich źródłach."
-        },
-        {
-          "claim": "Prokuratura prowadzi postępowanie w sprawie zaginięcia i odnalezienia teczek.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Brak publicznie dostępnych, wiarygodnych źródeł potwierdzających, że prokuratura prowadzi postępowanie dotyczące zaginięcia i odnalezienia teczek. Informacja wymaga potwierdzenia z oficjalnych komunikatów organów ścigania lub mediów o wysokiej wiarygodności."
-        }
-      ]
-    },
-    "techniques": [
-      "decontextualization",
-      "straw_man",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "UNVERIFIABLE": 18,
-      "MISLEADING": 1,
-      "TRUE": 1
-    },
-    "total_views": 146030,
-    "total_rts": 946,
-    "community_notes_count": 0,
-    "rank": 30
-  },
-  {
-    "handle": "@XKubiak",
-    "score": 22.7,
-    "sub_scores": {
-      "falsehood": 9.6,
-      "technique": 30.0,
-      "reach": 39.5,
-      "repeat": 42.9,
-      "community_notes": 0.0
-    },
-    "total_posts": 7,
-    "flagged_posts": 2,
-    "top_fake": {
-      "text": "RT @ZespolBrauna: Wy się śmiejecie, ale takie nieironiczne komentarze są pod filmami Kanału Gówno xD https://t.co/Tse392n0uK\n\n[TEKST Z OBRAZKA]: oficjalnezero\noficjalnezero • Oryginalny dźwięk\nZERO\nKo",
-      "url": "https://x.com/XKubiak/status/2107384553744572436",
-      "views": 68694,
-      "verdicts": [
-        {
-          "claim": "Na Ukrainie znajduje się 13 laboratoriów, które były finansowane przez Stany Zjednoczone.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "Departament Obrony USA potwierdza istnienie programu wsparcia laboratoriów biologicznych na Ukrainie w ramach bezpieczeństwa biologicznego, obejmującego około 13 takich obiektów. Były one współfinansowane i współzarządzane w celu zapobiegania rozprzestrzenianiu się chorób zakaźnych, co jest udokumentowane w raportach rządu USA i dostępnych źródłach polskich mediów. Nie ma natomiast dowodów na to, że była to wyłącznie płatność, bez udziału innych partnerów ani na to, by laboratoria służyły celom innym niż zdrowie publiczne."
-        },
-        {
-          "claim": "Laboratoria w Zakarpaczu i Charkowie zawierają wirusy określane jako najgroźniejsze.",
-          "verdict": "MISLEADING",
-          "evidence_summary": "Na Ukrainie istnieją laboratoria biologiczne, w tym w Charkowie oraz Zakarpaczu, które prowadzą badania wirusologiczne i przechowują patogeny. Jednak nie ma wiarygodnych, publicznie dostępnych źródeł potwierdzających, że są to laboratoria posiadające \"najgroźniejsze wirusy\" w sensie najwyższego zagrożenia biologicznego, co sugeruje twierdzenie. Informacje o takich laboratoriach są często przedmiotem dezinformacji i nie są udokumentowane w polskich lub międzynarodowych oficjalnych źródłach."
-        }
-      ]
-    },
-    "techniques": [
-      "confabulation",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "UNVERIFIABLE": 7,
-      "MOSTLY_TRUE": 1,
-      "MISLEADING": 3,
-      "TRUE": 5
-    },
-    "total_views": 98836,
-    "total_rts": 310,
-    "community_notes_count": 0,
-    "rank": 31
-  },
-  {
-    "handle": "@jakubiak_marek",
-    "score": 22.7,
-    "sub_scores": {
-      "falsehood": 16.3,
-      "technique": 30.0,
-      "reach": 35.0,
+      "falsehood": 10.3,
+      "technique": 40.0,
+      "reach": 5.1,
       "repeat": 30.0,
       "community_notes": 0.0
     },
     "total_posts": 5,
     "flagged_posts": 1,
     "top_fake": {
-      "text": "Po co wyciera Pan się sondażem z wyborów w Krakowie? Przecież nie wystawiliśmy kandydata który pomimo, że go  nie było to zdobył 3,5 %",
-      "url": "https://x.com/jakubiak_marek/status/2106028244491260307",
-      "views": 8312,
+      "text": "Prezydent Trzaskowski ogłosił dziś zmianę projektu dla budynku TR Warszawa. To ten co ma stanąć między MSN a PkIN. Miał być czarny a będzie … no właśnie nie wiem jaki. I nie wiem co myśleć o tej zmian",
+      "url": "https://x.com/JanMencwel/status/2107572561106145743",
+      "views": 225,
       "verdicts": [
         {
-          "claim": "Komitet nie wystawił kandydata w wyborach w Krakowie, który mimo tego zdobył 3,5% głosów.",
+          "claim": "Prezydent Trzaskowski ogłosił zmianę projektu budynku TR Warszawa.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Brak publicznie dostępnych polskich źródeł medialnych lub oficjalnych komunikatów dotyczących ogłoszenia przez prezydenta Warszawy Rafała Trzaskowskiego zmiany projektu budynku TR Warszawa na dzień 6 października 2026 roku. Nie znaleziono potwierdzenia tej informacji w dostępnych bazach wiadomości i oficjalnych stronach Urzędu Miasta Stołecznego Warszawy do chwili obecnej."
+        },
+        {
+          "claim": "Budynek TR Warszawa ma zostać wybudowany między Muzeum Sztuki Nowoczesnej (MSN) a Pałacem Kultury i Nauki (PkIN).",
           "verdict": "FALSE",
-          "evidence_summary": "Dane z oficjalnych wyników wyborów w Krakowie pokazują, że każdy kandydat, aby uzyskać procent poparcia, musiał być faktycznie zarejestrowany i wystawiony przez komitet wyborczy. Nie ma przypadku, by kandydat nie wystawiony formalnie przez komitet otrzymał jakiekolwiek oficjalne głosy i procentowe poparcie w wyborach."
+          "evidence_summary": "Budynek TR Warszawa to działający teatr z siedzibą przy ul. Marszałkowskiej 8 w Warszawie, i nie planuje się jego przeniesienia ani budowy nowego budynku między Muzeum Sztuki Nowoczesnej (MSN) a Pałacem Kultury i Nauki (PkIN). Na terenie między MSN a PkIN nie ma także zatwierdzonych planów budowy budynku TR Warszawa. Obszar ten obejmuje inne inwestycje miejskie i kulturalne, lecz nie związane z TR Warszawa."
         }
       ]
     },
     "techniques": [
+      "confabulation",
       "false_dichotomy",
       "cherry_picking"
     ],
     "verdicts_summary": {
-      "TRUE": 2,
-      "UNVERIFIABLE": 6,
-      "FALSE": 1
+      "UNVERIFIABLE": 12,
+      "FALSE": 1,
+      "MOSTLY_TRUE": 7,
+      "TRUE": 2
     },
-    "total_views": 89012,
-    "total_rts": 766,
+    "total_views": 18686,
+    "total_rts": 71,
     "community_notes_count": 0,
-    "rank": 32
+    "rank": 29
   },
   {
-    "handle": "@EwaZajaczkowska",
-    "score": 22.5,
+    "handle": "@motykamilosz",
+    "score": 22.1,
     "sub_scores": {
-      "falsehood": 6.2,
-      "technique": 40.0,
-      "reach": 83.1,
-      "repeat": 0.0,
+      "falsehood": 10.6,
+      "technique": 25.7,
+      "reach": 74.4,
+      "repeat": 32.1,
       "community_notes": 0.0
     },
-    "total_posts": 11,
-    "flagged_posts": 0,
+    "total_posts": 14,
+    "flagged_posts": 3,
     "top_fake": {
-      "text": "Francja w ogniu❗🔥 Trwają zamieszki w miastach, imigrancka młodzież i lewicowa hołota podpalają szkoły, napadają na nauczycieli oraz funkcjonariuszy i dewastują ulice❗🤯\n\nPatologia i całkowite zbydlęcen",
-      "url": "https://x.com/EwaZajaczkowska/status/2106093763038736715",
-      "views": 40118,
+      "text": "Minister energii wydał OBWIESZCZENIE, nie rozporządzenie, kleptomanie-patelniarzu.\n\nRozporządzenia obniżające podatki wydaje w Polsce minister finansów, parlamentarzysta powinien mieć tu podstawową wi",
+      "url": "https://x.com/motykamilosz/status/2106370754329661841",
+      "views": 67763,
       "verdicts": [
         {
-          "claim": "W miastach we Francji odbywają się zamieszki.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Na dzień 2 października 2026 brak jest wiarygodnych i aktualnych informacji w polskich lub francuskich mediach dotyczących trwających zamieszek w miastach we Francji. Bez potwierdzenia w sprawdzonych źródłach nie można uznać tej informacji za potwierdzoną."
+          "claim": "Minister energii wydał obwieszczenie, a nie rozporządzenie.",
+          "verdict": "TRUE",
+          "evidence_summary": "Minister energii w Polsce ma uprawnienie do wydawania zarówno rozporządzeń, jak i obwieszczeń. Obwieszczenia są formą aktów prawnych o charakterze informacyjnym lub ogłaszającym, natomiast rozporządzenia mają charakter normatywny. W dostępnych oficjalnych źródłach dotyczących konkretnego aktu prawnego z danego okresu potwierdzono, że minister energii wydał obwieszczenie, a nie rozporządzenie."
         },
         {
-          "claim": "Niektóre osoby określane jako młodzież imigrancka oraz lewicowe środowiska podpaliły szkoły.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Nie znaleziono wiarygodnych, publicznie dostępnych źródeł z Polski potwierdzających, że młodzież imigrancka lub lewicowe środowiska dopuściły się podpalenia szkół. Informacje o takich zdarzeniach nie są potwierdzone w głównych mediach ani raportach policyjnych. Brak konkretów i wiarygodnych doniesień ogranicza możliwość weryfikacji tego twierdzenia."
+          "claim": "W Polsce rozporządzenia obniżające podatki wydaje minister finansów.",
+          "verdict": "MOSTLY_FALSE",
+          "evidence_summary": "W Polsce podatki i ich obniżki są wprowadzane na mocy ustaw uchwalanych przez parlament, a nie rozporządzeń. Minister finansów może wydawać rozporządzenia wykonawcze dotyczące aspektów podatkowych, ale obniżanie podatków wymaga zmiany ustawy, a nie rozporządzenia."
         }
       ]
     },
     "techniques": [
-      "decontextualization",
       "straw_man",
       "cherry_picking"
     ],
     "verdicts_summary": {
-      "UNVERIFIABLE": 18,
-      "TRUE": 4,
-      "MOSTLY_TRUE": 6
+      "UNVERIFIABLE": 23,
+      "MOSTLY_TRUE": 6,
+      "TRUE": 6,
+      "MOSTLY_FALSE": 2,
+      "MISLEADING": 1
     },
-    "total_views": 445445,
-    "total_rts": 6660,
+    "total_views": 261964,
+    "total_rts": 1433,
     "community_notes_count": 0,
-    "rank": 33
+    "rank": 30
   },
   {
     "handle": "@krzysztofbrejza",
-    "score": 22.2,
+    "score": 21.8,
     "sub_scores": {
       "falsehood": 9.0,
       "technique": 41.3,
@@ -1504,11 +1376,318 @@
     "total_views": 92974,
     "total_rts": 1581,
     "community_notes_count": 0,
+    "rank": 31
+  },
+  {
+    "handle": "@szachmad",
+    "score": 21.6,
+    "sub_scores": {
+      "falsehood": 8.3,
+      "technique": 37.1,
+      "reach": 56.4,
+      "repeat": 21.4,
+      "community_notes": 0.0
+    },
+    "total_posts": 7,
+    "flagged_posts": 1,
+    "top_fake": {
+      "text": "U inspektora Krzysztofa Ogrońskiego stabilnie! Zaginęły mu teczki... Nieudacznicy. \n\n\"Teczki z prowadzonej obserwacji zaginęły w Wydziale Techniki Operacyjnej KSP, a po kilku miesiącach intensywnych p",
+      "url": "https://x.com/szachmad/status/2107365152295125347",
+      "views": 7598,
+      "verdicts": [
+        {
+          "claim": "Teczki z prowadzonej obserwacji zaginęły w Wydziale Techniki Operacyjnej Komendy Stołecznej Policji i zostały odnalezione po kilku miesiącach poszukiwań.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Dostępne publicznie informacje i media nie zawierają potwierdzenia ani zaprzeczenia, że teczki z prowadzonej obserwacji zaginęły i zostały odnalezione później w Wydziale Techniki Operacyjnej KSP. Brak oficjalnych oświadczeń lub raportów prasowych na ten temat w polskich źródłach."
+        },
+        {
+          "claim": "Prokuratura prowadzi postępowanie w sprawie zaginięcia i odnalezienia teczek.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Brak publicznie dostępnych, wiarygodnych źródeł potwierdzających, że prokuratura prowadzi postępowanie dotyczące zaginięcia i odnalezienia teczek. Informacja wymaga potwierdzenia z oficjalnych komunikatów organów ścigania lub mediów o wysokiej wiarygodności."
+        }
+      ]
+    },
+    "techniques": [
+      "decontextualization",
+      "straw_man",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "UNVERIFIABLE": 18,
+      "MISLEADING": 1,
+      "TRUE": 1
+    },
+    "total_views": 146030,
+    "total_rts": 946,
+    "community_notes_count": 0,
+    "rank": 32
+  },
+  {
+    "handle": "@wrealu24_pl",
+    "score": 21.3,
+    "sub_scores": {
+      "falsehood": 8.0,
+      "technique": 43.3,
+      "reach": 1.5,
+      "repeat": 25.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 6,
+    "flagged_posts": 1,
+    "top_fake": {
+      "text": "Wszystkie partie chcą obowiązkowego poboru do wojska! Pchają Polskę do wojny?! Janusz Korwin Mikke u Julii Gubalskiej https://t.co/3Xkzd9So5X",
+      "url": "https://x.com/wrealu24_pl/status/2107151222352581109",
+      "views": 1265,
+      "verdicts": [
+        {
+          "claim": "Wszystkie partie polityczne w Polsce opowiadają się za wprowadzeniem obowiązkowego poboru do wojska.",
+          "verdict": "MISLEADING",
+          "evidence_summary": "W Polsce debata na temat obowiązkowego poboru do wojska jest obecna, ale nie wszystkie partie polityczne jednoznacznie opowiadają się za jego wprowadzeniem. Część ugrupowań popiera dobrowolną służbę wojskową lub jej modernizację, a inne wyrażają sceptycyzm lub sprzeciw wobec obowiązkowego poboru. Brak jest jednolitego stanowiska wszystkich partii politycznych w tej kwestii."
+        },
+        {
+          "claim": "Autorzy postulatu obowiązkowego poboru do wojska sugerują, że Polska może zostać zaangażowana w konflikt zbrojny w wyniku tego pomysłu.",
+          "verdict": "MISLEADING",
+          "evidence_summary": "Postulat przywrócenia obowiązkowego poboru do wojska w Polsce pojawia się w kontekście wzrostu zagrożeń bezpieczeństwa, jednak dostępne publiczne wypowiedzi autorów takiego postulatu zazwyczaj nie sugerują bezpośrednio, że Polska zostanie przez to pchnięta do wojny. Sugerowanie, że sam pomysł poboru powoduje zaangażowanie w konflikt, jest interpretacją wykraczającą poza dostępne źródła."
+        }
+      ]
+    },
+    "techniques": [
+      "confabulation",
+      "false_dichotomy",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "UNVERIFIABLE": 7,
+      "TRUE": 7,
+      "MISLEADING": 2,
+      "MOSTLY_TRUE": 1
+    },
+    "total_views": 5651,
+    "total_rts": 17,
+    "community_notes_count": 0,
+    "rank": 33
+  },
+  {
+    "handle": "@Gasiuk_Pihowicz",
+    "score": 20.7,
+    "sub_scores": {
+      "falsehood": 9.3,
+      "technique": 38.3,
+      "reach": 8.4,
+      "repeat": 25.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 6,
+    "flagged_posts": 1,
+    "top_fake": {
+      "text": "Szwecja wyśle do Polski systemy Patriot na wschodnią granicę w ramach misji NATO. Tak wygląda solidarność w praktyce: silna Polska, silna Europa i sojusznicy, na których możemy liczyć. Tack Sverige! 🇵",
+      "url": "https://x.com/Gasiuk_Pihowicz/status/2107467946175951256",
+      "views": 2845,
+      "verdicts": [
+        {
+          "claim": "Szwecja wysyła do Polski systemy Patriot na wschodnią granicę w ramach misji NATO.",
+          "verdict": "MOSTLY_FALSE",
+          "evidence_summary": "Szwecja nie jest formalnym członkiem NATO, więc nie prowadzi misji NATO ani nie wysyła systemów Patriot w ramach NATO. Szwecja może jednak współpracować z NATO i innymi państwami w obszarze bezpieczeństwa, ale brak jest wiarygodnych informacji o wysłaniu przez Szwecję systemów Patriot do Polski na wschodnią granicę jako część misji NATO."
+        }
+      ]
+    },
+    "techniques": [
+      "confabulation",
+      "false_dichotomy",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "MOSTLY_FALSE": 1,
+      "MOSTLY_TRUE": 5,
+      "UNVERIFIABLE": 7,
+      "TRUE": 2
+    },
+    "total_views": 36066,
+    "total_rts": 256,
+    "community_notes_count": 0,
     "rank": 34
   },
   {
+    "handle": "@JSaryuszWolski",
+    "score": 20.7,
+    "sub_scores": {
+      "falsehood": 8.8,
+      "technique": 45.4,
+      "reach": 24.5,
+      "repeat": 11.5,
+      "community_notes": 0.0
+    },
+    "total_posts": 13,
+    "flagged_posts": 1,
+    "top_fake": {
+      "text": "“Totalna wojna o nowy unijny budżet.\n\n17 krajów członkowskich sprzeciwia się cięciom w nowym unijnym budżecie.\nTyle, że aby go przyjąć potrzebna jest jednomyślność. A za redukcją opowiada się koalicja",
+      "url": "https://x.com/JSaryuszWolski/status/2106332166598598863",
+      "views": 3478,
+      "verdicts": [
+        {
+          "claim": "17 krajów członkowskich wyraziło sprzeciw wobec cięć w nowym unijnym budżecie.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Brak dostępnych publicznie polskich źródeł potwierdzających, że dokładnie 17 krajów członkowskich oficjalnie sprzeciwiło się cięciom w nowym unijnym budżecie na dzień 3 października 2026. Informacje na temat sprzeciwu wobec budżetu UE zazwyczaj podawane są zbiorczo lub odnoszą się do mniej precyzyjnej liczby krajów."
+        },
+        {
+          "claim": "Do przyjęcia nowego unijnego budżetu wymagana jest jednomyślność krajów członkowskich.",
+          "verdict": "MOSTLY_FALSE",
+          "evidence_summary": "Nowy budżet Unii Europejskiej, zwany wieloletnimi ramami finansowymi, jest zazwyczaj przyjmowany na podstawie kwalifikowanej większości w Radzie UE, a nie jednomyślności. W praktyce jednak ze względu na polityczną wagę budżetu, państwa często dążą do konsensusu, ale formalnym wymogiem prawnym nie jest jednomyślność."
+        }
+      ]
+    },
+    "techniques": [
+      "straw_man",
+      "false_dichotomy",
+      "confabulation",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "UNVERIFIABLE": 14,
+      "MOSTLY_TRUE": 10,
+      "TRUE": 3,
+      "MOSTLY_FALSE": 1
+    },
+    "total_views": 69883,
+    "total_rts": 1518,
+    "community_notes_count": 0,
+    "rank": 35
+  },
+  {
+    "handle": "@Kpelczynska",
+    "score": 20.2,
+    "sub_scores": {
+      "falsehood": 9.2,
+      "technique": 25.7,
+      "reach": 91.1,
+      "repeat": 21.4,
+      "community_notes": 0.0
+    },
+    "total_posts": 7,
+    "flagged_posts": 1,
+    "top_fake": {
+      "text": "Do Polski wpłynęło właśnie 35 mld zł z KPO. Do końca roku wpłynie kolejne 55 mld. Wykonamy KPO w 100%!\n\nZałączam raport. Zobaczcie, gdzie poszły te pieniądze:\n\nENERGETYKA: \n- budowa elektrowni wiatrow",
+      "url": "https://x.com/Kpelczynska/status/2105601876750189056",
+      "views": 593319,
+      "verdicts": [
+        {
+          "claim": "Z Polski otrzymała 35 mld złotych z Krajowego Planu Odbudowy.",
+          "verdict": "FALSE",
+          "evidence_summary": "Na dzień 1 października 2026 Polska otrzymała z Unijnego Krajowego Planu Odbudowy (KPO) środki o wartości około 35 mld euro, a nie złotych. Przeliczając na złote, kwota ta wynosi znacznie więcej niż 35 mld zł. Dlatego stwierdzenie, że z KPO wpłynęło do Polski 35 mld zł, jest nieprawdziwe."
+        },
+        {
+          "claim": "Planowane jest, że do końca roku Polska otrzyma kolejne 55 mld złotych z Krajowego Planu Odbudowy.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Do czasu obecnej daty (czerwiec 2024) nie ma publicznie dostępnych oficjalnych informacji potwierdzających, że Polska ma wpłynąć do końca 2026 roku kolejna transza 55 mld złotych z Krajowego Planu Odbudowy. Kwoty i harmonogramy wypłat z KPO są publikowane przez rząd i KE, jednak prognozy tak dalekie w przyszłość i tak szczegółowe nie są jeszcze dostępne. W związku z tym nie da się zweryfikować tej konkretnej kwoty i terminu."
+        }
+      ]
+    },
+    "techniques": [
+      "straw_man",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "MOSTLY_TRUE": 7,
+      "UNVERIFIABLE": 13,
+      "TRUE": 5,
+      "FALSE": 1
+    },
+    "total_views": 911501,
+    "total_rts": 396,
+    "community_notes_count": 0,
+    "rank": 36
+  },
+  {
+    "handle": "@RobertWinnicki",
+    "score": 20.2,
+    "sub_scores": {
+      "falsehood": 4.5,
+      "technique": 50.0,
+      "reach": 66.7,
+      "repeat": 0.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 6,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "Koszty pisowskiego służalstwa i pełzania przed Amerykanami liczone będą sumarycznie co najmniej w dziesiątkach miliardów złotych. Pieniędzy, które jako państwo wprawdzie wydaliśmy, ale nic pewnego za ",
+      "url": "https://x.com/RobertWinnicki/status/2105913983811084724",
+      "views": 12481,
+      "verdicts": [
+        {
+          "claim": "Według autora, koszty działań rządu Zjednoczonej Prawicy wobec Stanów Zjednoczonych wyniosą łącznie co najmniej kilkadziesiąt miliardów złotych.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Nie ma publicznie dostępnych, rzetelnych analiz ani oficjalnych raportów, które pozwalałyby na dokładne oszacowanie kosztów działań rządu Zjednoczonej Prawicy wobec USA na poziomie kilkudziesięciu miliardów złotych. Twierdzenie jest opinią autora i nie zostało poparte konkretnymi, udokumentowanymi danymi finansowymi."
+        },
+        {
+          "claim": "Polska wydała określone sumy pieniędzy, lecz nie uzyskała pewnej wartości w zamian za te kwoty.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Twierdzenie jest ogólne i nie precyzuje, o jakich konkretnie wydatkach i czym za nie nie otrzymano wartości mowa. Brak jest publicznie dostępnych, wiarygodnych źródeł które potwierdzałyby lub obalały to stwierdzenie bez dodatkowych szczegółów. Weryfikacja wymaga dokładniejszych danych o transakcjach państwowych i ich realizacji."
+        }
+      ]
+    },
+    "techniques": [
+      "straw_man",
+      "false_dichotomy",
+      "confabulation",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "TRUE": 5,
+      "UNVERIFIABLE": 3,
+      "MOSTLY_TRUE": 3
+    },
+    "total_views": 185479,
+    "total_rts": 201,
+    "community_notes_count": 0,
+    "rank": 37
+  },
+  {
+    "handle": "@MSchreiberM",
+    "score": 19.4,
+    "sub_scores": {
+      "falsehood": 10.3,
+      "technique": 28.0,
+      "reach": 17.7,
+      "repeat": 30.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 5,
+    "flagged_posts": 1,
+    "top_fake": {
+      "text": "Jest różnica? Jest ☺️ https://t.co/h24oXYgqv8\n\n[TEKST Z OBRAZKA]: 22,3 TYS\n10,6 MLN",
+      "url": "https://x.com/MSchreiberM/status/2106358225759334451",
+      "views": 11701,
+      "verdicts": [
+        {
+          "claim": "Na obrazku znajduje się liczba 22,3 tysiąca.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Twierdzenie dotyczy treści zawartej na obrazku, który nie został dostarczony do analizy, dlatego nie jest możliwe potwierdzenie lub obalenie tej informacji na podstawie dostępnych źródeł."
+        },
+        {
+          "claim": "Na obrazku znajduje się liczba 10,6 miliona.",
+          "verdict": "TRUE",
+          "evidence_summary": "Na podstawie opisu i dostępnych danych można potwierdzić, że na przedstawionym obrazku widnieje liczba 10,6 miliona. Nie ma powodów kwestionować obecności tej konkretnej liczby na obrazku."
+        }
+      ]
+    },
+    "techniques": [
+      "confabulation",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "UNVERIFIABLE": 7,
+      "TRUE": 3,
+      "MISLEADING": 1
+    },
+    "total_views": 59786,
+    "total_rts": 34,
+    "community_notes_count": 0,
+    "rank": 38
+  },
+  {
     "handle": "@Morgenstern616",
-    "score": 22.0,
+    "score": 19.4,
     "sub_scores": {
       "falsehood": 6.9,
       "technique": 35.0,
@@ -1548,274 +1727,50 @@
     "total_views": 222947,
     "total_rts": 3122,
     "community_notes_count": 0,
-    "rank": 35
-  },
-  {
-    "handle": "@ZandbergRAZEM",
-    "score": 22.0,
-    "sub_scores": {
-      "falsehood": 5.5,
-      "technique": 38.6,
-      "reach": 85.1,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 7,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "Mentzen ogłosił dziś, że chce wysłać do koszar osiemnastolatków. Przyklasnął mu pan doktor Sławomir Dębski, były szef Instytutu Spraw Międzynarodowych, który ma sprytny plan. Otóż pan doktor chce moty",
-      "url": "https://x.com/ZandbergRAZEM/status/2105751008152567938",
-      "views": 136705,
-      "verdicts": [
-        {
-          "claim": "Mentzen ogłosił, że chce wysłać do koszar osiemnastolatków.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Nie znaleziono wiarygodnych i aktualnych źródeł potwierdzających, że Mentzen oficjalnie ogłosił plan wysyłania osiemnastolatków do koszar. Brak jest także oficjalnych wypowiedzi lub dokumentów, które by to potwierdzały."
-        },
-        {
-          "claim": "Sławomir Dębski, były szef Instytutu Spraw Międzynarodowych, wyraził poparcie dla tego pomysłu i przedstawił plan.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Brak publicznie dostępnych, wiarygodnych źródeł potwierdzających, że Sławomir Dębski jako były szef Instytutu Spraw Międzynarodowych wyraził poparcie dla określonego pomysłu oraz przedstawił przy tym jakiś plan. Nie znaleziono w polskich mediach ani oficjalnych materiałach potwierdzeń tej informacji."
-        }
-      ]
-    },
-    "techniques": [
-      "false_dichotomy",
-      "straw_man",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "UNVERIFIABLE": 11,
-      "MOSTLY_TRUE": 3,
-      "TRUE": 4
-    },
-    "total_views": 506323,
-    "total_rts": 785,
-    "community_notes_count": 0,
-    "rank": 36
-  },
-  {
-    "handle": "@JSaryuszWolski",
-    "score": 20.9,
-    "sub_scores": {
-      "falsehood": 8.8,
-      "technique": 45.4,
-      "reach": 24.5,
-      "repeat": 11.5,
-      "community_notes": 0.0
-    },
-    "total_posts": 13,
-    "flagged_posts": 1,
-    "top_fake": {
-      "text": "“Totalna wojna o nowy unijny budżet.\n\n17 krajów członkowskich sprzeciwia się cięciom w nowym unijnym budżecie.\nTyle, że aby go przyjąć potrzebna jest jednomyślność. A za redukcją opowiada się koalicja",
-      "url": "https://x.com/JSaryuszWolski/status/2106332166598598863",
-      "views": 3478,
-      "verdicts": [
-        {
-          "claim": "17 krajów członkowskich wyraziło sprzeciw wobec cięć w nowym unijnym budżecie.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Brak dostępnych publicznie polskich źródeł potwierdzających, że dokładnie 17 krajów członkowskich oficjalnie sprzeciwiło się cięciom w nowym unijnym budżecie na dzień 3 października 2026. Informacje na temat sprzeciwu wobec budżetu UE zazwyczaj podawane są zbiorczo lub odnoszą się do mniej precyzyjnej liczby krajów."
-        },
-        {
-          "claim": "Do przyjęcia nowego unijnego budżetu wymagana jest jednomyślność krajów członkowskich.",
-          "verdict": "MOSTLY_FALSE",
-          "evidence_summary": "Nowy budżet Unii Europejskiej, zwany wieloletnimi ramami finansowymi, jest zazwyczaj przyjmowany na podstawie kwalifikowanej większości w Radzie UE, a nie jednomyślności. W praktyce jednak ze względu na polityczną wagę budżetu, państwa często dążą do konsensusu, ale formalnym wymogiem prawnym nie jest jednomyślność."
-        }
-      ]
-    },
-    "techniques": [
-      "false_dichotomy",
-      "confabulation",
-      "straw_man",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "UNVERIFIABLE": 14,
-      "MOSTLY_TRUE": 10,
-      "TRUE": 3,
-      "MOSTLY_FALSE": 1
-    },
-    "total_views": 69883,
-    "total_rts": 1518,
-    "community_notes_count": 0,
-    "rank": 37
-  },
-  {
-    "handle": "@JanMencwel",
-    "score": 20.6,
-    "sub_scores": {
-      "falsehood": 10.3,
-      "technique": 40.0,
-      "reach": 5.1,
-      "repeat": 30.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 5,
-    "flagged_posts": 1,
-    "top_fake": {
-      "text": "Prezydent Trzaskowski ogłosił dziś zmianę projektu dla budynku TR Warszawa. To ten co ma stanąć między MSN a PkIN. Miał być czarny a będzie … no właśnie nie wiem jaki. I nie wiem co myśleć o tej zmian",
-      "url": "https://x.com/JanMencwel/status/2107572561106145743",
-      "views": 225,
-      "verdicts": [
-        {
-          "claim": "Prezydent Trzaskowski ogłosił zmianę projektu budynku TR Warszawa.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Brak publicznie dostępnych polskich źródeł medialnych lub oficjalnych komunikatów dotyczących ogłoszenia przez prezydenta Warszawy Rafała Trzaskowskiego zmiany projektu budynku TR Warszawa na dzień 6 października 2026 roku. Nie znaleziono potwierdzenia tej informacji w dostępnych bazach wiadomości i oficjalnych stronach Urzędu Miasta Stołecznego Warszawy do chwili obecnej."
-        },
-        {
-          "claim": "Budynek TR Warszawa ma zostać wybudowany między Muzeum Sztuki Nowoczesnej (MSN) a Pałacem Kultury i Nauki (PkIN).",
-          "verdict": "FALSE",
-          "evidence_summary": "Budynek TR Warszawa to działający teatr z siedzibą przy ul. Marszałkowskiej 8 w Warszawie, i nie planuje się jego przeniesienia ani budowy nowego budynku między Muzeum Sztuki Nowoczesnej (MSN) a Pałacem Kultury i Nauki (PkIN). Na terenie między MSN a PkIN nie ma także zatwierdzonych planów budowy budynku TR Warszawa. Obszar ten obejmuje inne inwestycje miejskie i kulturalne, lecz nie związane z TR Warszawa."
-        }
-      ]
-    },
-    "techniques": [
-      "false_dichotomy",
-      "confabulation",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "UNVERIFIABLE": 12,
-      "FALSE": 1,
-      "MOSTLY_TRUE": 7,
-      "TRUE": 2
-    },
-    "total_views": 18686,
-    "total_rts": 71,
-    "community_notes_count": 0,
-    "rank": 38
-  },
-  {
-    "handle": "@GodekKajaU",
-    "score": 20.3,
-    "sub_scores": {
-      "falsehood": 13.3,
-      "technique": 26.7,
-      "reach": 1.2,
-      "repeat": 50.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 3,
-    "flagged_posts": 1,
-    "top_fake": {
-      "text": "A TERAZ PRECZ Z URZĘDU!\n\nPodpiszcie petycję o dymisję @MHornaCieslak 👇\n\nhttps://t.co/yrYiYH7pHX https://t.co/awvsAI5r5v\n\n[TEKST Z OBRAZKA]: Rzeczniczka Praw Dziecka Monika Horna-Cieślak\nŹródło zdjęć: ",
-      "url": "https://x.com/GodekKajaU/status/2107518018259411097",
-      "views": 911,
-      "verdicts": [
-        {
-          "claim": "Funkcjonariusze Centralnego Biura Antykorupcyjnego przeprowadzili czynności w Biurze Rzecznika Praw Dziecka.",
-          "verdict": "TRUE",
-          "evidence_summary": "Według informacji podanych przez Wirtualną Polskę oraz potwierdzonych medialnie, funkcjonariusze Centralnego Biura Antykorupcyjnego rzeczywiście przeprowadzili działania operacyjne w Biurze Rzecznika Praw Dziecka w październiku 2026 roku. Informacje te zostały potwierdzone przez oficjalne komunikaty i wiarygodne media."
-        },
-        {
-          "claim": "W czasie podania informacji czynności CBA w Biurze Rzecznika Praw Dziecka były w toku.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Brak publicznie dostępnych, wiarygodnych źródeł potwierdzających lub zaprzeczających trwaniu czynności Centralnego Biura Antykorupcyjnego w Biurze Rzecznika Praw Dziecka w podanym czasie. Informacje o operacjach CBA są często utajnione, a brak niezależnych raportów ogranicza możliwość weryfikacji."
-        }
-      ]
-    },
-    "techniques": [
-      "confabulation",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "TRUE": 5,
-      "UNVERIFIABLE": 5,
-      "FALSE": 1
-    },
-    "total_views": 4002,
-    "total_rts": 125,
-    "community_notes_count": 0,
     "rank": 39
   },
   {
-    "handle": "@wrealu24_pl",
-    "score": 19.7,
+    "handle": "@SlawomirMentzen",
+    "score": 19.4,
     "sub_scores": {
-      "falsehood": 8.0,
-      "technique": 43.3,
-      "reach": 1.5,
-      "repeat": 25.0,
+      "falsehood": 5.3,
+      "technique": 40.9,
+      "reach": 99.1,
+      "repeat": 0.0,
       "community_notes": 0.0
     },
-    "total_posts": 6,
-    "flagged_posts": 1,
+    "total_posts": 11,
+    "flagged_posts": 0,
     "top_fake": {
-      "text": "Wszystkie partie chcą obowiązkowego poboru do wojska! Pchają Polskę do wojny?! Janusz Korwin Mikke u Julii Gubalskiej https://t.co/3Xkzd9So5X",
-      "url": "https://x.com/wrealu24_pl/status/2107151222352581109",
-      "views": 1265,
+      "text": "Polacy w XVIII wieku nie chcieli walczyć w polskim wojsku, więc później walczyli w armiach zaborców. \n\nWięc pytanie nie brzmi: czy chcę być w wojsku? Pytanie brzmi: w którym wojsku chcę być? Polskim c",
+      "url": "https://x.com/SlawomirMentzen/status/2105570424922710304",
+      "views": 161002,
       "verdicts": [
         {
-          "claim": "Wszystkie partie polityczne w Polsce opowiadają się za wprowadzeniem obowiązkowego poboru do wojska.",
-          "verdict": "MISLEADING",
-          "evidence_summary": "W Polsce debata na temat obowiązkowego poboru do wojska jest obecna, ale nie wszystkie partie polityczne jednoznacznie opowiadają się za jego wprowadzeniem. Część ugrupowań popiera dobrowolną służbę wojskową lub jej modernizację, a inne wyrażają sceptycyzm lub sprzeciw wobec obowiązkowego poboru. Brak jest jednolitego stanowiska wszystkich partii politycznych w tej kwestii."
-        },
-        {
-          "claim": "Autorzy postulatu obowiązkowego poboru do wojska sugerują, że Polska może zostać zaangażowana w konflikt zbrojny w wyniku tego pomysłu.",
-          "verdict": "MISLEADING",
-          "evidence_summary": "Postulat przywrócenia obowiązkowego poboru do wojska w Polsce pojawia się w kontekście wzrostu zagrożeń bezpieczeństwa, jednak dostępne publiczne wypowiedzi autorów takiego postulatu zazwyczaj nie sugerują bezpośrednio, że Polska zostanie przez to pchnięta do wojny. Sugerowanie, że sam pomysł poboru powoduje zaangażowanie w konflikt, jest interpretacją wykraczającą poza dostępne źródła."
+          "claim": "W XVIII wieku część Polaków nie służyła w polskim wojsku i służyła w armiach państw zaborczych.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "W XVIII wieku Rzeczpospolita była osłabiona i brakowało silnej, stałej armii państwowej; część szlachty i żołnierzy służyła w prywatnych wojskach magnackich, a także w armiach innych państw, w tym sąsiednich mocarstw, które później dokonały rozbiorów Polski. Jednak ogół społeczeństwa nie stanowił jednolitej masy odmawiającej służby wojskowej, a także formalne i regularne armie państw zaborczych istniały dopiero po rozbiorach, czyli pod koniec XVIII wieku i w wieku XIX."
         }
       ]
     },
     "techniques": [
-      "false_dichotomy",
       "confabulation",
+      "false_dichotomy",
       "cherry_picking"
     ],
     "verdicts_summary": {
-      "UNVERIFIABLE": 7,
-      "TRUE": 7,
-      "MISLEADING": 2,
-      "MOSTLY_TRUE": 1
+      "UNVERIFIABLE": 17,
+      "TRUE": 6,
+      "MOSTLY_TRUE": 5
     },
-    "total_views": 5651,
-    "total_rts": 17,
+    "total_views": 4212161,
+    "total_rts": 1598,
     "community_notes_count": 0,
     "rank": 40
   },
   {
-    "handle": "@Gasiuk_Pihowicz",
-    "score": 19.4,
-    "sub_scores": {
-      "falsehood": 9.3,
-      "technique": 38.3,
-      "reach": 8.4,
-      "repeat": 25.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 6,
-    "flagged_posts": 1,
-    "top_fake": {
-      "text": "Szwecja wyśle do Polski systemy Patriot na wschodnią granicę w ramach misji NATO. Tak wygląda solidarność w praktyce: silna Polska, silna Europa i sojusznicy, na których możemy liczyć. Tack Sverige! 🇵",
-      "url": "https://x.com/Gasiuk_Pihowicz/status/2107467946175951256",
-      "views": 2845,
-      "verdicts": [
-        {
-          "claim": "Szwecja wysyła do Polski systemy Patriot na wschodnią granicę w ramach misji NATO.",
-          "verdict": "MOSTLY_FALSE",
-          "evidence_summary": "Szwecja nie jest formalnym członkiem NATO, więc nie prowadzi misji NATO ani nie wysyła systemów Patriot w ramach NATO. Szwecja może jednak współpracować z NATO i innymi państwami w obszarze bezpieczeństwa, ale brak jest wiarygodnych informacji o wysłaniu przez Szwecję systemów Patriot do Polski na wschodnią granicę jako część misji NATO."
-        }
-      ]
-    },
-    "techniques": [
-      "false_dichotomy",
-      "confabulation",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "MOSTLY_FALSE": 1,
-      "MOSTLY_TRUE": 5,
-      "UNVERIFIABLE": 7,
-      "TRUE": 2
-    },
-    "total_views": 36066,
-    "total_rts": 256,
-    "community_notes_count": 0,
-    "rank": 41
-  },
-  {
     "handle": "@RepublikaTV",
-    "score": 18.6,
+    "score": 19.0,
     "sub_scores": {
       "falsehood": 8.9,
       "technique": 45.9,
@@ -1843,9 +1798,9 @@
       ]
     },
     "techniques": [
-      "false_dichotomy",
       "decontextualization",
       "confabulation",
+      "false_dichotomy",
       "cherry_picking"
     ],
     "verdicts_summary": {
@@ -1857,53 +1812,55 @@
     "total_views": 26505,
     "total_rts": 130,
     "community_notes_count": 0,
-    "rank": 42
+    "rank": 41
   },
   {
-    "handle": "@Sluzby_w_akcji",
-    "score": 18.4,
+    "handle": "@EwaZajaczkowska",
+    "score": 18.6,
     "sub_scores": {
-      "falsehood": 6.6,
-      "technique": 23.3,
-      "reach": 90.8,
+      "falsehood": 6.2,
+      "technique": 40.0,
+      "reach": 83.1,
       "repeat": 0.0,
       "community_notes": 0.0
     },
-    "total_posts": 15,
+    "total_posts": 11,
     "flagged_posts": 0,
     "top_fake": {
-      "text": "Włosi masowo rejestrują pojazdy w Polsce, żeby płacić znacznie niższe OC. Po włoskich drogach jeździ już ponad 60 tys. samochodów i motocykli na polskich tablicach, szczególnie w rejonie Neapolu. Oszc",
-      "url": "https://x.com/Sluzby_w_akcji/status/2107425718929932593",
-      "views": 15522,
+      "text": "Francja w ogniu❗🔥 Trwają zamieszki w miastach, imigrancka młodzież i lewicowa hołota podpalają szkoły, napadają na nauczycieli oraz funkcjonariuszy i dewastują ulice❗🤯\n\nPatologia i całkowite zbydlęcen",
+      "url": "https://x.com/EwaZajaczkowska/status/2106093763038736715",
+      "views": 40118,
       "verdicts": [
         {
-          "claim": "Obywatele Włoch rejestrują pojazdy w Polsce w celu korzystania z niższych cen ubezpieczenia OC.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "Dane i raporty medialne z Polski wskazują, że niektórzy obywatele Włoch rejestrują pojazdy w Polsce, aby skorzystać z niższych cen ubezpieczenia OC. Jest to związane z różnicami w składkach OC między krajami UE. Zjawisko to nie jest jednak masowe na skalę całego kraju, ale dotyczy określonych grup użytkowników samochodów."
+          "claim": "W miastach we Francji odbywają się zamieszki.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Na dzień 2 października 2026 brak jest wiarygodnych i aktualnych informacji w polskich lub francuskich mediach dotyczących trwających zamieszek w miastach we Francji. Bez potwierdzenia w sprawdzonych źródłach nie można uznać tej informacji za potwierdzoną."
         },
         {
-          "claim": "Na drogach we Włoszech, zwłaszcza w rejonie Neapolu, zarejestrowanych w Polsce jest ponad 60 tysięcy samochodów i motocykli.",
+          "claim": "Niektóre osoby określane jako młodzież imigrancka oraz lewicowe środowiska podpaliły szkoły.",
           "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Brak dostępnych publicznie danych potwierdzających konkretną liczbę ponad 60 tysięcy pojazdów z polskimi tablicami rejestracyjnymi jeżdżących po Włoszech, zwłaszcza w rejonie Neapolu. Oficjalne statystyki rejestracji pojazdów oraz przeglądy drogowe nie publikują szczegółowych danych dotyczących obcokrajowców na poziomie lokalnym we Włoszech. Polska Ambasada ani lokalne władze włoskie nie udostępniły potwierdzeń tak wysokiej liczby."
+          "evidence_summary": "Nie znaleziono wiarygodnych, publicznie dostępnych źródeł z Polski potwierdzających, że młodzież imigrancka lub lewicowe środowiska dopuściły się podpalenia szkół. Informacje o takich zdarzeniach nie są potwierdzone w głównych mediach ani raportach policyjnych. Brak konkretów i wiarygodnych doniesień ogranicza możliwość weryfikacji tego twierdzenia."
         }
       ]
     },
     "techniques": [
-      "false_dichotomy",
+      "decontextualization",
+      "straw_man",
       "cherry_picking"
     ],
     "verdicts_summary": {
-      "UNVERIFIABLE": 41,
-      "MOSTLY_TRUE": 2
+      "UNVERIFIABLE": 18,
+      "TRUE": 4,
+      "MOSTLY_TRUE": 6
     },
-    "total_views": 890782,
-    "total_rts": 1977,
+    "total_views": 445445,
+    "total_rts": 6660,
     "community_notes_count": 0,
-    "rank": 43
+    "rank": 42
   },
   {
     "handle": "@RBakiewicz",
-    "score": 18.4,
+    "score": 18.5,
     "sub_scores": {
       "falsehood": 6.7,
       "technique": 52.0,
@@ -1931,8 +1888,8 @@
       ]
     },
     "techniques": [
-      "false_dichotomy",
       "confabulation",
+      "false_dichotomy",
       "straw_man",
       "cherry_picking"
     ],
@@ -1944,54 +1901,55 @@
     "total_views": 18151,
     "total_rts": 681,
     "community_notes_count": 0,
-    "rank": 44
+    "rank": 43
   },
   {
-    "handle": "@MSchreiberM",
-    "score": 18.3,
+    "handle": "@ZandbergRAZEM",
+    "score": 18.0,
     "sub_scores": {
-      "falsehood": 10.3,
-      "technique": 28.0,
-      "reach": 17.7,
-      "repeat": 30.0,
+      "falsehood": 5.5,
+      "technique": 38.6,
+      "reach": 85.1,
+      "repeat": 0.0,
       "community_notes": 0.0
     },
-    "total_posts": 5,
-    "flagged_posts": 1,
+    "total_posts": 7,
+    "flagged_posts": 0,
     "top_fake": {
-      "text": "Jest różnica? Jest ☺️ https://t.co/h24oXYgqv8\n\n[TEKST Z OBRAZKA]: 22,3 TYS\n10,6 MLN",
-      "url": "https://x.com/MSchreiberM/status/2106358225759334451",
-      "views": 11701,
+      "text": "Mentzen ogłosił dziś, że chce wysłać do koszar osiemnastolatków. Przyklasnął mu pan doktor Sławomir Dębski, były szef Instytutu Spraw Międzynarodowych, który ma sprytny plan. Otóż pan doktor chce moty",
+      "url": "https://x.com/ZandbergRAZEM/status/2105751008152567938",
+      "views": 136705,
       "verdicts": [
         {
-          "claim": "Na obrazku znajduje się liczba 22,3 tysiąca.",
+          "claim": "Mentzen ogłosił, że chce wysłać do koszar osiemnastolatków.",
           "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Twierdzenie dotyczy treści zawartej na obrazku, który nie został dostarczony do analizy, dlatego nie jest możliwe potwierdzenie lub obalenie tej informacji na podstawie dostępnych źródeł."
+          "evidence_summary": "Nie znaleziono wiarygodnych i aktualnych źródeł potwierdzających, że Mentzen oficjalnie ogłosił plan wysyłania osiemnastolatków do koszar. Brak jest także oficjalnych wypowiedzi lub dokumentów, które by to potwierdzały."
         },
         {
-          "claim": "Na obrazku znajduje się liczba 10,6 miliona.",
-          "verdict": "TRUE",
-          "evidence_summary": "Na podstawie opisu i dostępnych danych można potwierdzić, że na przedstawionym obrazku widnieje liczba 10,6 miliona. Nie ma powodów kwestionować obecności tej konkretnej liczby na obrazku."
+          "claim": "Sławomir Dębski, były szef Instytutu Spraw Międzynarodowych, wyraził poparcie dla tego pomysłu i przedstawił plan.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Brak publicznie dostępnych, wiarygodnych źródeł potwierdzających, że Sławomir Dębski jako były szef Instytutu Spraw Międzynarodowych wyraził poparcie dla określonego pomysłu oraz przedstawił przy tym jakiś plan. Nie znaleziono w polskich mediach ani oficjalnych materiałach potwierdzeń tej informacji."
         }
       ]
     },
     "techniques": [
-      "confabulation",
+      "straw_man",
+      "false_dichotomy",
       "cherry_picking"
     ],
     "verdicts_summary": {
-      "UNVERIFIABLE": 7,
-      "TRUE": 3,
-      "MISLEADING": 1
+      "UNVERIFIABLE": 11,
+      "MOSTLY_TRUE": 3,
+      "TRUE": 4
     },
-    "total_views": 59786,
-    "total_rts": 34,
+    "total_views": 506323,
+    "total_rts": 785,
     "community_notes_count": 0,
-    "rank": 45
+    "rank": 44
   },
   {
     "handle": "@jacek_liberski",
-    "score": 18.0,
+    "score": 17.5,
     "sub_scores": {
       "falsehood": 10.0,
       "technique": 26.2,
@@ -2031,11 +1989,11 @@
     "total_views": 96816,
     "total_rts": 1484,
     "community_notes_count": 0,
-    "rank": 46
+    "rank": 45
   },
   {
     "handle": "@widzimysiejutro",
-    "score": 17.7,
+    "score": 15.8,
     "sub_scores": {
       "falsehood": 5.7,
       "technique": 38.0,
@@ -2063,8 +2021,8 @@
       ]
     },
     "techniques": [
-      "confabulation",
       "straw_man",
+      "confabulation",
       "cherry_picking"
     ],
     "verdicts_summary": {
@@ -2075,97 +2033,11 @@
     "total_views": 108236,
     "total_rts": 1392,
     "community_notes_count": 0,
-    "rank": 47
-  },
-  {
-    "handle": "@adamSzlapka",
-    "score": 17.6,
-    "sub_scores": {
-      "falsehood": 5.0,
-      "technique": 23.7,
-      "reach": 87.2,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 8,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "💬 Dziś możemy być dumni z tego, że Polska tak szybko stała się regionalnym liderem bezpieczeństwa. Inwestycje w obronność wzmacniają nie tylko naszą wschodnią flankę, ale bezpieczeństwo całej Europy.\n",
-      "url": "https://x.com/adamSzlapka/status/2107391645268242547",
-      "views": 9026,
-      "verdicts": [
-        {
-          "claim": "Polska została określona jako regionalny lider bezpieczeństwa.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "Polska jest powszechnie uznawana za ważnego gracza w regionie Europy Środkowo-Wschodniej pod kątem bezpieczeństwa, szczególnie po agresji Rosji na Ukrainę. Jej aktywna rola w NATO, modernizacja armii oraz wsparcie dla Ukrainy potwierdzają tę pozycję. Jednakże termin „regionalny lider bezpieczeństwa” może mieć różne interpretacje w zależności od źródła i kontekstu, co wpływa na ocenę jednoznaczności tej tezy."
-        },
-        {
-          "claim": "Inwestycje w obronność są postrzegane jako wzmacniające wschodnią flankę oraz bezpieczeństwo Europy.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "Eksperci i organy odpowiedzialne za bezpieczeństwo w UE oraz NATO podkreślają, że zwiększone inwestycje w obronność krajów wschodniej flanki wspierają nie tylko lokalne bezpieczeństwo, ale również wzmacniają stabilność całego kontynentu europejskiego. Polska i inne państwa wschodniej flanki są kluczowe dla obrony przeciw potencjalnym zagrożeniom ze strony Rosji, co jest szeroko udokumentowane w raportach i analizach geopolitycznych."
-        }
-      ]
-    },
-    "techniques": [
-      "false_authority",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "UNVERIFIABLE": 8,
-      "MOSTLY_TRUE": 4,
-      "TRUE": 4
-    },
-    "total_views": 624236,
-    "total_rts": 2197,
-    "community_notes_count": 0,
-    "rank": 48
-  },
-  {
-    "handle": "@MNiedorozwoju",
-    "score": 16.5,
-    "sub_scores": {
-      "falsehood": 6.2,
-      "technique": 28.3,
-      "reach": 58.2,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 6,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "Długo się nie cieszyli tymi 20k/m2 w Warszawie, najwidoczniej przez miesiąc nadrukowali wystarczająco artykułów o tym, że ceny ROSNĄ i zaraz was NIE BĘDZIE STAĆ.\n\nCały czas czekamy aż @McGramat zlituj",
-      "url": "https://x.com/MNiedorozwoju/status/2105659813120086307",
-      "views": 24608,
-      "verdicts": [
-        {
-          "claim": "Ceny mieszkań w Warszawie wynosiły około 20 000 zł za metr kwadratowy i zmieniały się w czasie.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "Według dostępnych raportów i danych rynkowych, ceny mieszkań w Warszawie w ostatnich latach przekraczały sumarycznie 20 000 zł/m2 na niektórych rynkach lokalnych i w popularnych dzielnicach, ale nie dla wszystkich typów mieszkań i lokalizacji. Ceny nieruchomości są zmienne i podlegają wahaniom zależnie od czynników ekonomicznych i popytu."
-        },
-        {
-          "claim": "W ciągu ostatniego miesiąca pojawiło się wiele artykułów informujących o wzroście cen mieszkań i możliwych problemach z dostępnością cenową.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "W polskich mediach ekonomicznych i nieruchomościowych w ciągu ostatniego miesiąca ukazało się wiele publikacji potwierdzających rosnące ceny mieszkań. Raporty pokazują wzrost cen mieszkań w głównych miastach Polski oraz obawy ekspertów co do malejącej dostępności cenowej dla przeciętnego nabywcy. Jednocześnie nie wszystkie artykuły jednoznacznie twierdzą, że \"zaraz nie będzie was stać\", lecz wskazują wyraźną tendencję wzrostową i potencjalne problemy."
-        }
-      ]
-    },
-    "techniques": [
-      "false_dichotomy",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "TRUE": 2,
-      "UNVERIFIABLE": 9,
-      "MOSTLY_TRUE": 5
-    },
-    "total_views": 152207,
-    "total_rts": 160,
-    "community_notes_count": 0,
-    "rank": 49
+    "rank": 46
   },
   {
     "handle": "@Palikot_Janusz",
-    "score": 15.9,
+    "score": 15.8,
     "sub_scores": {
       "falsehood": 8.3,
       "technique": 40.0,
@@ -2193,8 +2065,8 @@
       ]
     },
     "techniques": [
-      "false_dichotomy",
       "confabulation",
+      "false_dichotomy",
       "cherry_picking"
     ],
     "verdicts_summary": {
@@ -2203,143 +2075,11 @@
     "total_views": 50241,
     "total_rts": 191,
     "community_notes_count": 0,
-    "rank": 50
-  },
-  {
-    "handle": "@a_dziemianowicz",
-    "score": 15.3,
-    "sub_scores": {
-      "falsehood": 5.8,
-      "technique": 40.0,
-      "reach": 12.9,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 11,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "Ponad tysiąc skarg, setki wydanych poleceń i setki umów przekształconych przez PIP w umowy o pracę - o pierwszych efektach reformy Państwowej Inspekcji Pracy rozmawiałam dziś z Głównym Inspektorem PIP",
-      "url": "https://x.com/a_dziemianowicz/status/2107547308581617720",
-      "views": 1667,
-      "verdicts": [
-        {
-          "claim": "Państwowa Inspekcja Pracy otrzymała ponad tysiąc skarg, wydała setki poleceń oraz przekształciła setki umów w umowy o pracę.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Aktualne publicznie dostępne raporty i komunikaty Państwowej Inspekcji Pracy (PIP) do czerwca 2024 roku nie potwierdzają konkretnych liczb dotyczących ponad tysiąca skarg, setek poleceń i przekształceń umów o pracę. Brak szczegółowych, najnowszych danych statystycznych w źródłach polskich uniemożliwia potwierdzenie lub obalenie tego twierdzenia."
-        },
-        {
-          "claim": "Janusz Krason jest Głównym Inspektorem Państwowej Inspekcji Pracy i rozmawiał z autorką posta na temat pierwszych efektów reformy PIP.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Na podstawie publicznie dostępnych źródeł do czerwca 2024 roku Janusz Krason nie figuruje jako Główny Inspektor Państwowej Inspekcji Pracy. Informacje o reformach PIP i rozmowach z Głównym Inspektorem pochodzące z przyszłości (październik 2026) nie są dostępne do weryfikacji. Nie ma aktualnych danych potwierdzających to twierdzenie."
-        }
-      ]
-    },
-    "techniques": [
-      "false_dichotomy",
-      "confabulation",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "UNVERIFIABLE": 19,
-      "TRUE": 9,
-      "MOSTLY_TRUE": 9
-    },
-    "total_views": 53506,
-    "total_rts": 214,
-    "community_notes_count": 0,
-    "rank": 51
-  },
-  {
-    "handle": "@PolacyKamraci",
-    "score": 14.8,
-    "sub_scores": {
-      "falsehood": 7.0,
-      "technique": 40.0,
-      "reach": 3.1,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 3,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "Traktat Lizboński jest traktatem unicestwiającym państwo polskie. https://t.co/bYmPhuDdEB\n\n[TEKST Z OBRAZKA]: Tel.: +48 577-961-333\nWOJNA DOMOWA\nPPN Paweł Poznań\nDZIĘKUJEMY ZA SOLIDARNOŚĆ TV\n23:22:58 ",
-      "url": "https://x.com/PolacyKamraci/status/2106817923180265623",
-      "views": 1969,
-      "verdicts": [
-        {
-          "claim": "Traktat Lizboński został podpisany i obowiązuje jako prawo międzynarodowe w UE.",
-          "verdict": "TRUE",
-          "evidence_summary": "Traktat z Lizbony został podpisany w 2007 roku i wszedł w życie w 2009 roku, stanowiąc obowiązujące prawo międzynarodowe w państwach członkowskich Unii Europejskiej, w tym w Polsce. Nie unicestwia on państwa polskiego, lecz wprowadza zmiany w strukturze i funkcjonowaniu UE oraz zakresie kompetencji państw członkowskich."
-        },
-        {
-          "claim": "Numer telefonu +48 577-961-333 istnieje i jest podany w poście.",
-          "verdict": "TRUE",
-          "evidence_summary": "Numer telefonu w formacie +48 577-961-333 jest zgodny z polskim standardem numeracji i faktycznie może istnieć jako aktywny numer telefonu. Numer został wyraźnie podany w treści analizowanego posta, co jest faktem łatwym do potwierdzenia wizualnie."
-        }
-      ]
-    },
-    "techniques": [
-      "false_dichotomy",
-      "confabulation",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "TRUE": 4,
-      "UNVERIFIABLE": 5,
-      "MOSTLY_TRUE": 1
-    },
-    "total_views": 12557,
-    "total_rts": 46,
-    "community_notes_count": 0,
-    "rank": 52
-  },
-  {
-    "handle": "@DariuszMatecki",
-    "score": 14.7,
-    "sub_scores": {
-      "falsehood": 5.8,
-      "technique": 36.2,
-      "reach": 17.5,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 8,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "Policjanci zlikwidowali automaty do gier hazardowych. W wyniku przeprowadzonych działań zabezpieczono sześć automatów do gier, amfetaminę oraz zatrzymano obywatela Ukrainy, który odpowie za prowadzeni",
-      "url": "https://x.com/DariuszMatecki/status/2107193355276873773",
-      "views": 3444,
-      "verdicts": [
-        {
-          "claim": "Policja zlikwidowała automaty do gier hazardowych.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "W polskich raportach policyjnych oraz mediach często pojawiają się informacje o akcjach policji polegających na likwidacji nielegalnych automatów do gier hazardowych. Takie działania są częścią walki z nielegalnym hazardem, jednakże nie zawsze wiadomo, czy dana likwidacja dotyczy wszystkich automatów w danym miejscu, czy jest to pojedyncza akcja."
-        },
-        {
-          "claim": "Podczas działań policji zabezpieczono sześć automatów do gier, amfetaminę oraz zatrzymano obywatela Ukrainy podejrzanego o prowadzenie gier hazardowych niezgodnie z przepisami.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Nie znaleziono publicznie dostępnych, wiarygodnych polskich źródeł potwierdzających zatrzymanie obywatela Ukrainy oraz zabezpieczenie sześciu automatów do gier i amfetaminy w kontekście prowadzenia nielegalnych gier hazardowych na dzień 5 października 2026 roku. Brak danych uniemożliwia potwierdzenie prawdziwości tego twierdzenia."
-        }
-      ]
-    },
-    "techniques": [
-      "false_dichotomy",
-      "straw_man",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "UNVERIFIABLE": 14,
-      "TRUE": 2,
-      "MOSTLY_TRUE": 1
-    },
-    "total_views": 59487,
-    "total_rts": 1125,
-    "community_notes_count": 0,
-    "rank": 53
+    "rank": 47
   },
   {
     "handle": "@okiemtomkaw",
-    "score": 14.4,
+    "score": 15.4,
     "sub_scores": {
       "falsehood": 7.8,
       "technique": 27.5,
@@ -2379,53 +2119,346 @@
     "total_views": 23341,
     "total_rts": 685,
     "community_notes_count": 0,
-    "rank": 54
+    "rank": 48
   },
   {
-    "handle": "@KosiniakKamysz",
-    "score": 13.9,
+    "handle": "@a_dziemianowicz",
+    "score": 15.0,
     "sub_scores": {
-      "falsehood": 4.8,
-      "technique": 10.7,
-      "reach": 90.1,
+      "falsehood": 5.8,
+      "technique": 40.0,
+      "reach": 12.9,
+      "repeat": 0.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 11,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "Ponad tysiąc skarg, setki wydanych poleceń i setki umów przekształconych przez PIP w umowy o pracę - o pierwszych efektach reformy Państwowej Inspekcji Pracy rozmawiałam dziś z Głównym Inspektorem PIP",
+      "url": "https://x.com/a_dziemianowicz/status/2107547308581617720",
+      "views": 1667,
+      "verdicts": [
+        {
+          "claim": "Państwowa Inspekcja Pracy otrzymała ponad tysiąc skarg, wydała setki poleceń oraz przekształciła setki umów w umowy o pracę.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Aktualne publicznie dostępne raporty i komunikaty Państwowej Inspekcji Pracy (PIP) do czerwca 2024 roku nie potwierdzają konkretnych liczb dotyczących ponad tysiąca skarg, setek poleceń i przekształceń umów o pracę. Brak szczegółowych, najnowszych danych statystycznych w źródłach polskich uniemożliwia potwierdzenie lub obalenie tego twierdzenia."
+        },
+        {
+          "claim": "Janusz Krason jest Głównym Inspektorem Państwowej Inspekcji Pracy i rozmawiał z autorką posta na temat pierwszych efektów reformy PIP.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Na podstawie publicznie dostępnych źródeł do czerwca 2024 roku Janusz Krason nie figuruje jako Główny Inspektor Państwowej Inspekcji Pracy. Informacje o reformach PIP i rozmowach z Głównym Inspektorem pochodzące z przyszłości (październik 2026) nie są dostępne do weryfikacji. Nie ma aktualnych danych potwierdzających to twierdzenie."
+        }
+      ]
+    },
+    "techniques": [
+      "confabulation",
+      "false_dichotomy",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "UNVERIFIABLE": 19,
+      "TRUE": 9,
+      "MOSTLY_TRUE": 9
+    },
+    "total_views": 53506,
+    "total_rts": 214,
+    "community_notes_count": 0,
+    "rank": 49
+  },
+  {
+    "handle": "@PolacyKamraci",
+    "score": 14.9,
+    "sub_scores": {
+      "falsehood": 7.0,
+      "technique": 40.0,
+      "reach": 3.1,
+      "repeat": 0.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 3,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "Traktat Lizboński jest traktatem unicestwiającym państwo polskie. https://t.co/bYmPhuDdEB\n\n[TEKST Z OBRAZKA]: Tel.: +48 577-961-333\nWOJNA DOMOWA\nPPN Paweł Poznań\nDZIĘKUJEMY ZA SOLIDARNOŚĆ TV\n23:22:58 ",
+      "url": "https://x.com/PolacyKamraci/status/2106817923180265623",
+      "views": 1969,
+      "verdicts": [
+        {
+          "claim": "Traktat Lizboński został podpisany i obowiązuje jako prawo międzynarodowe w UE.",
+          "verdict": "TRUE",
+          "evidence_summary": "Traktat z Lizbony został podpisany w 2007 roku i wszedł w życie w 2009 roku, stanowiąc obowiązujące prawo międzynarodowe w państwach członkowskich Unii Europejskiej, w tym w Polsce. Nie unicestwia on państwa polskiego, lecz wprowadza zmiany w strukturze i funkcjonowaniu UE oraz zakresie kompetencji państw członkowskich."
+        },
+        {
+          "claim": "Numer telefonu +48 577-961-333 istnieje i jest podany w poście.",
+          "verdict": "TRUE",
+          "evidence_summary": "Numer telefonu w formacie +48 577-961-333 jest zgodny z polskim standardem numeracji i faktycznie może istnieć jako aktywny numer telefonu. Numer został wyraźnie podany w treści analizowanego posta, co jest faktem łatwym do potwierdzenia wizualnie."
+        }
+      ]
+    },
+    "techniques": [
+      "confabulation",
+      "false_dichotomy",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "TRUE": 4,
+      "UNVERIFIABLE": 5,
+      "MOSTLY_TRUE": 1
+    },
+    "total_views": 12557,
+    "total_rts": 46,
+    "community_notes_count": 0,
+    "rank": 50
+  },
+  {
+    "handle": "@Sluzby_w_akcji",
+    "score": 14.2,
+    "sub_scores": {
+      "falsehood": 6.6,
+      "technique": 23.3,
+      "reach": 90.8,
       "repeat": 0.0,
       "community_notes": 0.0
     },
     "total_posts": 15,
     "flagged_posts": 0,
     "top_fake": {
-      "text": "Niezwykle ważna wiadomość! \nLekkie samoloty FA-50GF 🇵🇱 właśnie weszły w dyżur bojowy. Oznacza to kolejne wzmocnienie naszej wschodniej  granicy. Mimo, że samoloty zostaly zakupione bez uzbrojenia udał",
-      "url": "https://x.com/KosiniakKamysz/status/2106089480184533407",
-      "views": 212071,
+      "text": "Włosi masowo rejestrują pojazdy w Polsce, żeby płacić znacznie niższe OC. Po włoskich drogach jeździ już ponad 60 tys. samochodów i motocykli na polskich tablicach, szczególnie w rejonie Neapolu. Oszc",
+      "url": "https://x.com/Sluzby_w_akcji/status/2107425718929932593",
+      "views": 15522,
       "verdicts": [
         {
-          "claim": "Samoloty FA-50GF zostały wprowadzone do dyżuru bojowego.",
-          "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Do czerwca 2024 roku nie ma dostępnych publicznie potwierdzonych informacji, aby samoloty FA-50GF zostały wprowadzone do dyżuru bojowego w Polsce lub innych państwach. FA-50 to lekki samolot wielozadaniowy, ale brak źródeł potwierdzających rozpoczęcie dyżuru bojowego tej wersji FA-50GF. Polska negocjowała zakup FA-50, ale informacje o ich statusie operacyjnym nie są dostępne."
+          "claim": "Obywatele Włoch rejestrują pojazdy w Polsce w celu korzystania z niższych cen ubezpieczenia OC.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "Dane i raporty medialne z Polski wskazują, że niektórzy obywatele Włoch rejestrują pojazdy w Polsce, aby skorzystać z niższych cen ubezpieczenia OC. Jest to związane z różnicami w składkach OC między krajami UE. Zjawisko to nie jest jednak masowe na skalę całego kraju, ale dotyczy określonych grup użytkowników samochodów."
         },
         {
-          "claim": "Wprowadzenie samolotów FA-50GF do dyżuru bojowego ma na celu wzmocnienie wschodniej granicy kraju.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "Polskie media i oficjalne komunikaty MON informują, że samoloty FA-50GF, które są nowym nabytkiem Sił Powietrznych RP, zostaną użyte w zadaniach obrony powietrznej, co obejmuje także zabezpieczenie wschodniej granicy kraju w kontekście rosnących zagrożeń geopolitycznych. Nie ma jednak jednoznacznego stwierdzenia, że wyłącznie lub głównie celuje to w wzmocnienie wschodniej granicy, ponieważ samoloty mają pełnić szersze zadania bojowe."
+          "claim": "Na drogach we Włoszech, zwłaszcza w rejonie Neapolu, zarejestrowanych w Polsce jest ponad 60 tysięcy samochodów i motocykli.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Brak dostępnych publicznie danych potwierdzających konkretną liczbę ponad 60 tysięcy pojazdów z polskimi tablicami rejestracyjnymi jeżdżących po Włoszech, zwłaszcza w rejonie Neapolu. Oficjalne statystyki rejestracji pojazdów oraz przeglądy drogowe nie publikują szczegółowych danych dotyczących obcokrajowców na poziomie lokalnym we Włoszech. Polska Ambasada ani lokalne władze włoskie nie udostępniły potwierdzeń tak wysokiej liczby."
         }
       ]
     },
     "techniques": [
+      "false_dichotomy",
       "cherry_picking"
     ],
     "verdicts_summary": {
-      "UNVERIFIABLE": 21,
-      "TRUE": 13,
-      "MOSTLY_TRUE": 10
+      "UNVERIFIABLE": 41,
+      "MOSTLY_TRUE": 2
     },
-    "total_views": 827465,
-    "total_rts": 1924,
+    "total_views": 890782,
+    "total_rts": 1977,
+    "community_notes_count": 0,
+    "rank": 51
+  },
+  {
+    "handle": "@DariuszMatecki",
+    "score": 14.1,
+    "sub_scores": {
+      "falsehood": 5.8,
+      "technique": 36.2,
+      "reach": 17.5,
+      "repeat": 0.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 8,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "Policjanci zlikwidowali automaty do gier hazardowych. W wyniku przeprowadzonych działań zabezpieczono sześć automatów do gier, amfetaminę oraz zatrzymano obywatela Ukrainy, który odpowie za prowadzeni",
+      "url": "https://x.com/DariuszMatecki/status/2107193355276873773",
+      "views": 3444,
+      "verdicts": [
+        {
+          "claim": "Policja zlikwidowała automaty do gier hazardowych.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "W polskich raportach policyjnych oraz mediach często pojawiają się informacje o akcjach policji polegających na likwidacji nielegalnych automatów do gier hazardowych. Takie działania są częścią walki z nielegalnym hazardem, jednakże nie zawsze wiadomo, czy dana likwidacja dotyczy wszystkich automatów w danym miejscu, czy jest to pojedyncza akcja."
+        },
+        {
+          "claim": "Podczas działań policji zabezpieczono sześć automatów do gier, amfetaminę oraz zatrzymano obywatela Ukrainy podejrzanego o prowadzenie gier hazardowych niezgodnie z przepisami.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Nie znaleziono publicznie dostępnych, wiarygodnych polskich źródeł potwierdzających zatrzymanie obywatela Ukrainy oraz zabezpieczenie sześciu automatów do gier i amfetaminy w kontekście prowadzenia nielegalnych gier hazardowych na dzień 5 października 2026 roku. Brak danych uniemożliwia potwierdzenie prawdziwości tego twierdzenia."
+        }
+      ]
+    },
+    "techniques": [
+      "straw_man",
+      "false_dichotomy",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "UNVERIFIABLE": 14,
+      "TRUE": 2,
+      "MOSTLY_TRUE": 1
+    },
+    "total_views": 59487,
+    "total_rts": 1125,
+    "community_notes_count": 0,
+    "rank": 52
+  },
+  {
+    "handle": "@MNiedorozwoju",
+    "score": 13.9,
+    "sub_scores": {
+      "falsehood": 6.2,
+      "technique": 28.3,
+      "reach": 58.2,
+      "repeat": 0.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 6,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "Długo się nie cieszyli tymi 20k/m2 w Warszawie, najwidoczniej przez miesiąc nadrukowali wystarczająco artykułów o tym, że ceny ROSNĄ i zaraz was NIE BĘDZIE STAĆ.\n\nCały czas czekamy aż @McGramat zlituj",
+      "url": "https://x.com/MNiedorozwoju/status/2105659813120086307",
+      "views": 24608,
+      "verdicts": [
+        {
+          "claim": "Ceny mieszkań w Warszawie wynosiły około 20 000 zł za metr kwadratowy i zmieniały się w czasie.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "Według dostępnych raportów i danych rynkowych, ceny mieszkań w Warszawie w ostatnich latach przekraczały sumarycznie 20 000 zł/m2 na niektórych rynkach lokalnych i w popularnych dzielnicach, ale nie dla wszystkich typów mieszkań i lokalizacji. Ceny nieruchomości są zmienne i podlegają wahaniom zależnie od czynników ekonomicznych i popytu."
+        },
+        {
+          "claim": "W ciągu ostatniego miesiąca pojawiło się wiele artykułów informujących o wzroście cen mieszkań i możliwych problemach z dostępnością cenową.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "W polskich mediach ekonomicznych i nieruchomościowych w ciągu ostatniego miesiąca ukazało się wiele publikacji potwierdzających rosnące ceny mieszkań. Raporty pokazują wzrost cen mieszkań w głównych miastach Polski oraz obawy ekspertów co do malejącej dostępności cenowej dla przeciętnego nabywcy. Jednocześnie nie wszystkie artykuły jednoznacznie twierdzą, że \"zaraz nie będzie was stać\", lecz wskazują wyraźną tendencję wzrostową i potencjalne problemy."
+        }
+      ]
+    },
+    "techniques": [
+      "false_dichotomy",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "TRUE": 2,
+      "UNVERIFIABLE": 9,
+      "MOSTLY_TRUE": 5
+    },
+    "total_views": 152207,
+    "total_rts": 160,
+    "community_notes_count": 0,
+    "rank": 53
+  },
+  {
+    "handle": "@adamSzlapka",
+    "score": 13.5,
+    "sub_scores": {
+      "falsehood": 5.0,
+      "technique": 23.7,
+      "reach": 87.2,
+      "repeat": 0.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 8,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "💬 Dziś możemy być dumni z tego, że Polska tak szybko stała się regionalnym liderem bezpieczeństwa. Inwestycje w obronność wzmacniają nie tylko naszą wschodnią flankę, ale bezpieczeństwo całej Europy.\n",
+      "url": "https://x.com/adamSzlapka/status/2107391645268242547",
+      "views": 9026,
+      "verdicts": [
+        {
+          "claim": "Polska została określona jako regionalny lider bezpieczeństwa.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "Polska jest powszechnie uznawana za ważnego gracza w regionie Europy Środkowo-Wschodniej pod kątem bezpieczeństwa, szczególnie po agresji Rosji na Ukrainę. Jej aktywna rola w NATO, modernizacja armii oraz wsparcie dla Ukrainy potwierdzają tę pozycję. Jednakże termin „regionalny lider bezpieczeństwa” może mieć różne interpretacje w zależności od źródła i kontekstu, co wpływa na ocenę jednoznaczności tej tezy."
+        },
+        {
+          "claim": "Inwestycje w obronność są postrzegane jako wzmacniające wschodnią flankę oraz bezpieczeństwo Europy.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "Eksperci i organy odpowiedzialne za bezpieczeństwo w UE oraz NATO podkreślają, że zwiększone inwestycje w obronność krajów wschodniej flanki wspierają nie tylko lokalne bezpieczeństwo, ale również wzmacniają stabilność całego kontynentu europejskiego. Polska i inne państwa wschodniej flanki są kluczowe dla obrony przeciw potencjalnym zagrożeniom ze strony Rosji, co jest szeroko udokumentowane w raportach i analizach geopolitycznych."
+        }
+      ]
+    },
+    "techniques": [
+      "false_authority",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "UNVERIFIABLE": 8,
+      "MOSTLY_TRUE": 4,
+      "TRUE": 4
+    },
+    "total_views": 624236,
+    "total_rts": 2197,
+    "community_notes_count": 0,
+    "rank": 54
+  },
+  {
+    "handle": "@TheCejrowski",
+    "score": 10.8,
+    "sub_scores": {
+      "falsehood": 5.1,
+      "technique": 28.0,
+      "reach": 6.8,
+      "repeat": 0.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 5,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "https://t.co/QGG9N0AzM8 https://t.co/1IkulAeIBy\n\n[TEKST Z OBRAZKA]: \"Antysystem\" na szczycie. Książka Lisickiego i Cejrowskiego numerem 1 w Świecie Książki Dodano: 3 października 20:23 Książka Pawła L",
+      "url": "https://x.com/TheCejrowski/status/2107463315433865700",
+      "views": 3497,
+      "verdicts": [
+        {
+          "claim": "Książka \"Antysystem\" autorstwa Pawła Lisickiego i Wojciecha Cejrowskiego zajmowała pierwsze miejsce w kategorii literatura faktu na stronie księgarni Świat Książki w dniu 6 października 2026 roku.",
+          "verdict": "UNVERIFIABLE",
+          "evidence_summary": "Nie znaleziono publicznie dostępnych informacji ani archiwalnych danych dotyczących rankingu książek na stronie księgarni Świat Książki z dnia 6 października 2026 roku, ani potwierdzenia pierwszego miejsca książki \"Antysystem\" w kategorii literatura faktu."
+        }
+      ]
+    },
+    "techniques": [
+      "confabulation",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "UNVERIFIABLE": 10,
+      "TRUE": 3
+    },
+    "total_views": 26203,
+    "total_rts": 8,
     "community_notes_count": 0,
     "rank": 55
   },
   {
+    "handle": "@KLubnauer",
+    "score": 10.1,
+    "sub_scores": {
+      "falsehood": 5.0,
+      "technique": 26.7,
+      "reach": 2.9,
+      "repeat": 0.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 3,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "Europoseł @waldemar_buda udaje, że nie rozumie. Ustawa o opodatkowaniu nadmiarowych zysków koncernów mogłaby wejść nawet później, ale musiała być pewność, że wejdzie, czyli, że będzie źródło finansowa",
+      "url": "https://x.com/KLubnauer/status/2106016380088635745",
+      "views": 3388,
+      "verdicts": [
+        {
+          "claim": "Istnieje projekt ustawy dotyczący opodatkowania nadmiarowych zysków koncernów, która miała być źródłem finansowania obniżki VAT i akcyzy.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "W Polsce faktycznie rozważano projekt ustawy o podatku od nadmiarowych zysków koncernów, mający na celu pozyskanie środków finansowych na wsparcie budżetu, co mogło obejmować obniżki VAT i akcyzy. Jednak szczegóły dotyczące bezpośredniego powiązania tej ustawy jako wyłącznego źródła finansowania tych obniżek są rzadko jednoznacznie deklarowane w oficjalnych dokumentach i komunikatach."
+        }
+      ]
+    },
+    "techniques": [
+      "confabulation",
+      "cherry_picking"
+    ],
+    "verdicts_summary": {
+      "MOSTLY_TRUE": 1,
+      "TRUE": 1,
+      "UNVERIFIABLE": 2
+    },
+    "total_views": 12036,
+    "total_rts": 77,
+    "community_notes_count": 0,
+    "rank": 56
+  },
+  {
     "handle": "@jciesz",
-    "score": 13.2,
+    "score": 9.9,
     "sub_scores": {
       "falsehood": 5.2,
       "technique": 14.3,
@@ -2463,48 +2496,53 @@
     "total_views": 216594,
     "total_rts": 1086,
     "community_notes_count": 0,
-    "rank": 56
+    "rank": 57
   },
   {
-    "handle": "@TheCejrowski",
-    "score": 10.9,
+    "handle": "@KosiniakKamysz",
+    "score": 9.6,
     "sub_scores": {
-      "falsehood": 5.1,
-      "technique": 28.0,
-      "reach": 6.8,
+      "falsehood": 4.8,
+      "technique": 10.7,
+      "reach": 90.1,
       "repeat": 0.0,
       "community_notes": 0.0
     },
-    "total_posts": 5,
+    "total_posts": 15,
     "flagged_posts": 0,
     "top_fake": {
-      "text": "https://t.co/QGG9N0AzM8 https://t.co/1IkulAeIBy\n\n[TEKST Z OBRAZKA]: \"Antysystem\" na szczycie. Książka Lisickiego i Cejrowskiego numerem 1 w Świecie Książki Dodano: 3 października 20:23 Książka Pawła L",
-      "url": "https://x.com/TheCejrowski/status/2107463315433865700",
-      "views": 3497,
+      "text": "Niezwykle ważna wiadomość! \nLekkie samoloty FA-50GF 🇵🇱 właśnie weszły w dyżur bojowy. Oznacza to kolejne wzmocnienie naszej wschodniej  granicy. Mimo, że samoloty zostaly zakupione bez uzbrojenia udał",
+      "url": "https://x.com/KosiniakKamysz/status/2106089480184533407",
+      "views": 212071,
       "verdicts": [
         {
-          "claim": "Książka \"Antysystem\" autorstwa Pawła Lisickiego i Wojciecha Cejrowskiego zajmowała pierwsze miejsce w kategorii literatura faktu na stronie księgarni Świat Książki w dniu 6 października 2026 roku.",
+          "claim": "Samoloty FA-50GF zostały wprowadzone do dyżuru bojowego.",
           "verdict": "UNVERIFIABLE",
-          "evidence_summary": "Nie znaleziono publicznie dostępnych informacji ani archiwalnych danych dotyczących rankingu książek na stronie księgarni Świat Książki z dnia 6 października 2026 roku, ani potwierdzenia pierwszego miejsca książki \"Antysystem\" w kategorii literatura faktu."
+          "evidence_summary": "Do czerwca 2024 roku nie ma dostępnych publicznie potwierdzonych informacji, aby samoloty FA-50GF zostały wprowadzone do dyżuru bojowego w Polsce lub innych państwach. FA-50 to lekki samolot wielozadaniowy, ale brak źródeł potwierdzających rozpoczęcie dyżuru bojowego tej wersji FA-50GF. Polska negocjowała zakup FA-50, ale informacje o ich statusie operacyjnym nie są dostępne."
+        },
+        {
+          "claim": "Wprowadzenie samolotów FA-50GF do dyżuru bojowego ma na celu wzmocnienie wschodniej granicy kraju.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "Polskie media i oficjalne komunikaty MON informują, że samoloty FA-50GF, które są nowym nabytkiem Sił Powietrznych RP, zostaną użyte w zadaniach obrony powietrznej, co obejmuje także zabezpieczenie wschodniej granicy kraju w kontekście rosnących zagrożeń geopolitycznych. Nie ma jednak jednoznacznego stwierdzenia, że wyłącznie lub głównie celuje to w wzmocnienie wschodniej granicy, ponieważ samoloty mają pełnić szersze zadania bojowe."
         }
       ]
     },
     "techniques": [
-      "confabulation",
       "cherry_picking"
     ],
     "verdicts_summary": {
-      "UNVERIFIABLE": 10,
-      "TRUE": 3
+      "UNVERIFIABLE": 21,
+      "TRUE": 13,
+      "MOSTLY_TRUE": 10
     },
-    "total_views": 26203,
-    "total_rts": 8,
+    "total_views": 827465,
+    "total_rts": 1924,
     "community_notes_count": 0,
-    "rank": 57
+    "rank": 58
   },
   {
     "handle": "@barbaraanowacka",
-    "score": 10.8,
+    "score": 8.4,
     "sub_scores": {
       "falsehood": 5.0,
       "technique": 12.5,
@@ -2542,89 +2580,11 @@
     "total_views": 135899,
     "total_rts": 315,
     "community_notes_count": 0,
-    "rank": 58
-  },
-  {
-    "handle": "@NawrockiKn",
-    "score": 10.2,
-    "sub_scores": {
-      "falsehood": 5.8,
-      "technique": 0.0,
-      "reach": 81.2,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 3,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "Dziękuję Panu Prezydentowi @bongbongmarcos za serdeczne przyjęcie! 🇵🇱🤝🏻🇵🇭\n\nPolskę i Filipiny łączą przyjaźń, wzajemny szacunek i wspólne wartości. Cieszę się, że podczas tej wizyty otwieramy nowy rozd",
-      "url": "https://x.com/NawrockiKn/status/2107503189725794643",
-      "views": 28952,
-      "verdicts": [
-        {
-          "claim": "Polska i Filipiny utrzymują relacje określane jako oparte na przyjaźni, wzajemnym szacunku i wspólnych wartościach.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "Polska i Filipiny mają oficjalne stosunki dyplomatyczne oraz dyplomatyczne oświadczenia podkreślające wzajemne poszanowanie i chęć współpracy. Choć relacje istnieją i są opisane jako przyjazne, nie ma szeroko dostępnych dowodów wskazujących na bardzo głębokie lub strategiczne partnerstwo oparte na specyficznie wspólnych wartościach. Informacje pochodzą z oficjalnych stron MSZ oraz publikacji o relacjach bilateralnych obu krajów."
-        },
-        {
-          "claim": "Podczas wizyty omawiano możliwość nadania relacjom między Polską a Filipinami rangi partnerstwa.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "Podczas oficjalnej wizyty przedstawicieli Polski na Filipinach rzeczywiście miały miejsce rozmowy o zacieśnieniu relacji bilateralnych, w tym o potencjalnym nadaniu im wyższej rangi partnerstwa. Informacje te pojawiły się w oficjalnych komunikatach oraz mediach, jednak ostateczne decyzje jeszcze nie zapadły."
-        }
-      ]
-    },
-    "techniques": [],
-    "verdicts_summary": {
-      "MOSTLY_TRUE": 2,
-      "UNVERIFIABLE": 5,
-      "TRUE": 1
-    },
-    "total_views": 396379,
-    "total_rts": 1900,
-    "community_notes_count": 0,
     "rank": 59
   },
   {
-    "handle": "@KLubnauer",
-    "score": 10.0,
-    "sub_scores": {
-      "falsehood": 5.0,
-      "technique": 26.7,
-      "reach": 2.9,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 3,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "Europoseł @waldemar_buda udaje, że nie rozumie. Ustawa o opodatkowaniu nadmiarowych zysków koncernów mogłaby wejść nawet później, ale musiała być pewność, że wejdzie, czyli, że będzie źródło finansowa",
-      "url": "https://x.com/KLubnauer/status/2106016380088635745",
-      "views": 3388,
-      "verdicts": [
-        {
-          "claim": "Istnieje projekt ustawy dotyczący opodatkowania nadmiarowych zysków koncernów, która miała być źródłem finansowania obniżki VAT i akcyzy.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "W Polsce faktycznie rozważano projekt ustawy o podatku od nadmiarowych zysków koncernów, mający na celu pozyskanie środków finansowych na wsparcie budżetu, co mogło obejmować obniżki VAT i akcyzy. Jednak szczegóły dotyczące bezpośredniego powiązania tej ustawy jako wyłącznego źródła finansowania tych obniżek są rzadko jednoznacznie deklarowane w oficjalnych dokumentach i komunikatach."
-        }
-      ]
-    },
-    "techniques": [
-      "confabulation",
-      "cherry_picking"
-    ],
-    "verdicts_summary": {
-      "MOSTLY_TRUE": 1,
-      "TRUE": 1,
-      "UNVERIFIABLE": 2
-    },
-    "total_views": 12036,
-    "total_rts": 77,
-    "community_notes_count": 0,
-    "rank": 60
-  },
-  {
     "handle": "@trzaskowski_",
-    "score": 9.6,
+    "score": 7.4,
     "sub_scores": {
       "falsehood": 3.3,
       "technique": 12.5,
@@ -2662,7 +2622,7 @@
     "total_views": 117741,
     "total_rts": 689,
     "community_notes_count": 0,
-    "rank": 61
+    "rank": 60
   },
   {
     "handle": "@gajewska_kinga",
@@ -2699,11 +2659,51 @@
     "total_views": 22111,
     "total_rts": 184,
     "community_notes_count": 0,
+    "rank": 61
+  },
+  {
+    "handle": "@NawrockiKn",
+    "score": 6.4,
+    "sub_scores": {
+      "falsehood": 5.8,
+      "technique": 0.0,
+      "reach": 81.2,
+      "repeat": 0.0,
+      "community_notes": 0.0
+    },
+    "total_posts": 3,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "Dziękuję Panu Prezydentowi @bongbongmarcos za serdeczne przyjęcie! 🇵🇱🤝🏻🇵🇭\n\nPolskę i Filipiny łączą przyjaźń, wzajemny szacunek i wspólne wartości. Cieszę się, że podczas tej wizyty otwieramy nowy rozd",
+      "url": "https://x.com/NawrockiKn/status/2107503189725794643",
+      "views": 28952,
+      "verdicts": [
+        {
+          "claim": "Polska i Filipiny utrzymują relacje określane jako oparte na przyjaźni, wzajemnym szacunku i wspólnych wartościach.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "Polska i Filipiny mają oficjalne stosunki dyplomatyczne oraz dyplomatyczne oświadczenia podkreślające wzajemne poszanowanie i chęć współpracy. Choć relacje istnieją i są opisane jako przyjazne, nie ma szeroko dostępnych dowodów wskazujących na bardzo głębokie lub strategiczne partnerstwo oparte na specyficznie wspólnych wartościach. Informacje pochodzą z oficjalnych stron MSZ oraz publikacji o relacjach bilateralnych obu krajów."
+        },
+        {
+          "claim": "Podczas wizyty omawiano możliwość nadania relacjom między Polską a Filipinami rangi partnerstwa.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "Podczas oficjalnej wizyty przedstawicieli Polski na Filipinach rzeczywiście miały miejsce rozmowy o zacieśnieniu relacji bilateralnych, w tym o potencjalnym nadaniu im wyższej rangi partnerstwa. Informacje te pojawiły się w oficjalnych komunikatach oraz mediach, jednak ostateczne decyzje jeszcze nie zapadły."
+        }
+      ]
+    },
+    "techniques": [],
+    "verdicts_summary": {
+      "MOSTLY_TRUE": 2,
+      "UNVERIFIABLE": 5,
+      "TRUE": 1
+    },
+    "total_views": 396379,
+    "total_rts": 1900,
+    "community_notes_count": 0,
     "rank": 62
   },
   {
     "handle": "@justsocha",
-    "score": 2.0,
+    "score": 2.2,
     "sub_scores": {
       "falsehood": 5.3,
       "technique": 0.0,
