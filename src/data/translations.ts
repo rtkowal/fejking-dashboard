@@ -45,11 +45,11 @@ export const SUB_SCORE_LABELS: Record<string, string> = {
 };
 
 export const SUB_SCORE_WEIGHTS: Record<string, number> = {
-  falsehood: 0.35,
+  falsehood: 0.40,
   technique: 0.30,
-  reach: 0.10,
-  repeat: 0.15,
-  community_notes: 0.10,
+  reach: 0.05,
+  repeat: 0.20,
+  community_notes: 0.05,
 };
 
 export const DISCLAIMER = 'FejKing ocenia TREŚĆ postów, nie osoby. Każde twierdzenie jest weryfikowane wobec publicznie dostępnych źródeł. Ranking nie przypisuje intencji ani nie nazywa nikogo kłamcą. Niska pozycja w rankingu nie oznacza wiarygodności — oznacza jedynie mniej oflagowanych twierdzeń w danym tygodniu.';
