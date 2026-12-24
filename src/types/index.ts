@@ -58,11 +58,23 @@ export interface WeekSnapshot {
 
 export type TabId = 'dashboard' | 'timeseries' | 'profiles' | 'review' | 'names';
 
+/** A screenshot of the post with the fake, or of a verifier's correction. */
+export interface ReviewShot {
+  image: string;
+  width: number;
+  height: number;
+  account: string;
+  original: boolean;
+  date: string;
+  url: string;
+}
+
 export interface ReviewFake {
   title: string;
   when: string;
   story: string;
   truth: string;
+  shot: ReviewShot;
   sources: { name: string; url: string }[];
 }
 

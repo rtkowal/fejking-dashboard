@@ -1,7 +1,33 @@
 import ScoreBar from '../common/ScoreBar';
-import type { Review, ReviewFake, ReviewShare } from '../../types';
+import type { Review, ReviewFake, ReviewShare, ReviewShot } from '../../types';
 
 const link = 'text-primary underline';
+
+function Shot({ shot }: { shot: ReviewShot }) {
+  const src = `${import.meta.env.BASE_URL}review_2026/${shot.image}`;
+  const label = shot.original ? 'Wpis z tą informacją' : 'Sprostowanie';
+  return (
+    <figure className="w-full max-w-xs mt-4 md:mt-0 md:w-64 shrink-0">
+      <a href={src} target="_blank" rel="noopener noreferrer" title="Powiększ zrzut ekranu">
+        <img
+          src={src}
+          width={shot.width}
+          height={shot.height}
+          loading="lazy"
+          alt={`Zrzut ekranu. ${label}: ${shot.account}, ${shot.date}`}
+          className="w-full h-auto rounded border border-slate-200"
+        />
+      </a>
+      <figcaption className="text-xs text-slate-600 mt-2 leading-relaxed">
+        {label}:{' '}
+        <a href={shot.url} target="_blank" rel="noopener noreferrer" className={link}>
+          {shot.account}
+        </a>
+        , {shot.date}
+      </figcaption>
+    </figure>
+  );
+}
 
 function Fake({ fake, place }: { fake: ReviewFake; place: number }) {
   return (
@@ -9,27 +35,30 @@ function Fake({ fake, place }: { fake: ReviewFake; place: number }) {
       <span className="text-2xl font-bold text-accent-dark tabular-nums w-8 shrink-0" aria-hidden="true">
         {place}
       </span>
-      <div className="min-w-0">
-        <h3 className="text-base font-semibold text-slate-900 text-pretty">„{fake.title}”</h3>
-        <p className="text-sm text-slate-500 mt-1">
-          {fake.when}. Liczba źródeł: {fake.sources.length}.
-        </p>
-        <p className="text-sm text-slate-700 mt-3 leading-relaxed">{fake.story}</p>
-        <p className="text-sm text-slate-900 mt-3 leading-relaxed">
-          <strong className="font-semibold">Jak było naprawdę: </strong>
-          {fake.truth}
-        </p>
-        <p className="text-sm text-slate-600 mt-3 leading-relaxed">
-          Sprostowali:{' '}
-          {fake.sources.map((s, i) => (
-            <span key={s.url}>
-              {i > 0 && ', '}
-              <a href={s.url} target="_blank" rel="noopener noreferrer" className={link}>
-                {s.name}
-              </a>
-            </span>
-          ))}
-        </p>
+      <div className="min-w-0 flex-1 md:flex md:gap-6">
+        <div className="min-w-0 flex-1">
+          <h3 className="text-base font-semibold text-slate-900 text-pretty">„{fake.title}”</h3>
+          <p className="text-sm text-slate-500 mt-1">
+            {fake.when}. Liczba źródeł: {fake.sources.length}.
+          </p>
+          <p className="text-sm text-slate-700 mt-3 leading-relaxed">{fake.story}</p>
+          <p className="text-sm text-slate-900 mt-3 leading-relaxed">
+            <strong className="font-semibold">Jak było naprawdę: </strong>
+            {fake.truth}
+          </p>
+          <p className="text-sm text-slate-600 mt-3 leading-relaxed">
+            Sprostowali:{' '}
+            {fake.sources.map((s, i) => (
+              <span key={s.url}>
+                {i > 0 && ', '}
+                <a href={s.url} target="_blank" rel="noopener noreferrer" className={link}>
+                  {s.name}
+                </a>
+              </span>
+            ))}
+          </p>
+        </div>
+        <Shot shot={fake.shot} />
       </div>
     </li>
   );
@@ -72,7 +101,7 @@ export default function ReviewTab({ review }: { review: Review }) {
       <section>
         <h2 className="text-xl font-bold text-primary">Czterdzieści fejków roku</h2>
         <p className="text-sm text-slate-600 mt-1 mb-4 leading-relaxed max-w-3xl">{review.rule}</p>
-        <ol className="space-y-4 max-w-4xl">
+        <ol className="space-y-4 max-w-5xl">
           {review.fakes.map((f, i) => (
             <Fake key={f.title} fake={f} place={i + 1} />
           ))}
