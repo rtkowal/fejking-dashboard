@@ -10,6 +10,7 @@ import DashboardTab from './components/dashboard/DashboardTab';
 import TimeSeriesTab from './components/timeseries/TimeSeriesTab';
 import ProfilesTab from './components/profiles/ProfilesTab';
 import ReviewTab from './components/review/ReviewTab';
+import NamesTab from './components/review/NamesTab';
 import type { TabId } from './types';
 import './index.css';
 
@@ -56,6 +57,7 @@ export default function App() {
           {activeTab === 'timeseries' && <TimeSeriesTab />}
           {activeTab === 'profiles' && <ProfilesTab />}
           {activeTab === 'review' && review && <ReviewTab review={review} />}
+          {activeTab === 'names' && review && <NamesTab review={review} />}
         </main>
         <Footer />
       </div>

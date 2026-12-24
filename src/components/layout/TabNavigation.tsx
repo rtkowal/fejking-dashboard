@@ -1,10 +1,11 @@
 import type { TabId } from '../../types';
 
-const TABS: { id: TabId; label: string }[] = [
+const TABS: { id: TabId; label: string; review?: boolean }[] = [
   { id: 'dashboard', label: 'Dashboard' },
   { id: 'timeseries', label: 'Trendy' },
   { id: 'profiles', label: 'Profile i Metodologia' },
-  { id: 'review', label: 'Fejki roku 2026' },
+  { id: 'review', label: 'Fejki roku 2026', review: true },
+  { id: 'names', label: 'Komu najczęściej prostowano informacje', review: true },
 ];
 
 interface Props {
@@ -17,7 +18,7 @@ export default function TabNavigation({ active, onChange, showReview }: Props) {
   return (
     <nav className="border-b border-slate-200 bg-white sticky top-0 z-30">
       <div className="max-w-7xl mx-auto flex overflow-x-auto">
-        {TABS.filter((tab) => tab.id !== 'review' || showReview).map((tab) => (
+        {TABS.filter((tab) => !tab.review || showReview).map((tab) => (
           <button
             key={tab.id}
             onClick={() => onChange(tab.id)}

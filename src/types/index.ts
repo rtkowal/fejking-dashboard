@@ -56,7 +56,7 @@ export interface WeekSnapshot {
   profiles: EnrichedProfile[];
 }
 
-export type TabId = 'dashboard' | 'timeseries' | 'profiles' | 'review';
+export type TabId = 'dashboard' | 'timeseries' | 'profiles' | 'review' | 'names';
 
 export interface ReviewFake {
   title: string;
