@@ -4,18 +4,20 @@ const TABS: { id: TabId; label: string }[] = [
   { id: 'dashboard', label: 'Dashboard' },
   { id: 'timeseries', label: 'Trendy' },
   { id: 'profiles', label: 'Profile i Metodologia' },
+  { id: 'review', label: 'Fejki roku 2026' },
 ];
 
 interface Props {
   active: TabId;
   onChange: (tab: TabId) => void;
+  showReview: boolean;
 }
 
-export default function TabNavigation({ active, onChange }: Props) {
+export default function TabNavigation({ active, onChange, showReview }: Props) {
   return (
     <nav className="border-b border-slate-200 bg-white sticky top-0 z-30">
       <div className="max-w-7xl mx-auto flex overflow-x-auto">
-        {TABS.map((tab) => (
+        {TABS.filter((tab) => tab.id !== 'review' || showReview).map((tab) => (
           <button
             key={tab.id}
             onClick={() => onChange(tab.id)}

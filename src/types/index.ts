@@ -56,4 +56,35 @@ export interface WeekSnapshot {
   profiles: EnrichedProfile[];
 }
 
-export type TabId = 'dashboard' | 'timeseries' | 'profiles';
+export type TabId = 'dashboard' | 'timeseries' | 'profiles' | 'review';
+
+export interface ReviewFake {
+  title: string;
+  when: string;
+  story: string;
+  truth: string;
+  sources: { name: string; url: string }[];
+}
+
+export interface ReviewShare {
+  label: string;
+  share: number;
+}
+
+/** The yearly review of fakes, written by review_2026.py in the pipeline repo. */
+export interface Review {
+  draft: boolean;
+  title: string;
+  intro: string;
+  rule: string;
+  fakes: ReviewFake[];
+  numbers: { posts: number; accounts: number; ukraine: number };
+  topics: ReviewShare[];
+  methods: ReviewShare[];
+  how: string[];
+  names_title: string;
+  names_intro: string;
+  names_limits: string;
+  names_note: string;
+  names: { place: number; name: string; handle: string | null; claims: { by: string; url: string; text: string }[] }[];
+}

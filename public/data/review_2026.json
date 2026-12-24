@@ -1,0 +1,2218 @@
+{
+ "draft": false,
+ "title": "Fejki roku 2026",
+ "intro": "Przez cały rok redakcje i analitycy prostowali fałszywe informacje, które krążyły w polskim internecie. Zebraliśmy ich wpisy z platformy X od 1 stycznia do 24 grudnia i sprawdziliśmy, co prostowali najczęściej. Niżej pokazujemy też, komu najczęściej prostowano informacje.",
+ "rule": "O kolejności decyduje liczba niezależnych źródeł, które sprostowały daną informację. Redakcję i jej autora liczymy raz, a wpisów, które tylko podają dalej czyjś artykuł, nie liczymy wcale. Przy równej liczbie wyżej stoi informacja, którą prostowało więcej redakcji zajmujących się weryfikacją, a potem ta, do której wracano przez dłuższy czas.",
+ "fakes": [
+  {
+   "title": "Zamachowiec z Krakowa był Ukraińcem albo ukraińskim najemnikiem",
+   "when": "Listopad",
+   "story": "7 listopada na krakowskim Rynku Głównym zginęło sześć osób. Zanim policja podała, kim jest sprawca, w sieci pisano już, że to Ukrainiec. Później rosyjskie i prorosyjskie konta twierdziły, że walczył po stronie Ukrainy, a dowodem miała być naszywka na jego kamizelce.",
+   "truth": "Sprawca był 24-letnim obywatelem Polski z Ostrowca Świętokrzyskiego. Naszywkę z piracką flagą można kupić w internecie i nie oznacza ona przynależności do żadnej organizacji wojskowej.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/zamachowiec-z-krakowa-walczyl-na-ukrainie-naszywka-tego-nie-potwierdza/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/ludzi-w-krakowie-zastrzelil-wielbiciel-ukrainy-rosyjska-dezinformacja-w-akcji-st9329687"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-11/zamach-krakow-najemnik-ukraina"
+    },
+    {
+     "name": "Pravda",
+     "url": "https://x.com/pravda_org/status/2121213341888614512"
+    },
+    {
+     "name": "OKO.press",
+     "url": "https://x.com/oko_press/status/2119807235178246619"
+    },
+    {
+     "name": "CyberDefence24",
+     "url": "https://x.com/CyberDefence24/status/2120162059291877568"
+    },
+    {
+     "name": "Disinfo Digest",
+     "url": "https://x.com/Disinfo_Digest/status/2119840351250735496"
+    },
+    {
+     "name": "Michał Marek",
+     "url": "https://x.com/mic_marek/status/2119149503366168778"
+    }
+   ]
+  },
+  {
+   "title": "Była żona Pétera Magyara opisała w książce, jak ugotował psa w mikrofalówce",
+   "when": "Kwiecień",
+   "story": "Historia o węgierskim polityku pojawiła się tydzień przed wyborami na Węgrzech. W Polsce powtórzyli ją poseł Witold Tumanowicz, którego wpis w ciągu doby wyświetlono ponad pół miliona razy, oraz prezes PiS Jarosław Kaczyński.",
+   "truth": "Takiej książki nie ma, co potwierdziła sama Judit Varga, była żona Magyara. Stronę, która podała tę historię, zarejestrowano w dniu publikacji.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/wypowiedzi/peter-magyar-mikrofalowka-i-pies-skad-wziela-sie-ta-historia/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polityka/magyar-ugotowal-psa-w-mikrofalowce-kaczynski-i-tumanowicz-szerza-fejka-z-blogoslawienstwem-rosji-st8996739"
+    },
+    {
+     "name": "Res Futura",
+     "url": "https://x.com/Polityka_wSieci/status/2044302451042337020"
+    },
+    {
+     "name": "Instytut Prawdy",
+     "url": "https://x.com/InstytutPrawdy/status/2044625833944355202"
+    },
+    {
+     "name": "Gnida Project",
+     "url": "https://x.com/gnidaproject/status/2041464399714464195"
+    },
+    {
+     "name": "Marcin Tyc",
+     "url": "https://x.com/MarcinTyc/status/2042565855356035260"
+    },
+    {
+     "name": "OKO.press",
+     "url": "https://oko.press/a-moze-ograniczyc-politykom-dostep-do-social-mediow-kaczynski-o-upieczonym-psie-magyara"
+    }
+   ]
+  },
+  {
+   "title": "Ujawniono stenogram rozmowy Macrona z Burnhamem o wojnie z Rosją",
+   "when": "Grudzień",
+   "story": "Na platformie Medium pojawił się zapis rozmowy, w której prezydent Francji i premier Wielkiej Brytanii mieli mówić, że trzeba przeciągnąć wojnę w Ukrainie co najmniej do 2029 roku i odebrać Rosji obwód królewiecki. Rosyjskie MSZ wezwało z tego powodu ambasadorów obu krajów.",
+   "truth": "Zapis opublikowało anonimowe, świeżo założone konto. Londyn i Paryż zaprzeczyły, że dokument jest prawdziwy, a brytyjski ambasador w Moskwie nazwał go oczywistą fałszywką.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2129867313666994441"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/swiat/rosyjska-kampania-wokol-rozmowy-ktorej-nie-bylo-pytanie-po-co-st9371842"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-12/rozmowa-macron-burnham-rosja"
+    },
+    {
+     "name": "OKO.press",
+     "url": "https://oko.press/fejk-o-macronie-i-burnhamie-czego-w-propagandzie-nie-ma-goworit-moskwa"
+    },
+    {
+     "name": "Disinfo Digest",
+     "url": "https://x.com/Disinfo_Digest/status/2128404585937055790"
+    },
+    {
+     "name": "Michał Marek",
+     "url": "https://x.com/mic_marek/status/2131126471326314689"
+    }
+   ]
+  },
+  {
+   "title": "Po zamachu w Krakowie przez pół godziny nie było policji",
+   "when": "Listopad",
+   "story": "Niecałe pół godziny po ataku prezes TV Republika Tomasz Sakiewicz mówił na antenie, że na Rynku nie widać ani jednego policjanta. Dwa dni później poseł Sebastian Kaleta nazwał „niepodważalnym faktem”, że przez kilkanaście, a może nawet kilkadziesiąt minut policja nie zabezpieczała tego miejsca.",
+   "truth": "Policjanci wymienili ogień z napastnikiem już w trzeciej minucie od zgłoszenia, a kilka minut później był zatrzymany. Na nagraniu Sakiewicza widać policjanta, który stoi tuż za nim.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/3-minuty-a-nie-pol-godziny-policja-w-krakowie-zareagowala-na-czas/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/fejki-o-strzelaninie-st9328446"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-11/polityk-pis-rozpowszechnial-klamstwo-mimo-znanych-danych-o-przebiegu-zdarzen"
+    },
+    {
+     "name": "CyberDefence24",
+     "url": "https://x.com/CyberDefence24/status/2119735424939663541"
+    },
+    {
+     "name": "Instytut Prawdy",
+     "url": "https://x.com/InstytutPrawdy/status/2119659755337662795"
+    },
+    {
+     "name": "Michał Marek",
+     "url": "https://x.com/mic_marek/status/2119149503366168778"
+    }
+   ]
+  },
+  {
+   "title": "Las na Lubelszczyźnie podpalono, żeby zrobić miejsce dla baz NATO",
+   "when": "Maj",
+   "story": "5 maja w Puszczy Solskiej wybuchł pożar, który objął ponad 300 hektarów lasu. Już następnego dnia w sieci krążyła teoria, że to zaplanowana „operacja czyszczenia terenu”, która ma wypędzić mieszkańców i przygotować miejsce dla wojska.",
+   "truth": "Nie było na to żadnych dowodów. Służby mówiły o suszy i silnym wietrze, a prokuratura wszczęła śledztwo w sprawie nieumyślnego spowodowania pożaru.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/teorie-spiskowe-wokol-pozaru-na-lubelszczyznie-jakie-sa-fakty/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polityka/dezinformacja-operacja-czyszczenia-terenu-pozar-puszczy-i-teoria-w-wojennej-stylistyce-st9038458"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-05/fake-news-pozar-w-puszczy"
+    },
+    {
+     "name": "Disinfo Digest",
+     "url": "https://x.com/Disinfo_Digest/status/2052721235457351947"
+    },
+    {
+     "name": "Michał Marek",
+     "url": "https://x.com/mic_marek/status/2052105350233374961"
+    }
+   ]
+  },
+  {
+   "title": "Zbrodnię w Buczy zainscenizowali Ukraińcy",
+   "when": "Od kwietnia do grudnia",
+   "story": "W czwartą rocznicę zbrodni rosyjskie MSZ znów nazwało ją inscenizacją. Jesienią Siergiej Ławrow przekazał sekretarzowi generalnemu ONZ raport „międzynarodowego trybunału”, który obwinia Ukrainę i NATO, a ambasada Rosji w Warszawie pokazała wystawę opartą na tym raporcie.",
+   "truth": "W raporcie z grudnia 2022 roku ONZ udokumentowała zabójstwo 73 cywilów w Buczy podczas rosyjskiej okupacji. Zdjęcia satelitarne pokazują, że ciała leżały na ulicach, gdy miasto było w rękach Rosjan. Wspomniany „trybunał” działa przy rosyjskiej Izbie Społecznej i nie ma mandatu ONZ.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/zbrodnia-w-buczy-byla-falszywa-powrot-dezinformacji-wokol-zbrodni-w-ukrainie/"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-07/Pseudotrybunal-Rosji-o-masakrze-w-Buczy-wina-Ukrainy-i-NATO"
+    },
+    {
+     "name": "OKO.press",
+     "url": "https://oko.press/jak-moskwa-przerobila-historie-katyn-bucza"
+    },
+    {
+     "name": "Disinfo Digest",
+     "url": "https://x.com/Disinfo_Digest/status/2115375059426509002"
+    },
+    {
+     "name": "Instytut Prawdy",
+     "url": "https://x.com/InstytutPrawdy/status/2133448299348623461"
+    }
+   ]
+  },
+  {
+   "title": "Ukraińcy płacą za polskie paliwo trzy złote, a Polacy osiem",
+   "when": "Od maja do października",
+   "story": "Kwota 2,94 zł za litr wynika z odpowiedzi Ministerstwa Finansów na pytanie posła Andrzeja Zapałowskiego. W lipcu poseł Michał Woś zestawił ją z cenami na polskich stacjach, a porównanie powtarzali potem kolejni politycy.",
+   "truth": "2,94 zł to cena eksportowa z 2025 roku, bez akcyzy, opłaty paliwowej, VAT-u i marży stacji. Liczona tak samo cena hurtowa w Polsce wynosiła 2,84 zł. Orlen podaje, że na sprzedaży do Ukrainy zarabia.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/wypowiedzi/orlen-sprzedaje-ukrainie-paliwo-za-3-zl-a-polakom-drozej-fakty-sa-inne/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/tansze-paliwo-dla-ukraincow-ile-mozna-powtarzac-te-bzdure-st9265806"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-05/polska-sprzedaje-tanio-paliwo-ukrainie-sprawdzamy"
+    },
+    {
+     "name": "FakeNews.pl",
+     "url": "https://fakenews.pl/polityka/porownanie-ceny-hurtowej-paliwa-dla-ukrainy-z-detaliczna-w-polsce-to-manipulacja/"
+    }
+   ]
+  },
+  {
+   "title": "W Bydgoszczy wywieszono wzdłuż ulicy flagi Ukrainy",
+   "when": "Sierpień",
+   "story": "Tuż po Dniu Niepodległości Ukrainy profil coolfonpl opublikował nagranie, na którym na latarniach wiszą niebiesko-żółte flagi. Wpis wyświetlono ponad 130 tysięcy razy.",
+   "truth": "Film nagrano w Sępólnie Krajeńskim, a na latarniach wisiały flagi tej gminy. Są niebiesko-żółte, ale widnieje na nich święty Wawrzyniec, jej patron.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/mamy-juz-ukropolin-w-polsce-to-nie-sa-flagi-ukrainy/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/bydgoszcz-wywiesila-flagi-ukrainy-nie-to-miasto-nie-ten-symbol-st9206534"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-08/ukrainskie-flagi-w-bydgoszczy-widza-je-tam-gdzie-ich-nie-ma"
+    },
+    {
+     "name": "FakeNews.pl",
+     "url": "https://fakenews.pl/spoleczenstwo/to-nie-sa-flagi-ukrainy-w-bydgoszczy/"
+    }
+   ]
+  },
+  {
+   "title": "Ukraiński żołnierz zastrzelił na Łotwie trzech żołnierzy NATO",
+   "when": "Sierpień, z powrotem w listopadzie",
+   "story": "Do strzelaniny miało dojść podczas ćwiczeń Baltic Trust 26. Informację podawano razem z nagraniem z logo stacji Euronews. Wpis na ten temat udostępnił między innymi były premier Leszek Miller.",
+   "truth": "Łotewska armia zaprzeczyła, że doszło do takiego zdarzenia, a na stronie Euronews nie ma takiego materiału. Prawdziwe były tylko informacje o samych ćwiczeniach.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/ukrainiec-zastrzelil-zolnierzy-nato-podczas-cwiczen-wojskowych-to-dezinformacja/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/swiat/ukrainski-zolnierz-zabil-trzech-zolnierzy-nato-to-rosyjska-dezinformacja-st9192434"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2089338502714405292"
+    },
+    {
+     "name": "Gnida Project",
+     "url": "https://x.com/gnidaproject/status/2088222869691974143"
+    }
+   ]
+  },
+  {
+   "title": "W Ukrainie znaleziono 140 milionów dolarów w kartonach po lodówkach",
+   "when": "Od września do listopada",
+   "story": "Ukraińskie biuro antykorupcyjne NABU miało znaleźć gotówkę u byłego szefa Agencji Zamówień Obronnych. Na Facebooku podał to poseł Michał Woś. Wpis z nagraniem w serwisie X zebrał 368 tysięcy wyświetleń.",
+   "truth": "NABU zaprzeczyło tym doniesieniom. Informacja pochodziła ze strony, która podszywała się pod ukraiński serwis The New Voice of Ukraine i którą założono dwa dni przed publikacją.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/gotowka-w-kartonach-po-lodowkach-ten-skandal-nie-mial-miejsca/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/swiat/140-milionow-dolarow-lapowek-w-pudlach-po-lodowkach-michal-wos-powiela-fejka-st9260381"
+    },
+    {
+     "name": "FakeNews.pl",
+     "url": "https://x.com/fakenews_pl/status/2104852059778392314"
+    },
+    {
+     "name": "Gnida Project",
+     "url": "https://x.com/gnidaproject/status/2103448467351765152"
+    }
+   ]
+  },
+  {
+   "title": "Kto zastrzeże PESEL i zgubi telefon, straci dostęp do swojej tożsamości",
+   "when": "Sierpień",
+   "story": "Po wycieku danych z systemu MyDr Ministerstwo Cyfryzacji zachęcało do zastrzegania numeru PESEL. W tym samym czasie krążyło nagranie, którego autor ostrzegał, że po zgubieniu telefonu zastrzeżenia nie da się już cofnąć.",
+   "truth": "Zastrzeżenie można cofnąć w dowolnym urzędzie gminy, wystarczy dokument ze zdjęciem. Prawdą jest natomiast, że dopóki PESEL jest zastrzeżony, operator nie wyda duplikatu karty SIM.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2091843006064214334"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/zastrzezesz-pesel-i-zgubisz-telefon-nie-odzyskasz-juz-dostepu-do-tozsamosci-ale-bzdury-st9195998"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-08/rzad-zastrzez-pesel-prawnik-stracisz-wolnosc-my-sprawdzamy"
+    },
+    {
+     "name": "Niebezpiecznik",
+     "url": "https://x.com/niebezpiecznik/status/2089969020707434595"
+    }
+   ]
+  },
+  {
+   "title": "Ukrainiec przez siedem dni więził i torturował Polkę w Małopolsce",
+   "when": "Lipiec",
+   "story": "W sieci krążyła historia kobiety, którą 52-letni Ukrainiec miał przetrzymywać i torturować w swoim mieszkaniu. Jeden z wpisów na platformie X w krótkim czasie wyświetlono ponad 120 tysięcy razy.",
+   "truth": "Małopolska policja zdementowała tę historię. Dołączone do niej zdjęcie przedstawia zatrzymanie obywatela Gruzji podejrzanego o zabójstwo Rosjanina w Białej Podlaskiej.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/ukrainiec-porwal-i-wiezil-polke-policja-dementuje-fake-newsa/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/nienawisc-do-polakow-maja-w-genach-falszywki-o-ukrainskich-przestepstwach-st9151623"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-07/falszywa-historia-o-ukraincu-i-polce-zdjecia-myla"
+    },
+    {
+     "name": "OKO.press",
+     "url": "https://x.com/Anna_Mierzynska/status/2079613739431510509"
+    }
+   ]
+  },
+  {
+   "title": "Minister Kierwiński pozował do zdjęcia z zamachowcem z Krakowa",
+   "when": "Listopad",
+   "story": "Po zamachu w Krakowie krążyło zdjęcie, na którym szef MSWiA Marcin Kierwiński stoi obok sprawcy w sali ozdobionej biało-czerwonymi sercami. Miało dowodzić, że zamachowiec popierał ministra.",
+   "truth": "Zdjęcie powstało z użyciem sztucznej inteligencji, a obraz zawiera cyfrowy znak wodny, który na to wskazuje. Przerobiono najprawdopodobniej autentyczną fotografię ministra z innym mężczyzną.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/przerobka-ai-zdjecie-kierwinskiego-i-napastnika-z-krakowa-nie-jest-prawdziwe/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/morderca-z-krakowa-wspieral-kierwinskiego-to-zdjecie-jest-fejkiem-st9329434"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-11/kierwinski-michalo-zdjecie-ai"
+    },
+    {
+     "name": "Jan Kunert",
+     "url": "https://x.com/Jan_Kunert/status/2119833938810024077"
+    }
+   ]
+  },
+  {
+   "title": "Agnieszka Holland napisała, że krakowianie nie dorośli do demokracji",
+   "when": "Maj",
+   "story": "Po referendum, w którym odwołano prezydenta Krakowa, na platformie X pojawił się taki komentarz podpisany nazwiskiem reżyserki. Wyświetlono go kilkaset tysięcy razy, a odpowiadali na niego także politycy.",
+   "truth": "Wpis zamieściło konto satyryczne, które przybrało imię i nazwisko Agnieszki Holland. Reżyserka oświadczyła, że nie używa platformy X.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/ktos-podszyl-sie-pod-agnieszke-holland-a-internauci-i-politycy-w-to-uwierzyli/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/agnieszka-holland-i-komentarz-o-referendum-hucpa-tak-ale-nie-krakowska-st9064977"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-05/fake-konto-agnieszki-holland-nabrali-sie-nawet-politycy"
+    },
+    {
+     "name": "CyberDefence24",
+     "url": "https://x.com/CyberDefence24/status/2058801745782775920"
+    }
+   ]
+  },
+  {
+   "title": "Ukraińcy sprzedają na OLX agregaty, które dostali od Polaków",
+   "when": "Styczeń",
+   "story": "Gdy do Kijowa dotarły pierwsze agregaty ze zbiórki „Ciepło z Polski dla Kijowa”, w sieci zaczęto udostępniać ogłoszenie z ukraińskiego OLX. Miało dowodzić, że dary trafiają na sprzedaż.",
+   "truth": "Agregat z ogłoszenia producent sprzedał ukraińskiemu dystrybutorowi już w 2024 roku. Tego modelu w ogóle nie przekazywano w ramach zbiórki.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/polskie-agregaty-na-ukrainskim-olx-to-nie-dary-ze-zbiorki/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/ukraincy-sprzedaja-na-aukcjach-polskie-agregaty-nie-te-o-ktorych-myslicie-st8870668"
+    },
+    {
+     "name": "FakeNews.pl",
+     "url": "https://x.com/fakenews_pl/status/2016517865633939629"
+    },
+    {
+     "name": "Michał Marek",
+     "url": "https://x.com/mic_marek/status/2016244940011930025"
+    }
+   ]
+  },
+  {
+   "title": "W piątek 9 października dojdzie do serii zabójstw w szkołach",
+   "when": "Październik",
+   "story": "Po atakach nożowników w Ostrołęce i Leszczydole-Nowinach rozeszły się wiadomości o „krwawym piątku”, który miał być częścią internetowego wyzwania. Tego dnia lekcje odwołano w 59 szkołach.",
+   "truth": "Policja nie znalazła dowodów na to, że takie wyzwanie istnieje. Plotkę rozniosły anonimowe wiadomości głosowe i zrzuty ekranu z komunikatora.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2108462861404053600"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2010-10/krwawy-piatek-ataki-w-szkolach"
+    },
+    {
+     "name": "OKO.press",
+     "url": "https://oko.press/na-zywo/na-zywo-relacja/fala-dezinformacji-po-atakach-nozownikow-w-szkolach-policja-nie-ulegajmy-panice"
+    },
+    {
+     "name": "Res Futura",
+     "url": "https://x.com/Polityka_wSieci/status/2108597692318224520"
+    }
+   ]
+  },
+  {
+   "title": "Wybuch na Lubelszczyźnie był ukraińską prowokacją",
+   "when": "Lipiec i sierpień",
+   "story": "30 lipca w Tarnawie-Kolonii spadł i wybuchł pocisk. W sieci od razu zaczęto pisać o ukraińskiej prowokacji, a część internautów przekonywała, że nie była to rakieta, tylko podłożony ładunek trotylu.",
+   "truth": "Prokuratura ustaliła, że spadł tam rosyjski pocisk Ch-101 wyprodukowany w pierwszym kwartale 2026 roku. Takie pociski ma na wyposażeniu armia rosyjska, a nie ukraińska.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/to-ukrainska-prowokacja-dezinformacja-wokol-wybuchu-na-lubelszczyznie/"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-07/falszywe-narracje-o-incydencie-na-lubelszczyznie"
+    },
+    {
+     "name": "CyberDefence24",
+     "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/rosja-uderza-w-tuska-i-ukraine-wybuch-pocisku-w-tarnawie-kolonii-uruchomil-kremlowska-machine"
+    },
+    {
+     "name": "Disinfo Digest",
+     "url": "https://x.com/Disinfo_Digest/status/2084337350671290436"
+    }
+   ]
+  },
+  {
+   "title": "Polska i państwa bałtyckie udostępniły Ukrainie niebo do ataków na Rosję",
+   "when": "Od marca do listopada",
+   "story": "Rosyjska propaganda przekonywała, że Polska, Litwa, Łotwa i Estonia pozwalają ukraińskim dronom przelatywać nad swoim terytorium. W ten sposób przedstawiała te państwa jako uczestników wojny.",
+   "truth": "Zaprzeczyły temu polskie Dowództwo Operacyjne oraz władze Łotwy i Ukrainy, a Rosja nie pokazała żadnych dowodów. Ruch lotniczy na wschodzie Polski ograniczono we wrześniu 2025 roku, po tym jak rosyjskie drony naruszyły polską przestrzeń powietrzną.",
+   "sources": [
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-05/sikorski-rosja-drony-dezinformacja"
+    },
+    {
+     "name": "Defence24",
+     "url": "https://defence24.pl/sily-zbrojne/polska-udostepnia-przestrzen-powietrzna-do-atakow-na-rosje-dowodztwo-dementuje"
+    },
+    {
+     "name": "Disinfo Digest",
+     "url": "https://x.com/Disinfo_Digest/status/2038999212520620216"
+    },
+    {
+     "name": "Michał Marek",
+     "url": "https://x.com/mic_marek/status/2127483688640283070"
+    }
+   ]
+  },
+  {
+   "title": "Reprezentacja Haiti umieściła na koszulkach polską flagę",
+   "when": "Czerwiec",
+   "story": "Tuż przed mundialem wielu kibiców ucieszyła wiadomość, że Haiti w ten sposób uczciło żołnierzy Legionów Polskich. Jeden z wpisów wyświetlono blisko milion razy.",
+   "truth": "Na koszulkach widnieje niebiesko-czerwona flaga Haiti, co potwierdził ich producent. Na niektórych zdjęciach niebieski pas wyglądał na biały.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2077346550167056620"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/swiat/polska-flaga-na-koszulkach-haiti-film-wyjasnia-wszystko-st9088518"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-06/polska-flaga-na-koszulkach-reprezentacji-haiti-to-fake"
+    }
+   ]
+  },
+  {
+   "title": "Ukraińscy seniorzy dostają za darmo lek na serce, za który Polacy muszą płacić",
+   "when": "Kwiecień i maj",
+   "story": "W kwietniu niemal dwukrotnie zdrożał lek Jardiance. W sieci, a potem w Telewizji Republika opowiadano o chorym Polaku, którego już na niego nie stać, więc szuka seniora z Ukrainy, bo ten dostanie go bezpłatnie.",
+   "truth": "Polaków i Ukraińców obowiązują te same zasady. Jak informuje NFZ, lek jest bezpłatny dla pacjentów, którzy ukończyli 65 lat i spełniają kryteria medyczne.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/ukrainiec-ma-leki-za-darmo-a-polak-musi-placic-nfz-zaprzecza/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/zdrowie/mojego-znajomego-nie-stac-a-ukrainski-senior-ma-ten-lek-za-darmo-nie-tylko-on-st9036654"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2054909602299531710"
+    }
+   ]
+  },
+  {
+   "title": "W niemieckim landzie od 2012 roku zawarto ponad 350 małżeństw z nieletnimi",
+   "when": "Październik",
+   "story": "Sławomir Mentzen z Konfederacji napisał, że w Badenii-Wirtembergii zawarto ponad 350 takich małżeństw i że za mąż wychodzą tam nawet 11-latki.",
+   "truth": "Niemieckie urzędy nie udzieliły tych ślubów, tylko odnotowały 358 małżeństw zawartych za granicą. Niemieckie prawo pozwala na ślub od 18. roku życia, a małżeństwa zawarte przed ukończeniem 16 lat uznaje za nieważne. Związek 11-latki unieważniono.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/wypowiedzi/malzenstwa-z-dziecmi-w-niemczech-nie-sa-legalne/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polityka/mentzen-w-badenii-wirtembergii-zawarto-ponad-350-malzenstw-z-nieletnimi-a-jak-bylo-st9287100"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2110400247994134834"
+    }
+   ]
+  },
+  {
+   "title": "Za zwrot butelek trzeba będzie zapłacić podatek",
+   "when": "Maj i czerwiec",
+   "story": "W sieci pisano, że rząd wprowadza „podatek od kaucji”, a osoby oddające butelki i puszki będą musiały założyć działalność gospodarczą.",
+   "truth": "Kto oddaje butelki, które sam kupił, odzyskuje tylko swoją kaucję i nie płaci podatku. Ministerstwo Finansów nie pracuje nad nową daniną. To, czy trzeba rozliczyć zarobek na cudzych butelkach, zależy od sytuacji, ale te przepisy obowiązują od dawna.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/podatek-od-zwrotu-butelek-rzad-niczego-takiego-nie-planuje/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/bedzie-podatek-od-kaucji-za-butelki-i-puszki-ministerstwo-odpowiada-st9066605"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-05/strasza-podatkiem-za-zwrot-butelek-mamy-stanowisko-uf"
+    }
+   ]
+  },
+  {
+   "title": "Ukraińcy sprzedają karetkę podarowaną przez Chojnice",
+   "when": "Czerwiec",
+   "story": "Krążyło zdjęcie ukraińskiego ogłoszenia o sprzedaży karetki, którą miały podarować Chojnice. Ta sama historia pojawiła się już w 2025 roku.",
+   "truth": "Ani miasto, ani tamtejszy szpital nie przekazały Ukrainie karetki. Dziennikarze Weekend FM ustalili, że pojazd należał do osoby prywatnej.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2065086663437828138"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/podarowali-karetke-ukraincom-a-oni-ja-sprzedaja-znowu-to-ogloszenie-st9089887"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-06/ukraincy-sprzedaja-karetke-od-polakow-stara-narracja"
+    }
+   ]
+  },
+  {
+   "title": "Ustawa przeciw pseudomedycynie karze tak samo zielarzy i szarlatanów",
+   "when": "Sierpień",
+   "story": "Prezydent Karol Nawrocki skierował ustawę do Trybunału Konstytucyjnego. Mówił, że wysokie kary grożą zarówno sprzedawcom ziół i suplementów, jak i prawdziwym szarlatanom.",
+   "truth": "Ustawa nie karze za samą sprzedaż ziół ani suplementów. Kara grozi temu, kto dla korzyści wprowadza pacjentów w błąd co do leczniczego działania swoich metod.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/wypowiedzi/zielarze-a-lex-szarlatan-manipulacja-prezydenta-na-temat-zakresu-ustawy/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/zdrowie/prezydent-o-lex-szarlatan-uczciwy-przedsiebiorca-i-szarlatan-w-jednej-szufladce-jest-inaczej-st9199266"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-08/prerzydent-straszy-karami-ustawa-mowi-cos-innego"
+    }
+   ]
+  },
+  {
+   "title": "Ukraińskie dziewczynki z autobusu w Bielsku-Białej sprowokowały napastnika",
+   "when": "Lipiec",
+   "story": "54-letni mężczyzna wyzywał w autobusie dziewczynki z Ukrainy. Gdy nagranie obiegło sieć, zaczęto pisać, że go opluły i sprowokowały.",
+   "truth": "Miejski Zakład Komunikacyjny obejrzał nagranie z monitoringu i nie znalazł na nim żadnej prowokacji. Mężczyzna usłyszał zarzuty i przyznał się do winy.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/skandal-w-autobusie-mzk-w-bielsku-bialej-nie-bylo-prowokacji/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/dziewuchy-pluly-i-prowokowaly-z-zadowolona-mina-uwaga-na-fejki-wokol-ataku-na-dziewczynki-w-bielsku-bialej-st9143076"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-07/skandal-w-autobusie-w-bielsku-bialej-fake-news-o-prowokacji-dziewczynek"
+    }
+   ]
+  },
+  {
+   "title": "Trybunału Konstytucyjnego pilnowała niemiecka policja",
+   "when": "Listopad",
+   "story": "Po zajściach pod Trybunałem Konstytucyjnym pisano, że pilnowali go niemieccy policjanci w polskich mundurach. Dowodem miało być zdjęcie funkcjonariusza z napisem „Polizei” na sprzęcie.",
+   "truth": "Zdjęcie przerobiono za pomocą sztucznej inteligencji. Na oryginale widać napis „Policja”. Polska policja zaprzeczyła, że w działaniach brali udział Niemcy.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/funkcjonariusz-ze-sprzetem-polizei-pod-trybunalem-to-przerobka-ai/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://x.com/konkret24/status/2118685884828831761"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2118006837987467392"
+    }
+   ]
+  },
+  {
+   "title": "Burmistrz Nowego Jorku Zohran Mamdani zrobił karierę dzięki Epsteinowi",
+   "when": "Luty",
+   "story": "Po ujawnieniu nowych akt w sprawie Jeffreya Epsteina krążyły zdjęcia, na których miał stać obok nastoletniego Mamdaniego i jego matki.",
+   "truth": "Zdjęcia wygenerowała sztuczna inteligencja. Pochodzą z konta satyrycznego i mają jego znak wodny.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/zohran-mamdani-i-jeffrey-epstein-na-jednym-zdjeciu-nie-daj-sie-nabrac-to-przerobka-ai/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/swiat/tak-dziala-system-co-laczy-jeffreya-epsteina-i-burmistrza-nowego-jorku-st8882932"
+    },
+    {
+     "name": "FakeNews.pl",
+     "url": "https://fakenews.pl/spoleczenstwo/zdjecia-mlodego-zohrana-mamdaniego-oraz-jego-matki-w-towarzystwie-epsteina-to-ai/"
+    }
+   ]
+  },
+  {
+   "title": "Zdjęcie pokazuje myśliwce F-16 lecące za rakietą nad Polską",
+   "when": "Listopad",
+   "story": "20 listopada we wschodniej Polsce spadły rosyjskie rakiety. Tego samego dnia zaczęło krążyć zdjęcie, na którym myśliwce lecą tuż za pociskiem.",
+   "truth": "Obraz wygenerowała sztuczna inteligencja. Myśliwce rzeczywiście patrolowały tej nocy niebo, ale żaden komunikat nie mówił o przechwyceniu rakiety.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/grafika-z-f-16-w-poscigu-za-rakieta-zostala-wygenerowana-przy-uzyciu-ai/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://x.com/konkret24/status/2123719295716991047"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-11/bilogoraj-rakieta-mysliwce"
+    }
+   ]
+  },
+  {
+   "title": "Zełenski odesłał Order Orła Białego na koszt Polski",
+   "when": "Czerwiec",
+   "story": "Prezydent Karol Nawrocki odebrał Wołodymyrowi Zełenskiemu order, a ten odesłał go do Polski. W sieci pisano, że za przesyłkę musiał zapłacić odbiorca.",
+   "truth": "Na zdjęciu dokumentu przewozowego, które miało tego dowodzić, zaznaczono, że płaci nadawca.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/zelenski-nie-wyslal-orderu-orla-bialego-na-koszt-odbiorcy-uwazaj-na-dezinformacje/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polityka/zelenski-wyslal-order-orla-bialego-za-pobraniem-serio-st9110639"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-06/falsz-zelenski-nie-odeslal-orderu-orla-bialego-na-koszt-polski"
+    }
+   ]
+  },
+  {
+   "title": "Zdjęcie pokazuje tłum po horyzont na Marszu Niepodległości",
+   "when": "Listopad",
+   "story": "Po marszu 11 listopada udostępniano zdjęcie z lotu ptaka, na którym ludzie wypełniają całe centrum Warszawy. Publikowali je także politycy.",
+   "truth": "Wszystko wskazuje na to, że obraz stworzyła sztuczna inteligencja. Układ budynków się nie zgadza, a najwyższego wieżowca w Polsce w ogóle na nim nie ma. Według ratusza w marszu szło około 250 tysięcy osób.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2120646241315078537"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/milion-polakow-na-marszu-niepodleglosci-nie-na-tym-zdjeciu-st9335049"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-11/Marsz-niepodleglej-prawicy"
+    }
+   ]
+  },
+  {
+   "title": "Samolot prezydenta Nawrockiego dostał zakaz lądowania w Warszawie",
+   "when": "Listopad",
+   "story": "30 października prezydent przerwał lot do Senegalu z powodu wydarzeń w Trybunale Konstytucyjnym. Później w sieci pisano, że rząd nie chciał pozwolić mu wylądować w Warszawie.",
+   "truth": "Zaprzeczyły temu Ministerstwo Obrony Narodowej i szef Kancelarii Prezydenta. Samolot wylądował w Warszawie jeszcze tego samego wieczoru.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/rzad-i-kancelaria-prezydenta-potwierdzaja-nie-blokowano-ladowania-nawrockiego-w-warszawie/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/odmowa-ladowania-prezydenckiego-samolotu-w-warszawie-mon-reaguje-st9318075"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-11/nawrocki-samolot-ladowanie"
+    }
+   ]
+  },
+  {
+   "title": "Nastolatka w Kamiennej Górze ranił nożem Ukrainiec",
+   "when": "Sierpień",
+   "story": "Po ataku na 15-latka w Kamiennej Górze rozeszła się wiadomość, że sprawcą jest 16-letni Ukrainiec. Dołączano do niej materiał telewizyjny, w którym nie było o tym mowy.",
+   "truth": "Policja i Ministerstwo Spraw Wewnętrznych podały, że zarówno poszkodowany, jak i zatrzymani są Polakami.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/ukrainiec-zaatakowal-w-kamiennej-gorze-policja-sprawca-jest-polak/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/atak-w-kamiennej-gorze-zatrzymany-16-letni-ukrainiec-policja-odpowiada-st9182721"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-08/Ukrainiec-dzgnal-Polaka-to-klamstwo"
+    }
+   ]
+  },
+  {
+   "title": "Czerwony Ford Mustang to nowe auto służbowe ministra Kierwińskiego",
+   "when": "Marzec",
+   "story": "Europoseł PiS Waldemar Buda opublikował zdjęcie sportowego auta i napisał, że to nowy samochód służbowy szefa Ministerstwa Spraw Wewnętrznych i Administracji.",
+   "truth": "Sąd odebrał ten samochód pijanemu kierowcy. Auto dostała mazowiecka policja, która ma nim ścigać piratów drogowych.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/wypowiedzi/do-kogo-trafi-czerwony-ford-mustang-nie-do-ministra-kierwinskiego/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/nowy-samochod-sluzbowy-szefa-mswia-klamstwo-typowe-dla-budy-st8948585"
+    },
+    {
+     "name": "Instytut Prawdy",
+     "url": "https://x.com/InstytutPrawdy/status/2093545777297506651"
+    }
+   ]
+  },
+  {
+   "title": "Tusk zobowiązał Polskę do utrzymywania ukraińskiej armii przez 10 lat",
+   "when": "Lipiec i sierpień",
+   "story": "W lipcu Michał Woś z PiS napisał, że premier podpisał takie zobowiązanie. W sierpniu internauci dodawali, że zrobił to po cichu kilka dni wcześniej.",
+   "truth": "Premier nie podpisał wtedy żadnej nowej umowy. Chodziło o porozumienie o współpracy z lipca 2024 roku. Zawarto je na 10 lat, ale nie zobowiązuje ono Polski do utrzymywania ukraińskiego wojska.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/polska-bedzie-utrzymywac-ukrainska-armie-nie-podpisano-takiego-zobowiazania/"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-07/wos-wraca-do-umowy-sprzed-dwoch-lat-grafika-manipuluje-trescia-umowy"
+    },
+    {
+     "name": "Instytut Prawdy",
+     "url": "https://x.com/InstytutPrawdy/status/2097904910259917005"
+    }
+   ]
+  },
+  {
+   "title": "Rodzice Zełenskiego dostali 11 milionów dolarów",
+   "when": "Lipiec",
+   "story": "Krążyło nagranie z logo Euronews o tym, że ukraińskie biuro antykorupcyjne znalazło te pieniądze na koncie rodziców prezydenta Ukrainy.",
+   "truth": "Euronews nie opublikował takiego materiału, a biuro nie informowało o takiej sprawie. W nagraniu wykorzystano film, który dotyczył innego śledztwa.",
+   "sources": [
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/swiat/rodzice-zelenskiego-11-milionow-dolarow-i-sledztwo-antykorupcyjne-co-to-za-historia-st9136281"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-07/kolejna-fala-fejkow-o-zelenskim-rosyjska-propaganda-nie-zwalnia"
+    },
+    {
+     "name": "Gnida Project",
+     "url": "https://x.com/gnidaproject/status/2072803149870460968"
+    }
+   ]
+  },
+  {
+   "title": "Ministerstwo Edukacji proponuje szkołom wycieczkę do Lwowa szlakami Bandery",
+   "when": "Maj",
+   "story": "W sieci pokazywano e-mail, w którym ministerstwo miało zachęcać szkoły do wakacyjnego wyjazdu na Ukrainę. W programie było zwiedzanie muzeum Bandery.",
+   "truth": "E-mail wysłał ktoś, kto podszył się pod pracownika ministerstwa i użył zwykłego adresu w Gmailu. Resort ostrzegł szkoły i zgłosił sprawę służbom.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/wycieczka-do-muzeum-bandery-internauci-powoluja-sie-na-falszywe-informacje/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/polska/wycieczka-do-lwowa-szlakami-bandery-men-reaguje-na-falszywke-st9033525"
+    },
+    {
+     "name": "CyberDefence24",
+     "url": "https://x.com/CyberDefence24/status/2057384919634973000"
+    }
+   ]
+  },
+  {
+   "title": "Ukraina szykuje atak na Polskę setką rosyjskich dronów",
+   "when": "Listopad",
+   "story": "Rosyjskojęzyczne kanały pisały, że Ukraina zebrała ponad 100 przejętych dronów, zaatakuje nimi Polskę i zrzuci winę na Rosję. Później powtarzały to także polskie konta.",
+   "truth": "Nie ma na to żadnych dowodów. Informacja pochodzi od blogera, którego ukraiński sąd skazał zaocznie za zdradę stanu. Ukraińcy gromadzą rosyjskie drony, żeby je badać i lepiej się przed nimi bronić.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/ukrainska-prowokacja-z-uzyciem-rosyjskich-dronow-informacje-podal-prokremlowski-bloger/"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-11/ukraina-rosyjskie-drony"
+    },
+    {
+     "name": "Disinfo Digest",
+     "url": "https://x.com/Disinfo_Digest/status/2122307904615129364"
+    }
+   ]
+  },
+  {
+   "title": "Rosyjskie rakiety z 20 listopada wystrzelili Ukraińcy",
+   "when": "Listopad",
+   "story": "Gdy we wschodniej Polsce spadły trzy rakiety, w sieci pisano, że wystrzeliła je Ukraina. Mieli to potwierdzić szefowie CIA i FBI.",
+   "truth": "Żadna z tych agencji niczego takiego nie podała. Nagranie, które miało być dowodem, dotyczyło wybuchu w Przewodowie w 2022 roku. Prokuratura ustaliła, że spadły pociski Ch-101, a używa ich tylko Rosja.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/to-nie-byly-ukrainskie-rakiety-a-amerykanie-nic-nie-potwierdzili/"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-11/rakiety-rosja-ukraina"
+    },
+    {
+     "name": "Disinfo Digest",
+     "url": "https://x.com/Disinfo_Digest/status/2127466803282542714"
+    }
+   ]
+  },
+  {
+   "title": "Ukraińcy w poprawczakach kosztują Polskę 1,2 miliarda złotych rocznie",
+   "when": "Maj",
+   "story": "Taką kwotę podał w wywiadzie Sławomir Mentzen z Konfederacji. Mówił, że państwo zaoszczędziłoby ją, gdyby deportowało tych nieletnich.",
+   "truth": "Według Ministerstwa Sprawiedliwości w zakładach poprawczych przebywa troje nieletnich z Ukrainy, a ich utrzymanie kosztuje 1,3 miliona złotych rocznie. We wszystkich placówkach dla nieletnich jest ich 28, a roczny koszt to około 12 milionów.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/wypowiedzi/utrzymanie-ukraincow-w-poprawczakach-falsz-slawomira-mentzena/"
+    },
+    {
+     "name": "Sprawdzam to",
+     "url": "https://sprawdzamto.pl/artykul/2026-05/mentzen-mowil-o-ukraincach-w-poprawczakach-sprawdzilismy"
+    },
+    {
+     "name": "OKO.press",
+     "url": "https://oko.press/na-zywo/na-zywo-relacja/mentzen-wydajemy-12-mld-zl-na-ukraincow-w-poprawczakach-ordynarne-klamstwo"
+    }
+   ]
+  },
+  {
+   "title": "W gabinecie Zełenskiego odnalazł się skradziony obraz Cézanne’a",
+   "when": "Kwiecień",
+   "story": "W marcu z muzeum pod Parmą skradziono trzy obrazy. Miesiąc później krążyło nagranie z logo BBC News, według którego jeden z nich wisi na ścianie za prezydentem Ukrainy.",
+   "truth": "BBC potwierdziło, że to fałszywka, do której wykorzystano fragmenty prawdziwego reportażu o kradzieży. Na oryginalnym nagraniu za Zełenskim wisi obraz ukraińskiego malarza.",
+   "sources": [
+    {
+     "name": "Demagog",
+     "url": "https://demagog.org.pl/fake_news/skradziony-obraz-nie-pojawil-sie-na-nagraniu-z-zelenskim-uwazaj-na-przerobione-wideo/"
+    },
+    {
+     "name": "Konkret24",
+     "url": "https://konkret24.tvn24.pl/swiat/zelenski-skradziony-obraz-i-relacja-bbc-co-wisialo-w-gabinecie-na-scianie-st9017585"
+    },
+    {
+     "name": "Gnida Project",
+     "url": "https://x.com/gnidaproject/status/2046704755284545980"
+    }
+   ]
+  }
+ ],
+ "numbers": {
+  "posts": 23790,
+  "accounts": 22,
+  "ukraine": 25
+ },
+ "topics": [
+  {
+   "label": "Wojna i Rosja",
+   "share": 25
+  },
+  {
+   "label": "Polityka krajowa",
+   "share": 16
+  },
+  {
+   "label": "Sprawy zagraniczne",
+   "share": 15
+  },
+  {
+   "label": "Bezpieczeństwo",
+   "share": 11
+  },
+  {
+   "label": "Zdrowie",
+   "share": 8
+  },
+  {
+   "label": "Migracja",
+   "share": 7
+  },
+  {
+   "label": "Pozostałe tematy",
+   "share": 18
+  }
+ ],
+ "methods": [
+  {
+   "label": "Fałszywe dane lub twierdzenie",
+   "share": 35
+  },
+  {
+   "label": "Teoria spiskowa lub bezpodstawne oskarżenie",
+   "share": 21
+  },
+  {
+   "label": "Pominięty kontekst",
+   "share": 12
+  },
+  {
+   "label": "Zmyślone zdarzenie",
+   "share": 10
+  },
+  {
+   "label": "Przerobiony lub wygenerowany materiał",
+   "share": 9
+  },
+  {
+   "label": "Zdjęcie lub nagranie w fałszywym kontekście",
+   "share": 8
+  },
+  {
+   "label": "Podszywanie się, zmyślone cytaty i inne",
+   "share": 5
+  }
+ ],
+ "how": [
+  "Wpisy zebrał program, a fałszywe informacje wyszukał w nich i połączył model językowy. Liczby są więc przybliżone. Czterdzieści najczęściej prostowanych informacji sprawdziliśmy osobno, wpis po wpisie. Udziały procentowe liczymy od wszystkich sprostowań, także tych, które się powtarzają.",
+  "Zestawienie pokazuje, co prostowały wybrane przez nas redakcje i osoby, a nie wszystko, co krążyło w sieci. Jedno ze źródeł, serwis Sprawdzam to, prowadzi Telewizja Polska."
+ ],
+ "names_title": "Komu najczęściej prostowano informacje",
+ "names_intro": "Lista obejmuje pierwszych dwadzieścia miejsc. O kolejności decyduje liczba sprostowań, które w 2026 roku opublikowały na platformie X Demagog, Konkret24, FakeNews.pl i Sprawdzam to. Dotyczą one informacji fałszywych lub wprowadzających w błąd. Kto ma tyle samo sprostowań, zajmuje to samo miejsce, dlatego nazw jest więcej niż dwadzieścia.",
+ "names_limits": "Liczba sprostowań zależy też od tego, kogo redakcje sprawdzały i jak dużo ktoś publikuje. Jeśli podobną wypowiedź sprostowano dwa razy, liczymy oba sprostowania. Lista nie mówi nic o zamiarach tych osób. Pominęliśmy wypowiedzi uznane za prawdziwe lub częściowo prawdziwe oraz wpisy, w których ktoś był tylko wspomniany.",
+ "names_note": "Pod każdą nazwą są streszczenia informacji, które sprostowano, a nie cytaty. Dokładne słowa i ocenę znajdziesz we wpisie, do którego prowadzi link.",
+ "names": [
+  {
+   "place": 1,
+   "name": "Włodzimierz Skalik",
+   "handle": "@wlodek_skalik",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2011052096250953912",
+     "text": "Nagranie przedstawia masowe protesty, które wybuchły w ponad 100 dużych miastach USA przeciwko militarnej interwencji Trumpa w Wenezueli."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2016077504721674474",
+     "text": "Zimowa pogoda widoczna na własnym podwórku dowodzi, że globalne ocieplenie nie zachodzi, planeta tylko rzekomo „płonie”, a „religia klimatyzmu” upada."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2016526691909116237",
+     "text": "Biletomat Małopolskiej Karty Aglomeracyjnej w Wieliczce działa jedynie w języku ukraińskim i nie można wybrać innej opcji językowej, więc bez znajomości ukraińskiego nie da się kupić biletu."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2023399285237092682",
+     "text": "Turbiny wiatrowe realnie szkodzą ludziom, bo ich hałas i infradźwięki powodują bezsenność, lęk, zawroty głowy i trwałe wyczerpanie organizmu, co potwierdzają trybunały i sądy w różnych krajach, uznając szkody zdrowotne i zasądzając odszkodowania dla mieszkańców."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2038889030776139860",
+     "text": "Lekarz wojskowy ujawnił, że wśród oficerów marynarki wojennej w służbie czynnej gwałtownie rośnie liczba problemów z sercem związanych ze szczepieniami przeciwko COVID-19: zapalenie mięśnia sercowego wzrosło o 151 proc., choroba serca płucnego o 62 proc., choroba niedokrwienna serca o 69 proc., a niewydolność serca o 973 proc."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2040676645418250566",
+     "text": "Z pożarem krzyża w Warszawie mają związek Żydzi."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2040731174050607501",
+     "text": "W 2025 roku 80% cudzoziemców podejrzanych o udział w przestępczości zorganizowanej w Polsce stanowiły osoby „rosyjskojęzyczne”, a te osoby to Ukraińcy."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2045154184773722387",
+     "text": "Podczas badań nad szczepionką przeciw COVID-19 Pfizer przebadał 270 ciężarnych kobiet, a dane aż 234 z nich zaginęły, mimo to Ministerstwo Zdrowia podawało ten preparat Polkom w ciąży, przekonując, że jest bezpieczny i najlepiej przebadany."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2049807224244191373",
+     "text": "Jedna z warszawskich dzielnic (Praga-Południe) wydała w ubiegłym roku z własnego budżetu na oświatę 22 mln zł na „fundusz pomocy Ukrainie”."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2051678308849332446",
+     "text": "Według Włodzimierza Skalika z zapowiedzi Wołodymyra Zełenskiego o eksporcie nadwyżki uzbrojenia wynika, że Ukraina sprzedaje Europejczykom broń uzyskaną za pieniądze Europejczyków."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2063937788429423030",
+     "text": "Firma Bayer oficjalnie przyznaje, że szczepionki mRNA to terapia genowa, przemianowana, by oszukać opinię publiczną."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2069027624190705945",
+     "text": "35 milionów euro, czyli około 150 milionów złotych, za które miano wybudować giełdę rolniczą w Małopolsce, zostało przeznaczone na cele obronne Ukrainy."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2077770232089690310",
+     "text": "Od lutego 2022 roku na froncie zginęło według szacunków około 2,5 miliona Ukraińców."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2085340619149283513",
+     "text": "Preparaty przeciw COVID-19 nigdy nie były bezpieczne i są terapiami genowymi, które napędzają przerażający wzrost turbo raków, jak twierdzi onkolog Angus Dalgleish."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2086830315331330308",
+     "text": "Po odesłaniu przez Hiszpanię 70 tys. migrantów w Ceucie pozostało ok. 2 tys. osób uznanych przez służby za szczególnie niebezpiecznych – dżihadystów."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2087914078626775375",
+     "text": "Ukraińcy próbują wyłudzać zasiłki socjalne w Polsce poprzez generowanie podwójnego numeru PESEL ze statusem UKR."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2095829374259892324",
+     "text": "Bruksela chce sama decydować o ponad 10 bilionach euro prywatnych oszczędności Europejczyków odłożonych na kontach i skierować je na europejskie inwestycje."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2095859433083658587",
+     "text": "25 mln Ukraińców mieszkających poza krajem to efekt „procesu niszczenia państw i narodów”, który koalicja chętnych chce rozciągnąć również na Polskę."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2099860826244939930",
+     "text": "Nagranie ukraińskiej żony pokazuje, jak jej mąż, skuty kajdankami w wojskowym autobusie, jest zmuszany do wyjazdu na pierwszą linię frontu, a wszyscy mężczyźni zostali zaokrążeni, porwani i skuci kajdankami."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2117197843186266289",
+     "text": "Na murach w Kijowie, Czerniowcach, Krzywym Rogu i Lwowie pojawiły się antypolskie graffiti „Chwała Banderze, śmierć Lachom”, którymi Ukraińcy grożą Polakom."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2118387881022574830",
+     "text": "Obecność niemieckich wojsk w Polsce świadczy o tym, że Polska staje się „bantustanem”."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2128460215116779637",
+     "text": "Radosław Sikorski stwierdził, że Ukraina wygrywa z Rosją, a Polska musi dołączyć do wojny."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2135382422703206622",
+     "text": "Kościół św. Idziego w wiosce Noke w hrabstwie Oxfordshire, który stał od 756 lat, został zniszczony w pożarze przez migrantów w wyniku „ubogacenia kulturowego”."
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "name": "Dariusz Matecki",
+   "handle": "@dariuszmatecki",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2009636215264358650",
+     "text": "Polskie dzieci z przedszkola w Słupsku zostały zmuszone do śpiewania ukraińskiego hymnu, co ma pokazywać, jak teraz wygląda edukacja w Polsce pod rządami minister Barbary Nowackiej."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2023672339800428681",
+     "text": "Nagranie pokazuje, jak Donald Tusk po głosowaniu nad ustawą SAFE wysyła do ambasadora Niemiec SMS o treści „Panie ambasadorze, zadanie wykonane”."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2025915199891365990",
+     "text": "Dzienna stawka żywieniowa imigranta w ośrodku dla uchodźców w Polsce wynosi 140,33 zł, podczas gdy stawka na jednego pacjenta w polskim szpitalu to tylko 16,50 zł."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2052720178958377162",
+     "text": "Rząd Donalda Tuska przyjął Pakt Migracyjny w pełni, bez żadnych zastrzeżeń."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2055181384671785358",
+     "text": "Związek Ukraińców w Polsce (ZUwP) milczy w sprawie zbrodni wołyńskiej."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2061380969429348563",
+     "text": "Unia Europejska bierze miliardowe pożyczki „dla Ukrainy” w ramach programu SAFE, które później będą spłacać Polacy."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2063905391163900278",
+     "text": "Ekipa Tuska chce wyciągnąć z kieszeni ciężko pracujących Polaków aż 4,5 miliarda złotych na specjalne emerytury dla swoich ulubionych „artystów” i celebrytów, takich jak Jaś Kapela czy Barbara Kurdej-Szatan."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2064392083444773153",
+     "text": "Zamykanie polskich elektrowni węglowych to celowy spisek mający uzależnić Polskę od importu energii z Niemiec."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2069072931406377225",
+     "text": "Według raportu o gangach gwałcicieli w Wielkiej Brytanii ofiarami gwałtów padło tam 250 tys. osób."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2069102770817306731",
+     "text": "Wołodymyr Zełenski powiedział „Pier*** Polskę i Polaków”, co ma potwierdzać wypowiedź dziennikarki Arlety Bojke z Kanału Zero."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2072451431748219177",
+     "text": "Właściciel pizzerii we Włoszech został śmiertelnie ugodzony nożem przez imigranta, któremu odmówił darmowej pizzy."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2079916252638634414",
+     "text": "Ani policja, ani prokuratura nie zablokowały możliwości publikacji nagrania z autobusu z Bielska-Białej, a kwestia jego udostępnienia to tylko decyzja MZK."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2085350182200246700",
+     "text": "Według wybranych danych Komendy Głównej Policji, które opublikował poseł PiS Dariusz Matecki, liczba przestępstw popełnianych przez Ukraińców w Polsce jest „szokująca”."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2087479211069936032",
+     "text": "Obecny rząd zmierza do likwidacji polskiego rolnictwa, czego dowodem mają być wzrost kosztów produkcji o 140 proc. i drożejące paliwo przed żniwami."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2100208089731616827",
+     "text": "Dariusz Matecki z PiS twierdzi, że skoro w polskiej ziemi nie brakuje węgla, to da się go tanio wydobyć i opłacalnie sprzedać, a miliardowe straty krajowego górnictwa wynikają z polityki klimatycznej Brukseli."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2107105488135442931",
+     "text": "Czarnoskóry napastnik pobił niemal na śmierć 9-letnią białą dziewczynkę w szkolnym autobusie na Florydzie, co mają potwierdzać nagranie osoby niesionej na noszach, zdjęcie dziewczynki z ranami na twarzy, nagrania płaczących kobiet oraz ujawnione zdjęcia i personalia sprawcy i ofiary."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2109660389113835590",
+     "text": "Czarnoskóry mer Saint-Denis Bally Bagayoko bierze udział w „paleniu Francji”, co ma pokazywać nagranie z nim przy płonącym kontenerze na śmieci podczas blokady liceum."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2118387881022574830",
+     "text": "Obecność niemieckich żołnierzy w Warszawie i ciężarówek wojskowych na polskich autostradach to powód do niepokoju, co ma potwierdzać nagranie rozmowy posła Dariusza Mateckiego z niemieckim żołnierzem."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2124941053325430793",
+     "text": "Nagranie z próby napadu na samochód pokazuje przedmieścia Paryża lub Berlina."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2128534732379996165",
+     "text": "Sąd Rejonowy w Bełchatowie kupił PlayStation za 2,3 tys. zł i gry na tę konsolę, aby sędziowie mogli za publiczne pieniądze zapewnić sobie rozrywkę."
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "name": "Paweł Usiądek",
+   "handle": "@pusiadek",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2019757972973330657",
+     "text": "Unijne rozporządzenie PPWR (Packaging and Packaging Waste Regulation) wprowadzi jednolity system segregacji odpadów we wszystkich państwach członkowskich i zmusi obywateli do segregowania w mieszkaniach odpadów na 11 różnych frakcji."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2021600116889587903",
+     "text": "Unia Europejska przesądziła, że kotły gazowe mają zniknąć z budynków mieszkalnych, ponieważ emitują dwutlenek węgla i nie wpisują się w cel neutralności klimatycznej, a zakaz obejmie najpierw nowe domy od 2030 roku, a następnie wszystkie budynki mieszkalne do 2040 roku."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2047662868456251798",
+     "text": "Były szef toksykologii w Pfizerze w Europie, dr Helmut Sterz, ujawnił, że od 20 000 do 60 000 osób w Niemczech zmarło z powodu szczepionki na COVID-19."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2049879834927538180",
+     "text": "Muzeum Auschwitz usuwa z bloku 15 tablice upamiętniające Polaków, którzy zginęli w obozie, w tym żołnierzy Armii Krajowej i harcerzy, i w ten sposób „eliminuje pamięć o polskich i chrześcijańskich ofiarach”."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2060001524558737783",
+     "text": "Rząd Tuska zamierza zezwalać imigrantom na pobyt bez rozpatrywania wniosków, a mechanizm „milczącej zgody” po 60 dniach od złożenia kompletnego wniosku ma objąć pół miliona wniosków rocznie, składanych najliczniej przez obywateli Ukrainy (288 tys.), Białorusi (45 tys.), Kolumbii (22 tys.), Gruzji (20 tys.), Indii (18 tys.) i Rosji (4,5 tys.)."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2062882591703761254",
+     "text": "W Finlandii można już zostać ukaranym za cytowanie Biblii."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2062912347723722772",
+     "text": "Natalia Panczenko zagroziła w wywiadzie, że jeśli Polacy będą krytykować Ukrainę i ograniczą pomoc socjalną, w Polsce dojdzie do podpaleń, i groźba ta się spełnia, bo Ukraińcy dokonują podpaleń w Polsce."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2072968607881970050",
+     "text": "ZUS otrzyma „klucz do wszystkich danych skarbowych” Polaków i będzie mógł przeglądać je „bez kontroli”."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2079114085853975022",
+     "text": "Polskie rolnictwo przeżywa największy kryzys od czasów reform Leszka Balcerowicza."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2080594073014985171",
+     "text": "Unijny Akt o usługach cyfrowych (DSA) cenzuruje w mediach społecznościowych wpisy krytykujące unijny klimatyzm, masową imigrację i transfery dla Ukrainy, a o wygaszaniu ich zasięgów będą decydować „zaufani sygnaliści”."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2082451081997738371",
+     "text": "Nagranie pokazuje, jak podczas Pol'and'Rock Festival 2026 policja ucieka przed uczestnikami festiwalu, gośćmi Jerzego Owsiaka."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2085048185328652529",
+     "text": "Ukraińcy będą zmieniać nazwy polskich miast, czego chce ukraiński deputowany."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2097218384580481062",
+     "text": "Cudzoziemcy, m.in. Meksykanie, Ukraińcy i Kolumbijczycy, przejmują polski narkobiznes, tworząc „superkartel”."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2098743437252260032",
+     "text": "Ponieważ 4,7 proc. uczniów-cudzoziemców nie otrzymało promocji do następnej klasy w roku szkolnym 2024/2025, po zakończeniu edukacji „utworzą imigranckie niziny społeczne” i będą się radykalizować."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2112441506783011020",
+     "text": "Z danych NFZ wynika, że milion pacjentów umiera w kolejkach do świadczeń zdrowotnych."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2121211567567929429",
+     "text": "Jastrzębska Spółka Węglowa zwalnia 4400 górników, a ich pracę przejmuje ukraińska spółka z kopalniami w Donbasie."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2130663762386690184",
+     "text": "Za udekorowanie balkonu świątecznymi lampkami, puszczanie kolęd i podświetlanego renifera przed domem grozi mandat."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2135812693672227265",
+     "text": "Zdjęcie łodzi pełnej migrantów, dołączone do wpisu posła Konfederacji o polskich wizach pracowniczych, przedstawia osoby, którym Polska wydaje wizy pracownicze."
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "name": "Konrad Berkowicz",
+   "handle": "@konradberkowicz",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2008838944562016291",
+     "text": "Krążące w sieci grafiki to autentyczne zdjęcia przedstawiające zatrzymanego przywódcę Wenezueli Nicolasa Maduro w otoczeniu żołnierzy."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2012524958191116447",
+     "text": "Zdjęcie udostępnione przez posła Konrada Berkowicza przedstawia luksusowy pobyt imigrantów w ośrodku w Lesznowoli."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2019018099090157853",
+     "text": "Fala mrozów i niskie temperatury w Polsce na przełomie stycznia i lutego 2026 roku dowodzą, że zmiana klimatu to bzdura, a planeta nie płonie."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2026326251590328792",
+     "text": "Rządzący najpierw kazali Polakom złomować piece węglowe, a teraz w „Poradniku Bezpieczeństwa” radzą korzystać z ogrzewania bez prądu, co ma dowodzić, że zalecenia te są ze sobą sprzeczne."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2036765923197997518",
+     "text": "Nagranie opublikowane przez Konrada Berkowicza 16 marca 2026 roku przedstawia zniszczone budynki w Tel Awiwie sfilmowane poprzedniego dnia."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2038591487395397926",
+     "text": "Według ogłoszonych przez Bentleya wyników sprzedaży w Europie w 2025 roku Kijów znalazł się na 3. miejscu pod względem sprzedaży samochodów tej marki, których ceny przekraczają 200 000 euro."
+    },
+    {
+     "by": "Konkret24",
+     "url": "https://x.com/konkret24/status/2053481885750177800",
+     "text": "Konrad Berkowicz sugerował, że Warszawa uczciła podpisanie umowy SAFE, wyświetlając europejską symbolikę na Pałacu Kultury i Nauki."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2069102770817306731",
+     "text": "Wołodymyr Zełenski powiedział „Pier*** Polskę i Polaków”, co ma potwierdzać wypowiedź dziennikarki Arlety Bojke z Kanału Zero."
+    },
+    {
+     "by": "Konkret24",
+     "url": "https://x.com/konkret24/status/2071231723937968245",
+     "text": "Nagranie z Francji pokazuje, jak „inżynier” opluł modlących się chrześcijan."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2107489830573576607",
+     "text": "Nagranie osób siedzących w ogródku kawiarni niedaleko płonącego ognia przedstawia aktualne wydarzenia z trwających w październiku 2026 roku protestów we Francji."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2128897131587195023",
+     "text": "Poseł Konfederacji Konrad Berkowicz zasugerował, że młoda kobieta zmarła w związku z gołoledzią i że winę za to ponoszą służby."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2129138728178241680",
+     "text": "Nagranie pokazuje usuwanie z madryckiego placu Puerta del Sol „znikającej wioski nielegalnych imigrantów”, do czego miało dojść po utracie władzy przez lewicę w Hiszpanii."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2129960942246994224",
+     "text": "W Hiszpanii rozpoczęło się wielkie czyszczenie i przeprowadzono 300 operacji deportacyjnych w mniej niż 5 godzin, co ma pokazywać udostępnione nagranie."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2130328792849637489",
+     "text": "Świąteczne iluminacje w Charkowie dowodzą, że w Ukrainie nie brakuje prądu i że kraj nie zmaga się z kryzysem energetycznym."
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "name": "Michał Woś",
+   "handle": "@mwospl",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2051678848081654134",
+     "text": "Ministerstwo Edukacji Narodowej proponuje polskim dzieciom szkolną wycieczkę do Lwowa szlakami Bandery, obejmującą 3 dni w kraju ogarniętym wojną, zwiedzanie Muzeum Bandery i wizytę w szkole „Banderowiec”."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2060254819823042840",
+     "text": "Niemiecki sąd odrzucił ekstradycję do Polski handlarza narkotyków z powodu grożącego mu nieludzkiego traktowania, za co odpowiada Waldemar Żurek jako minister sprawiedliwości."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2061380969429348563",
+     "text": "Unia Europejska bierze miliardowe pożyczki „dla Ukrainy” w ramach programu SAFE, które później będą spłacać Polacy."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2064665949609832668",
+     "text": "Michał Woś napisał, że sztab Mai Chwalińskiej nie otrzymał wsparcia od państwa, pomijając, że wnioski zawodniczki odrzucano za kadencji Kamila Bortniczuka ze względu na brak rokowań."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2066928798738845795",
+     "text": "Nagranie z napadu w Wielkiej Brytanii pokazuje skutki nielegalnej migracji."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2077362551365784058",
+     "text": "Donald Tusk podpisał zobowiązanie, że Polska przez 10 lat będzie utrzymywać wojska ukraińskie."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2080669333617803495",
+     "text": "Orlen w 2025 roku dostarczył Ukrainie 2 433 231 045 litrów oleju napędowego za 7 164 133 404 zł, czyli po ok. 2,94 zł za litr, podczas gdy Polacy płacą na stacjach 7,26–7,85 zł za litr, a więc nawet 3 razy więcej niż Ukraińcy."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2085723149644046572",
+     "text": "Eutanazje w Holandii, których liczba przekroczyła 10 tysięcy na rok, obejmują w niewielkim stopniu ciężko chorych, a głównie starych i niedołężnych."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2093322713175597463",
+     "text": "Giorgia Meloni jako premier Włoch zwróciła się do migrantów słowami: „Jeśli obraża was krzyż lub szopka bożonarodzeniowa, to nie jest to miejsce, w którym powinniście mieszkać!”."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2097354277287080014",
+     "text": "Marine Le Pen zapowiedziała teraz zamykanie meczetów, odbieranie obywatelstwa i wydalanie islamistów."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2112820475101368455",
+     "text": "Małżeństwo 80-latków zostało w nocy obrabowane przez imigrantów w Paryżu, którzy ukradli im telefony, portfele i ubrania, pozostawiając ich upokorzonych w samej bieliźnie."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2123426984197779898",
+     "text": "Naczelnik z CBZC Przemysław Kowalczuk, który zabezpieczał materiały dowodowe w siedzibie TV Republika, złożył po tej akcji wniosek o przejście na emeryturę."
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "name": "Krzysztof Bosak",
+   "handle": "@krzysztofbosak",
+   "claims": [
+    {
+     "by": "Konkret24",
+     "url": "https://x.com/konkret24/status/2021201522999296137",
+     "text": "Krzysztof Bosak twierdzi, że już tak zwana Pizzagate, a nie dopiero afera Jeffreya Epsteina, ujawniła pedofilskie praktyki na szczytach elit w USA."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2024846010560696547",
+     "text": "Działacz Partii Demokratycznej Seth Rich, który miał ujawnić maile z prywatnego serwera Hillary Clinton, od których zaczęło się ujawnianie pedofilskich siatek wewnątrz amerykańskich elit, został z tego powodu zastrzelony niedaleko swojego domu, a oficjalna wersja o napadzie rabunkowym jest niewiarygodna, bo nic mu nie zginęło."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2054894502788149625",
+     "text": "Obywatel Ukrainy może na podstawie specjalnego rozporządzenia kupić w Polsce kamizelkę kuloodporną, a Polacy nie mogą jej kupić bez koncesji na handel bronią, więc są dyskryminowani względem obywateli Ukrainy."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2058873504666198491",
+     "text": "Ustawa o cudzoziemcach poprzez mechanizm milczącej zgody otwiera granice dla każdego i pozwala wpuścić do Polski setki tysięcy imigrantów bez sprawdzenia."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2064271284515819544",
+     "text": "Krzysztof Bosak stwierdził, że w Krakowie jest o jeden meczet za dużo, a obecność meczetów w tym mieście to narastający problem lokalny."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2066838196202221651",
+     "text": "Migranci pogłębiają niż demograficzny w Polsce."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2067610188572479572",
+     "text": "W definicji „praktyk pseudomedycznych” z rządowego projektu nowelizacji ustawy zwanego „lex szarlatan” zmieści się każdy zielarz, a nawet dietetyk, masażysta czy autor internetowego artykułu o domowych sposobach leczenia, a wyłącznie od rozsądku i dobrej woli Rzecznika Praw Pacjenta będzie zależało, których zawodów zakaże."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2075626106582077874",
+     "text": "Krzysztof Bosak twierdzi, że za rakiety Patriot Ukraińcy dziękują Niemcom, a nie Polsce."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2077090753432707555",
+     "text": "W Jales (São Paulo) w Brazylii rodzice Adauto i Ieda Denardi zostali skazani na karę więzienia za domowe nauczanie dwóch córek w wieku 11 i 15 lat, a sędzia zarzucał im brak nauczania o gender, seksualności, tolerancji i różnorodności oraz uznał niechęć starszej córki do brazylijskiej muzyki za dowód braku styczności z różnorodnością kulturową."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2077332347486163111",
+     "text": "Według nowego raportu GUS są w Polsce gminy, w których liczba cudzoziemców jest większa niż liczba Polaków."
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "name": "Ewa Zajączkowska",
+   "handle": "@ewazajaczkowska",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2022306895160041752",
+     "text": "Parlament Europejski zagłosował przeciwko poprawce stwierdzającej, że „tylko biologiczna kobieta może zajść w ciążę” (233 przeciw, 200 za, 107 wstrzymało się), co oznacza, że 340 europosłów na serio sądzi, że również mężczyzna może zajść w ciążę."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2058873504666198491",
+     "text": "Ustawa o cudzoziemcach poprzez mechanizm milczącej zgody otwiera granice dla każdego i pozwala wpuścić do Polski setki tysięcy imigrantów bez sprawdzenia."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2065026258094694718",
+     "text": "Unijne propozycje zmian w refundacjach za sprzęt wojskowy są wymierzone wyłącznie w Polskę, która jest przez UE „sponiewierana”."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2073044091877875937",
+     "text": "Ewa Zajączkowska-Hernik twierdzi, że jeśli matka jest całkowicie zdrowa, a dziecko rodzi się naturalnie, nie ma wskazań do zakraplania noworodkowi oczu, bo robi się to tylko przy rzeczywistej chorobie zakaźnej, a lekarze nie informują matek, że zabieg nie jest konieczny, choć potem dzieciom ropieją oczy i mają problemy ze wzrokiem."
+    },
+    {
+     "by": "Konkret24",
+     "url": "https://x.com/konkret24/status/2074483848176357473",
+     "text": "Szczepionka przeciw HPV to eksperyment medyczny, który powoduje bezpłodność."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2075550611110523331",
+     "text": "Szczepionka przeciw HPV została w wielu krajach zakazana ze względu na powikłania i niepożądane odczyny poszczepienne."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2095044055633916031",
+     "text": "Ukraińcy pracujący i ubezpieczeni w Polsce mają specjalny przywilej, dzięki któremu mogą otrzymać z ZUS 7 tys. zł zasiłku na pogrzeb bliskiej osoby, nawet jeśli nigdy nie mieszkała ona w Polsce."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2105556528552091778",
+     "text": "Rządy Polski i Ukrainy przygotowują umowę, która pozwoli ukraińskim służbom granicznym i celnym działać z pełną swobodą na terytorium Polski, co zagraża bezpieczeństwu państwa."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2122990736811413638",
+     "text": "Zarówno Rosja, jak i Ukraina, mimo zawartych porozumień Mińsk I i Mińsk II, prowadziły działania partyzanckie i zaczepne prowadzące do rozszerzenia konfliktu, więc Ukraina ponosi równą odpowiedzialność za dążenie do wojny i jej przedłużanie."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2131766021052834126",
+     "text": "Przyjęty przez rząd projekt nowelizacji ustawy o cudzoziemcach, przewidujący udzielanie zezwoleń na pobyt czasowy w drodze tzw. milczącej zgody, to otwarcie się Polski na masową migrację i zagrożenie dla bezpieczeństwa kraju."
+    }
+   ]
+  },
+  {
+   "place": 8,
+   "name": "Leszek Miller",
+   "handle": "@leszekmiller",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2023774445999902881",
+     "text": "Ukraiński łyżwiarz figurowy Kyryło Marsak, który upadł 5 razy i przegrał, obwinia rosyjskiego łyżwiarza figurowego Piotra Gumennika o wywieranie na niego presji psychologicznej."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2054562310136696833",
+     "text": "Śledztwo Komisji Europejskiej stwierdziło, że kłamstwem było to, że Péter Szijjártó przekazał informacje Rosjanom."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2061723680569163815",
+     "text": "Nagranie tłumu migrantów zmierzających do Hiszpanii jest skutkiem dekretu wydanego 14 kwietnia przez rząd Pedro Sáncheza."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2061825171766247789",
+     "text": "Zachodnia pomoc dla Ukrainy jest marnowana i idzie na luksusowe jachty."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2064361878395220019",
+     "text": "Wołodymyr Zełenski przyznał, że nie wie, co się stało z 200 miliardami dolarów przekazanymi Ukrainie, a pieniądze z podatków Amerykanów i Europejczyków zaginęły."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2069480611379925130",
+     "text": "Mer Kijowa Kliczko ukrywa w Londynie czterech synów."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2069806503650095508",
+     "text": "Po Majdanie na wschodzie Ukrainy doszło do „wyniszczania ludności rosyjskojęzycznej”."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2103411742642409502",
+     "text": "„New York Times” podał, że na Ukrainie zniknęło 220 mld euro przekazanych przez Unię Europejską."
+    },
+    {
+     "by": "Konkret24",
+     "url": "https://x.com/konkret24/status/2108514789073019187",
+     "text": "Zdjęcie przedstawia przestępcę seksualnego Jeffreya Epsteina szepczącego coś Ursuli von der Leyen."
+    }
+   ]
+  },
+  {
+   "place": 9,
+   "name": "dr coolfonpl",
+   "handle": "@coolfonpl",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2051678848081654134",
+     "text": "Ministerstwo Edukacji Narodowej proponuje polskim dzieciom szkolną wycieczkę do Lwowa szlakami Bandery, obejmującą 3 dni w kraju ogarniętym wojną, zwiedzanie Muzeum Bandery i wizytę w szkole „Banderowiec”."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2056641871607197736",
+     "text": "Według rankingu kłamstw partii politycznych stworzonego przez Demagoga Koalicja Obywatelska kłamie najmniej."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2057038622751162559",
+     "text": "Dyrektor Muzeum Bandery Bohdan Janewicz podziękował na nagraniu ukraińskim organizacjom w Polsce oraz „polskim przyjaciołom” za wsparcie finansowe, dzięki któremu otwarto nową salę muzeum."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2074871726274494917",
+     "text": "Polscy lekarze zarabiają najwięcej w Unii Europejskiej – ich maksymalne zarobki netto wynoszą 20 000–80 000 euro i więcej miesięcznie, czyli 380–1400 proc. średniego wynagrodzenia w kraju, co daje Polsce pierwsze miejsce przed Luksemburgiem i Niemcami."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2107843921078321320",
+     "text": "Na nagraniu Anastasiia Kochnieva, członkini Rady ds. integracji migrantów przy Radzie Miasta Poznań, wyzywa Polskę od „kurew” i zapowiada ustanawianie przez Ukraińców własnych zasad w Polsce."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2120182379377537086",
+     "text": "Sprawca zamachu w Krakowie był powiązany z amerykańskimi najemnikami walczącymi po stronie Ukrainy, czego dowodem ma być naszywka z piracką flagą przypominająca symbol amerykańskiej grupy Forward Observation Group."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2123494074304934186",
+     "text": "Ukraiński żołnierz zastrzelił trzech żołnierzy NATO podczas ćwiczeń na Łotwie."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2130328792849637489",
+     "text": "Świąteczne iluminacje w Charkowie dowodzą, że w Ukrainie nie brakuje prądu i że kraj nie zmaga się z kryzysem energetycznym."
+    }
+   ]
+  },
+  {
+   "place": 9,
+   "name": "Przemysław Czarnek",
+   "handle": "@czarnekp",
+   "claims": [
+    {
+     "by": "Konkret24",
+     "url": "https://x.com/konkret24/status/2031050232650182750",
+     "text": "Polska musi negocjować z Ukrainą, ile ma jej oddać ze środków pozyskanych w ramach programu SAFE."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2031739866300473821",
+     "text": "Benzyna 95 kosztuje na niektórych stacjach już 7,29 zł przy cenie baryłki ropy wynoszącej dziewięćdziesiąt parę dolarów, a gdy Orlenem zarządzał Daniel Obajtek i baryłka kosztowała 120 dolarów, paliwo było tańsze niż obecnie."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2032411352644702632",
+     "text": "Największa firma ciepłownicza w Lublinie, zamiast kupować węgiel w Bogdance, kupuje 150 tys. ton biomasy rocznie w Indonezji."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2045500296391008550",
+     "text": "Obecnie polskie obywatelstwo można standardowo uzyskać już po 3 latach pobytu w Polsce, a projekt PiS wydłuża ten okres do 10 lat."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2059620645101568057",
+     "text": "Za wprowadzenie Stref Czystego Transportu odpowiada Koalicja Obywatelska."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2062813994251903021",
+     "text": "Strażacy wiedzieli, do czyjego mieszkania wchodzą podczas interwencji u matki Karola Nawrockiego w Gdańsku 23 maja 2026 r."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2077709832518549834",
+     "text": "Przemysław Czarnek twierdzi, że Bruksela sprzyja Moskwie, a Europa wraca do zakupów surowców energetycznych od Rosji."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2125568256849109476",
+     "text": "Polska ma największy dług publiczny względem PKB w Unii Europejskiej i jest pod tym względem daleko przed wszystkimi innymi krajami."
+    }
+   ]
+  },
+  {
+   "place": 9,
+   "name": "Sławomir Mentzen",
+   "handle": "@slawomirmentzen",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2056751743925653914",
+     "text": "Sławomir Mentzen stwierdził, że utrzymanie Ukraińców w poprawczakach kosztuje Polskę 1,2 mld zł rocznie."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2061462776975909114",
+     "text": "Ustawa o zabezpieczeniu socjalnym artystów wprowadza dla artystów specjalne przywileje emerytalne."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2063999501078315500",
+     "text": "Sławomir Mentzen twierdził, że Polska jest bardziej rozrzutna niż Skandynawia, porównując wydatki Polski i państw skandynawskich bez uwzględnienia różnic w liczbie ludności."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2092597933342613519",
+     "text": "Minister sprawiedliwości Waldemar Żurek chce wsadzać Polaków do więzienia za to, że nie podobają im się zachowania Ukraińców."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2099792844667879430",
+     "text": "Obywatel Ukrainy może przepracować w swoim kraju 35 lat, przyjechać do Polski na miesiąc, zapłacić jedną składkę i po osiągnięciu wieku emerytalnego otrzymywać pełną dopłatę do polskiej emerytury minimalnej."
+    },
+    {
+     "by": "Konkret24",
+     "url": "https://x.com/konkret24/status/2099883779384827907",
+     "text": "Sławomir Mentzen twierdzi, że lewicowa opozycja w Szwecji zawdzięcza sukces wyborczy imigrantom, a dowodem ma być ulotka w języku arabskim będąca „instrukcją głosowania”, którą dostawali obcokrajowcy."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2105719400745640032",
+     "text": "Sławomir Mentzen, podając liczbę 150 nowo przyjętych do służby w policji osób i pokazując zdjęcia samych policjantek, zasugerował, że nowo przyjęci funkcjonariusze to same kobiety."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2112559656195260452",
+     "text": "W Badenii-Wirtembergii od 2012 roku zawarto ponad 350 małżeństw z nieletnimi, a za Irakijczyków i Afgańczyków wychodzą tam nawet 11-letnie dziewczynki."
+    }
+   ]
+  },
+  {
+   "place": 9,
+   "name": "Karol Nawrocki",
+   "handle": "@nawrockikn",
+   "claims": [
+    {
+     "by": "Konkret24",
+     "url": "https://x.com/konkret24/status/2046256780452168091",
+     "text": "Karol Nawrocki przyjął ślubowanie tylko od dwóch sędziów Trybunału Konstytucyjnego z winy Sejmu."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2090484649709768935",
+     "text": "Rząd w ustawie „lex szarlatan” zakwalifikował do jednej grupy tzw. szarlatanów szkodzących zdrowiu szaleńców oraz tysiące polskich firm i osób zajmujących się zielarstwem, zdrowym odżywianiem czy medycyną komplementarną, a przepisy skonstruowano tak, że wielotysięcznymi karami może zostać obłożony zarówno ktoś, kto sprzedaje zioła czy suplementy, jak i realny szarlatan."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2094726968600412178",
+     "text": "Donald Tusk zapowiedział na Campusie Polska koniec zerowego PIT-u dla osób do 26. roku życia."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2095406444313223268",
+     "text": "Donald Tusk pokazywał się z koszulką z Zondacrypto w czasie, gdy afera wokół tej giełdy osiągała punkt szczytowy."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2104947049460371734",
+     "text": "Zawetowana przez Karola Nawrockiego nowelizacja Prawa ochrony środowiska, ułatwiająca zaskarżanie do sądu administracyjnego uchwał w sprawie programów ochrony powietrza, mogła dawać możliwość blokowania inwestycji."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2122246139940364578",
+     "text": "Karol Nawrocki, wetując ustawę o DSA dotyczącą internetu, obronił Polaków przed cenzurą ze strony rządu."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2123106463279395062",
+     "text": "Zgodnie z zawetowaną przez prezydenta Karola Nawrockiego ustawą wdrażającą DSA z powodu pojedynczego nielegalnego komentarza zablokowany zostanie cały serwis informacyjny, publicystyczny czy edukacyjny."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2128441313871671512",
+     "text": "Karol Nawrocki stwierdził, że ustawa o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży uchyla wymóg przeprowadzenia aborcji w szpitalu i otwiera możliwość wykonania jej w dowolnym miejscu, co stanowi bezpośrednie zagrożenie dla życia i zdrowia kobiety."
+    }
+   ]
+  },
+  {
+   "place": 13,
+   "name": "Wojciech Cejrowski",
+   "handle": "@thecejrowski",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2022340722490233132",
+     "text": "Ziemia jest płaska, co mają potwierdzać Biblia i relacje pracownika Google."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2026620140498944430",
+     "text": "Wojciech Cejrowski twierdzi, że szczepionki obniżają odporność organizmu na następne choroby."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2058911148150251545",
+     "text": "Ukraińcy w Polsce dostają leki, m.in. Jardiance, za darmo, a Polacy muszą za nie płacić, dlatego chory senior z Polski szuka starszej osoby z Ukrainy, która pomogłaby mu zdobyć potrzebny lek bezpłatnie."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2060375618273898621",
+     "text": "Wojciech Cejrowski twierdził, że w ramach programu in vitro masowo „niszczy się” dzieci na różnych etapach procedury, a „dzieci” trafiają do kanalizacji."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2062519742850806066",
+     "text": "Osoby, które zmarły tuż po przyjęciu szczepionki przeciw COVID-19, zapisywano jako „niezaszczepione” ofiary Covidu, bo za „zaszczepionych” uznawano tylko tych, którzy dożyli drugiej dawki, a zdecydowana większość zagrażających życiu powikłań występuje w ciągu 5–14 dni po pierwszym zastrzyku."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2070075818789814664",
+     "text": "Obserwacja Wojciecha Cejrowskiego, że z dwóch samolotów lecących na tej samej wysokości tylko jeden zostawił za sobą białą smugę, jest dowodem na istnienie chemtrails."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2133864668900802735",
+     "text": "Badanie obejmujące 1,7 miliona dzieci wykazało, że zapalenie mięśnia sercowego i zapalenie osierdzia występują wyłącznie u dzieci zaszczepionych na COVID-19 szczepionkami mRNA, a wśród dzieci niezaszczepionych nie odnotowano ani jednego przypadku."
+    }
+   ]
+  },
+  {
+   "place": 13,
+   "name": "Centrum Usług Prawnych",
+   "handle": "@cuprwarszawa",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2048749001407680778",
+     "text": "Ukraińcy podłożyli ładunki wybuchowe, przechwycone na kilka dni przed wyborami na Węgrzech, aby dokonać sabotażu na gazociągu łączącym Węgry z Serbią."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2079204681310470647",
+     "text": "Ukraińska nastolatka obrażana przez mężczyznę w autobusie w Bielsku-Białej jest córką ukraińskiego aktywisty Michała Strelnikova, co ma dowodzić, że incydent był zaplanowaną prowokacją."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2123494074304934186",
+     "text": "Ukraiński żołnierz zastrzelił trzech żołnierzy NATO podczas ćwiczeń na Łotwie."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2123714712256852290",
+     "text": "ABW zatrzymała dwóch Ukraińców w wieku 24 i 25 lat za działalność w Polsce na rzecz ukraińskich służb specjalnych, w tym sabotaż, zbieranie informacji o wojsku i podpalanie aut."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2128489433137861077",
+     "text": "Polacy zapłacą za zwiększone dostawy gazu do Ukrainy realizowane w ramach nowej umowy Orlenu."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2130724390027296906",
+     "text": "Nagranie pokazuje starszego mężczyznę siłą zabieranego na front, bo na Ukrainie do wyłapania na front pozostali już tylko starcy."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2133129062511976786",
+     "text": "Rosja jest na szczycie G20 w Miami, bo jest 8. gospodarką świata, a Ukrainy na nim nie ma, bo jest 60. gospodarką."
+    }
+   ]
+  },
+  {
+   "place": 13,
+   "name": "Piotr Witczak",
+   "handle": "@piotrwitczak_",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2054230118059700677",
+     "text": "Fundacja Cancer Fighters promuje kontrowersyjne szczepionki przeciw HPV i podaje nieprawdziwe informacje, bo nie ma wysokiej jakości dowodów naukowych, które wskazywałyby, że najskuteczniejszym sposobem profilaktyki raka szyjki macicy jest szczepienie przeciw HPV, a lepszą metodą zapobiegania chorobie jest diagnostyka."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2069711830201581613",
+     "text": "Andrew Wakefieldowi nigdy nie udowodniono sfałszowania badań o związku szczepionek z autyzmem, a jego pozew o zniesławienie przeciwko BMJ i Brianowi Deerowi został odrzucony z powodów czysto proceduralnych, a nie merytorycznych."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2069797212180156866",
+     "text": "Liczne badania naukowe, metaanalizy i dane populacyjne konsekwentnie wskazują na wyższe wskaźniki zaburzeń psychicznych w populacji osób LGBT+ (podane bez informacji, że według tych badań przyczyną są czynniki środowiskowe i społeczne)."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2078034292182048885",
+     "text": "Szczepionkę Recombivax HB przeciw WZW B zaakceptowano do podawania milionom niemowląt na podstawie zaledwie 3 badań klinicznych z łącznie 147 uczestnikami, bez grupy kontrolnej, w których bezpieczeństwo monitorowano tylko przez 5 dni."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2103043199132426675",
+     "text": "Podstawowy cykl szczepienia na boreliozę będzie składał się z 3 dawek zawierających toksyczny adiuwant aluminiowy."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2123345436492595268",
+     "text": "Badania naukowe, w tym metaanalizy i przeglądy, wskazują, że toksyczne metale, m.in. glin (aluminium), odpowiadają za pogarszające się zdrowie psychiczne populacji, w szczególności młodych ludzi i dzieci, co ma mieć związek z zamachem w Krakowie dokonanym przez 24-letniego Michała O."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2135673964412244244",
+     "text": "Szczepienia przeciw HPV nie są skuteczne, czego ma dowodzić porównanie wskaźników wyszczepienia w Polsce i Portugalii."
+    }
+   ]
+  },
+  {
+   "place": 16,
+   "name": "Adam Szłapka",
+   "handle": "@adamszlapka",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2008203783176638530",
+     "text": "Adam Szłapka stwierdził, że spadek inflacji z 16,6 proc. w grudniu 2022 roku do 2,4 proc. w grudniu 2025 roku jest zasługą rządzenia obecnego rządu."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2016119005023449480",
+     "text": "Nikt z PiS nie podpisał zaakceptowanego przez Parlament Europejski wniosku o odesłanie umowy UE-Mercosur do TSUE."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2037178007505252771",
+     "text": "Adam Szłapka napisał, że umowa offsetowa dla śmigłowców Apache podpisana w marcu 2026 roku jest pierwszą taką umową."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2049141466354618667",
+     "text": "Adam Szłapka stwierdził, że według danych, które posiada, kolejki w systemie ochrony zdrowia są krótsze niż za czasów rządów Prawa i Sprawiedliwości."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2066869728128160237",
+     "text": "Rząd PiS nielegalnie wydał setki tysięcy wiz, podczas gdy rząd Koalicji 15 października w 2025 roku ponad 25 tys. razy odmówił wjazdu do Polski na granicy zewnętrznej UE, co ma świadczyć o różnicy między tymi rządami."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2133895095338299635",
+     "text": "Budżet Kancelarii Prezesa Rady Ministrów (KPRM) w ustawie budżetowej na 2027 rok jest niższy o 8, prawie 9 proc."
+    }
+   ]
+  },
+  {
+   "place": 17,
+   "name": "Patryk Jaki",
+   "handle": "@patrykjaki",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2034979352593482209",
+     "text": "Wyrok Trybunału Konstytucyjnego z 2025 roku wskazuje, że ETS trzeba wyrzucić do kosza, i wystarczy, że po zmianie władzy zostanie on opublikowany, a system ETS przestanie obowiązywać w Polsce."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2064301489263120713",
+     "text": "Warszawskie zoo, podległe Rafałowi Trzaskowskiemu, sprowadza siano z Niemiec, zamiast kupować je od polskich rolników."
+    },
+    {
+     "by": "Konkret24",
+     "url": "https://x.com/konkret24/status/2098399329237032993",
+     "text": "Patryk Jaki twierdzi, że w drugim co do wielkości mieście Wielkiej Brytanii lokalne władze zakazały mieszkańcom wywieszania flag i chrześcijańskich symboli, a odpowiadają za to wyznawcy islamu."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2127039880706572576",
+     "text": "W dniu zamachu całe Stare Miasto w Krakowie patrolowało w sumie 10 policjantów, a dwóch policjantów było samych w momencie zamachu dlatego, że w tym samym czasie pod Trybunał Konstytucyjny wysłano 141 funkcjonariuszy prewencji policji z Krakowa."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2134000747599868269",
+     "text": "Patryk Jaki w komentarzu o nowych banknotach euro, które mają wejść do obiegu w 2030 roku, błędnie wskazał, jakie budynki są na nich widoczne, i nie wspomniał o konsultacjach społecznych w sprawie ich wzorów."
+    }
+   ]
+  },
+  {
+   "place": 17,
+   "name": "Marek Jakubiak",
+   "handle": "@jakubiak_marek",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2086830147269701887",
+     "text": "Nadchodzi oziębienie, a nie ocieplenie klimatu, co potwierdza fakt, że wiosna 2025 roku była najzimniejsza w historii pomiarów."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2098416448762724443",
+     "text": "W nocy z 10 na 11 września liczne oddziały policji zmierzały do Warszawy w związku z planowaną siłową interwencją w Trybunale Konstytucyjnym i przejęciem tej instytucji."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2100540404193952001",
+     "text": "Mężczyzna z maczetą w Sosnowcu był cudzoziemcem."
+    },
+    {
+     "by": "Konkret24",
+     "url": "https://x.com/konkret24/status/2108553819848069511",
+     "text": "Ukraińcy płacą za paliwo mniej niż Polacy."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2120819007439667621",
+     "text": "W Warszawie policja ogłosiła 9 listopada najwyższy stopień alarmowy i funkcjonariusze są pilnie ściągani do służby."
+    }
+   ]
+  },
+  {
+   "place": 17,
+   "name": "Konfederacja",
+   "handle": "@konfederacja_",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2016847791461429515",
+     "text": "Niemcy przejęły port w Szczecinie."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2065056454080655737",
+     "text": "Bon na zasiedlenie to program stworzony specjalnie dla uchodźców."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2066838196202221651",
+     "text": "Migranci pogłębiają niż demograficzny w Polsce."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2091435279530033643",
+     "text": "Wideo z plaży w hiszpańskiej Cartagenie pokazuje, że fala migrantów z Ceuty dotarła do Hiszpanii kontynentalnej, co jest dowodem „inwazji” na kontynent i zapowiedzią migrantów „na ulicach polskich miast”."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2110266986265510206",
+     "text": "Ministerstwo Spraw Zagranicznych i Radosław Sikorski przedkładają interesy Ukraińców nad interesy Polaków, o czym ma świadczyć dotacja dla ukraińskich weteranów."
+    }
+   ]
+  },
+  {
+   "place": 17,
+   "name": "Mateusz Morawiecki",
+   "handle": "@morawieckim",
+   "claims": [
+    {
+     "by": "Konkret24",
+     "url": "https://x.com/konkret24/status/2012141323990847992",
+     "text": "Mateusz Morawiecki twierdzi, że w czasach rządów Donalda Tuska luka VAT znowu rośnie."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2060352964200722548",
+     "text": "Mateusz Morawiecki przedstawia wzrost zadłużenia samorządów przed 2015 rokiem jako dowód złego zarządzania."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2062171693842342364",
+     "text": "Od momentu wejścia Polski do Unii Europejskiej bezrobocie rosło tylko wtedy, kiedy premierem był Donald Tusk."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2081681006344671464",
+     "text": "Mateusz Morawiecki nie doradzał Donaldowi Tuskowi."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2123401109918077345",
+     "text": "Rząd Donalda Tuska chce sięgnąć po oszczędności emerytalne Polaków zgromadzone w Pracowniczych Planach Kapitałowych (PPK) i przeznaczyć je na państwowe projekty, w tym transformację energetyczną i inwestycje w infrastrukturę, ograbiając Polaków jak w przypadku OFE."
+    }
+   ]
+  },
+  {
+   "place": 17,
+   "name": "Oskar Szafarowicz",
+   "handle": "@szafarowicz2001",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2019018099090157853",
+     "text": "Fala mrozów i niskie temperatury w Polsce na przełomie stycznia i lutego 2026 roku dowodzą, że zmiana klimatu to bzdura, a planeta nie płonie."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2040676645418250566",
+     "text": "Krzyż w Warszawie został celowo podpalony przez osoby trzecie."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2078102092938367099",
+     "text": "Media milczą o aktach agresji Ukraińców wobec Polaków: zgwałceniu Polki w Płocku przez 18-letniego Ukraińca, pobiciu dwóch Polaków w Bielsku-Białej przez 24-letniego Ukraińca i kopnięciu w twarz 11-letniego chłopaka w Krakowie przez 37-letniego Ukraińca."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2083198911347343831",
+     "text": "Dziennikarze byli na miejscu upadku niezidentyfikowanego obiektu w pobliżu miejscowości Tarnawa-Kolonia przed 6:00, a służby pojawiły się tam dopiero o 7:00."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2115518965258899856",
+     "text": "Premier Donald Tusk podczas wizyty w Indiach zobowiązał Polskę do przyjęcia większej grupy migrantów z Indii."
+    }
+   ]
+  },
+  {
+   "place": 17,
+   "name": "Jacek Wilk",
+   "handle": "@jacekwilkpl",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2013977279450210701",
+     "text": "Nagranie przedstawia otyłego ukraińskiego kierownika magazynu żywności w wojskowym mundurze, który w wywiadzie telewizyjnym twierdzi, że wróg kradnie Ukraińcom żywność."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2019395286255186086",
+     "text": "Pandemia COVID-19 została zaplanowana już w 2015 roku, czego dowodem ma być mail „Preparing for pandemics” przesłany do Jeffreya Epsteina 20 marca 2015 r."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2054839129339265215",
+     "text": "Iniekcje mRNA to jedno z największych rakotwórczych narażeń w historii, napędzane przez 17 mechanizmów promujących raka."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2108135328426979404",
+     "text": "Jacek Wilk twierdzi, że nowe dane dotyczące amerykańskiej młodzieży dowodzą, że mija „moda na LGBT”."
+    },
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2116106544341283157",
+     "text": "Wśród nieszczepionych dzieci liczba przypadków autyzmu jest znikoma w porównaniu do dzieci szczepionych."
+    }
+   ]
+  },
+  {
+   "place": 17,
+   "name": "Tomasz Zieliński",
+   "handle": "@tzielinski1967",
+   "claims": [
+    {
+     "by": "Demagog",
+     "url": "https://x.com/DemagogPL/status/2042189402407875030",
+     "text": "Krzyż przed kościołem św. Maksymiliana Marii Kolbego w Warszawie oraz kościół w kanadyjskim Saint-Ours nie zapaliły się same, lecz zostały celowo podpalone."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2078162822262137320",
+     "text": "Ukraina legalizuje pornografię."
+    },
+    {
+     "by": "Konkret24",
+     "url": "https://x.com/konkret24/status/2087885622316875963",
+     "text": "Nagranie pokazuje kolejny kościół w Kanadzie spalony przez muzułmańskiego imigranta, a podobnych przypadków świątyń podpalonych lub zdewastowanych w ostatnich latach było już około 100."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2096901295584223690",
+     "text": "Nagranie starszego Brytyjczyka zszokowanego tym, co widzi z okna swojego domu, pokazuje „nową rzeczywistość” Londynu."
+    },
+    {
+     "by": "Sprawdzam to",
+     "url": "https://x.com/sprawdzamto_pl/status/2104632237203345906",
+     "text": "Nagranie udostępnione przez posła PiS pokazuje muzułmańską modlitwę, która odbyła się w chrześcijańskim kościele w Niemczech."
+    }
+   ]
+  }
+ ]
+}
