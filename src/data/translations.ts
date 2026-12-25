@@ -39,17 +39,15 @@ export const VERDICT_ORDER: VerdictType[] = [
 export const SUB_SCORE_LABELS: Record<string, string> = {
   falsehood: 'Fałszywość twierdzeń',
   technique: 'Techniki manipulacji',
-  reach: 'Zasięg',
   repeat: 'Powtarzalność',
-  community_notes: 'Community Notes',
+  reach: 'Zasięg',
 };
 
 export const SUB_SCORE_WEIGHTS: Record<string, number> = {
-  falsehood: 0.40,
-  technique: 0.30,
+  falsehood: 0.42,
+  technique: 0.32,
+  repeat: 0.21,
   reach: 0.05,
-  repeat: 0.20,
-  community_notes: 0.05,
 };
 
 export const DISCLAIMER = 'FejKing ocenia TREŚĆ postów, nie osoby. Każde twierdzenie jest weryfikowane wobec publicznie dostępnych źródeł. Ranking nie przypisuje intencji ani nie nazywa nikogo kłamcą. Niska pozycja w rankingu nie oznacza wiarygodności — oznacza jedynie mniej oflagowanych twierdzeń w danym tygodniu.';

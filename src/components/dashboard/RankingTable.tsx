@@ -6,7 +6,7 @@ import CategoryBadge from '../common/CategoryBadge';
 import { SUB_SCORE_LABELS } from '../../data/translations';
 import type { EnrichedProfile } from '../../types';
 
-type SortKey = 'rank' | 'score' | 'falsehood' | 'technique' | 'reach' | 'repeat' | 'community_notes' | 'total_views';
+type SortKey = 'rank' | 'score' | 'falsehood' | 'technique' | 'repeat' | 'reach' | 'total_views';
 
 export default function RankingTable() {
   const { profiles } = useData();
@@ -114,7 +114,7 @@ export default function RankingTable() {
                 <td className="px-2 py-2.5 hidden sm:table-cell">
                   <CategoryBadge category={p.category} />
                 </td>
-                {(['falsehood', 'technique', 'reach', 'repeat', 'community_notes'] as const).map((key) => (
+                {(['falsehood', 'technique', 'repeat', 'reach'] as const).map((key) => (
                   <td key={key} className="px-2 py-2.5 hidden lg:table-cell">
                     <SubScoreBar value={p.sub_scores[key]} />
                   </td>

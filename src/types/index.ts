@@ -14,9 +14,8 @@ export interface TopFakePost {
 export interface SubScores {
   falsehood: number;
   technique: number;
-  reach: number;
   repeat: number;
-  community_notes: number;
+  reach: number;
 }
 
 export type VerdictType =
@@ -38,7 +37,6 @@ export interface ProfileData {
   flagged_posts: number;
   total_views: number;
   total_rts: number;
-  community_notes_count: number;
   top_fake: TopFakePost;
   techniques: string[];
   verdicts_summary: VerdictsSummary;

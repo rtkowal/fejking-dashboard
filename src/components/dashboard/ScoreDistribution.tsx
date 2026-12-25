@@ -11,7 +11,7 @@ export default function ScoreDistribution() {
   const data = useMemo(() => {
     const counts = new Array(10).fill(0);
     profiles.forEach((p) => {
-      const idx = Math.min(Math.floor(p.score / 10), 9);
+      const idx = Math.max(Math.ceil(p.score / 10) - 1, 0);
       counts[idx]++;
     });
     return BUCKETS.map((name, i) => ({ name, count: counts[i], color: COLORS[i] }));

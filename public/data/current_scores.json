@@ -1,13 +1,12 @@
 [
   {
     "handle": "@waldemar_buda",
-    "score": 28.5,
+    "score": 30.0,
     "sub_scores": {
       "falsehood": 50.0,
       "technique": 13.4,
-      "reach": 4.2,
       "repeat": 21.4,
-      "community_notes": 0.0
+      "reach": 4.2
     },
     "total_posts": 7,
     "flagged_posts": 1,
@@ -39,18 +38,16 @@
     },
     "total_views": 15681,
     "total_rts": 166,
-    "community_notes_count": 0,
     "rank": 1
   },
   {
     "handle": "@krzysztofbosak",
-    "score": 24.6,
+    "score": 25.8,
     "sub_scores": {
       "falsehood": 33.3,
       "technique": 13.7,
-      "reach": 43.6,
       "repeat": 25.0,
-      "community_notes": 0.0
+      "reach": 43.6
     },
     "total_posts": 6,
     "flagged_posts": 1,
@@ -82,18 +79,16 @@
     },
     "total_views": 108579,
     "total_rts": 270,
-    "community_notes_count": 0,
     "rank": 2
   },
   {
     "handle": "@MorawieckiM",
-    "score": 24.5,
+    "score": 25.6,
     "sub_scores": {
       "falsehood": 26.0,
       "technique": 13.0,
-      "reach": 83.4,
       "repeat": 30.0,
-      "community_notes": 0.0
+      "reach": 83.4
     },
     "total_posts": 10,
     "flagged_posts": 2,
@@ -127,18 +122,16 @@
     },
     "total_views": 454413,
     "total_rts": 1487,
-    "community_notes_count": 0,
     "rank": 3
   },
   {
     "handle": "@BoguckiZbigniew",
-    "score": 16.6,
+    "score": 17.4,
     "sub_scores": {
       "falsehood": 24.0,
       "technique": 0.0,
-      "reach": 40.9,
       "repeat": 25.0,
-      "community_notes": 0.0
+      "reach": 40.9
     },
     "total_posts": 6,
     "flagged_posts": 1,
@@ -169,18 +162,16 @@
     },
     "total_views": 102155,
     "total_rts": 1966,
-    "community_notes_count": 0,
     "rank": 4
   },
   {
     "handle": "@KonradBerkowicz",
-    "score": 14.3,
+    "score": 14.8,
     "sub_scores": {
       "falsehood": 14.3,
       "technique": 0.0,
-      "reach": 86.2,
       "repeat": 21.4,
-      "community_notes": 0.0
+      "reach": 86.2
     },
     "total_posts": 7,
     "flagged_posts": 1,
@@ -205,18 +196,16 @@
     },
     "total_views": 563754,
     "total_rts": 2558,
-    "community_notes_count": 0,
     "rank": 5
   },
   {
     "handle": "@Kpelczynska",
-    "score": 14.0,
+    "score": 14.5,
     "sub_scores": {
       "falsehood": 13.0,
       "technique": 0.0,
-      "reach": 91.1,
       "repeat": 21.4,
-      "community_notes": 0.0
+      "reach": 91.1
     },
     "total_posts": 7,
     "flagged_posts": 1,
@@ -247,18 +236,16 @@
     },
     "total_views": 911501,
     "total_rts": 396,
-    "community_notes_count": 0,
     "rank": 6
   },
   {
     "handle": "@RafalBochenek",
-    "score": 13.0,
+    "score": 13.5,
     "sub_scores": {
       "falsehood": 16.4,
       "technique": 0.0,
-      "reach": 62.9,
       "repeat": 16.7,
-      "community_notes": 0.0
+      "reach": 62.9
     },
     "total_posts": 9,
     "flagged_posts": 1,
@@ -289,18 +276,16 @@
     },
     "total_views": 169752,
     "total_rts": 320,
-    "community_notes_count": 0,
     "rank": 7
   },
   {
     "handle": "@EwaZajaczkowska",
-    "score": 12.9,
+    "score": 13.4,
     "sub_scores": {
       "falsehood": 14.0,
       "technique": 0.0,
-      "reach": 79.3,
       "repeat": 16.7,
-      "community_notes": 0.0
+      "reach": 79.3
     },
     "total_posts": 9,
     "flagged_posts": 1,
@@ -330,18 +315,16 @@
     },
     "total_views": 353520,
     "total_rts": 5409,
-    "community_notes_count": 0,
     "rank": 8
   },
   {
     "handle": "@motykamilosz",
-    "score": 9.5,
+    "score": 9.8,
     "sub_scores": {
       "falsehood": 9.2,
       "technique": 0.0,
-      "reach": 74.0,
       "repeat": 10.7,
-      "community_notes": 0.0
+      "reach": 74.0
     },
     "total_posts": 14,
     "flagged_posts": 1,
@@ -372,18 +355,16 @@
     },
     "total_views": 255508,
     "total_rts": 1238,
-    "community_notes_count": 0,
     "rank": 9
   },
   {
     "handle": "@krzysztofbrejza",
-    "score": 9.4,
+    "score": 9.8,
     "sub_scores": {
       "falsehood": 14.4,
       "technique": 0.0,
-      "reach": 17.2,
       "repeat": 13.6,
-      "community_notes": 0.0
+      "reach": 17.2
     },
     "total_posts": 11,
     "flagged_posts": 1,
@@ -414,18 +395,16 @@
     },
     "total_views": 59002,
     "total_rts": 1008,
-    "community_notes_count": 0,
     "rank": 10
   },
   {
     "handle": "@JKowalski_posel",
-    "score": 7.9,
+    "score": 8.3,
     "sub_scores": {
       "falsehood": 11.7,
       "technique": 0.0,
-      "reach": 4.8,
       "repeat": 15.0,
-      "community_notes": 0.0
+      "reach": 4.8
     },
     "total_posts": 10,
     "flagged_posts": 1,
@@ -451,18 +430,16 @@
     },
     "total_views": 17487,
     "total_rts": 112,
-    "community_notes_count": 0,
     "rank": 11
   },
   {
     "handle": "@SlawomirMentzen",
-    "score": 7.6,
+    "score": 7.8,
     "sub_scores": {
       "falsehood": 6.7,
       "technique": 0.0,
-      "reach": 99.0,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 99.0
     },
     "total_posts": 9,
     "flagged_posts": 0,
@@ -492,18 +469,16 @@
     },
     "total_views": 4113613,
     "total_rts": 1520,
-    "community_notes_count": 0,
     "rank": 12
   },
   {
     "handle": "@jciesz",
-    "score": 7.5,
+    "score": 7.7,
     "sub_scores": {
       "falsehood": 10.0,
       "technique": 0.0,
-      "reach": 70.7,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 70.7
     },
     "total_posts": 6,
     "flagged_posts": 0,
@@ -527,18 +502,16 @@
     },
     "total_views": 209179,
     "total_rts": 1038,
-    "community_notes_count": 0,
     "rank": 13
   },
   {
     "handle": "@GiertychRoman",
-    "score": 6.3,
+    "score": 6.4,
     "sub_scores": {
       "falsehood": 5.0,
       "technique": 0.0,
-      "reach": 85.4,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 85.4
     },
     "total_posts": 12,
     "flagged_posts": 0,
@@ -568,18 +541,16 @@
     },
     "total_views": 519624,
     "total_rts": 6254,
-    "community_notes_count": 0,
     "rank": 14
   },
   {
     "handle": "@adamSzlapka",
-    "score": 5.3,
+    "score": 5.4,
     "sub_scores": {
       "falsehood": 2.4,
       "technique": 0.0,
-      "reach": 87.1,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 87.1
     },
     "total_posts": 8,
     "flagged_posts": 0,
@@ -604,18 +575,16 @@
     },
     "total_views": 613953,
     "total_rts": 1966,
-    "community_notes_count": 0,
     "rank": 15
   },
   {
     "handle": "@michalrachon",
-    "score": 4.9,
+    "score": 5.0,
     "sub_scores": {
       "falsehood": 5.7,
       "technique": 0.0,
-      "reach": 51.8,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 51.8
     },
     "total_posts": 7,
     "flagged_posts": 0,
@@ -644,58 +613,16 @@
     },
     "total_views": 131344,
     "total_rts": 1038,
-    "community_notes_count": 0,
     "rank": 16
   },
   {
-    "handle": "@DanielObajtek",
-    "score": 4.9,
-    "sub_scores": {
-      "falsehood": 3.3,
-      "technique": 0.0,
-      "reach": 71.2,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 9,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "Nie potrafili poradzić sobie z rosnącymi cenami paliw, więc - na pokaz, bez żadnego merytorycznego uzasadnienia - zatrzymują doświadczonych managerów, dzięki którym paliwo latem i jesienią 2023 roku k",
-      "url": "https://x.com/DanielObajtek/status/2107011762763514232",
-      "views": 124602,
-      "verdicts": [
-        {
-          "claim": "Cena paliwa latem i jesienią 2023 roku wynosiła poniżej 6 złotych za litr.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "W drugiej połowie września 2023 roku ceny paliw w Polsce spadły poniżej 6 zł za litr. Średnia cena benzyny 95-oktanowej wynosiła 5,99 zł/l, a oleju napędowego 5,99 zł/l. W niektórych regionach, takich jak Lubelszczyzna i Górny Śląsk, ceny były jeszcze niższe. Jednak w październiku 2023 roku ceny paliw zaczęły ponownie rosnąć, a na przełomie października i listopada 2023 roku tankowanie poniżej 6 zł/l stało się rzadkością."
-        },
-        {
-          "claim": "W okresie lata i jesieni 2023 roku cena baryłki ropy naftowej wynosiła około 100 dolarów, a kurs wymiany dolara wynosił około 4,20 złotego.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "Dane z września 2023 roku wskazują, że średnia cena baryłki ropy naftowej wynosiła 92,15 USD, a średni kurs dolara amerykańskiego względem złotego polskiego wynosił 4,3033 PLN. W październiku 2023 roku średnia cena baryłki ropy naftowej wzrosła do 88,73 USD, a średni kurs dolara spadł do 4,27085 PLN. Chociaż w tych miesiącach ceny były nieco niższe niż 100 USD za baryłkę i kurs dolara nie osiągnął 4,20 PLN, twierdzenie jest w dużej mierze prawdziwe."
-        }
-      ]
-    },
-    "techniques": [],
-    "verdicts_summary": {
-      "TRUE": 6,
-      "MOSTLY_TRUE": 3,
-      "NOT_SEARCHED": 5
-    },
-    "total_views": 214733,
-    "total_rts": 1458,
-    "community_notes_count": 0,
-    "rank": 17
-  },
-  {
     "handle": "@MNiedorozwoju",
-    "score": 4.8,
+    "score": 5.0,
     "sub_scores": {
       "falsehood": 10.0,
       "technique": 0.0,
-      "reach": 15.5,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 15.5
     },
     "total_posts": 4,
     "flagged_posts": 0,
@@ -724,18 +651,54 @@
     },
     "total_views": 56783,
     "total_rts": 131,
-    "community_notes_count": 0,
+    "rank": 17
+  },
+  {
+    "handle": "@DanielObajtek",
+    "score": 4.9,
+    "sub_scores": {
+      "falsehood": 3.3,
+      "technique": 0.0,
+      "repeat": 0.0,
+      "reach": 71.2
+    },
+    "total_posts": 9,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "Nie potrafili poradzić sobie z rosnącymi cenami paliw, więc - na pokaz, bez żadnego merytorycznego uzasadnienia - zatrzymują doświadczonych managerów, dzięki którym paliwo latem i jesienią 2023 roku k",
+      "url": "https://x.com/DanielObajtek/status/2107011762763514232",
+      "views": 124602,
+      "verdicts": [
+        {
+          "claim": "Cena paliwa latem i jesienią 2023 roku wynosiła poniżej 6 złotych za litr.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "W drugiej połowie września 2023 roku ceny paliw w Polsce spadły poniżej 6 zł za litr. Średnia cena benzyny 95-oktanowej wynosiła 5,99 zł/l, a oleju napędowego 5,99 zł/l. W niektórych regionach, takich jak Lubelszczyzna i Górny Śląsk, ceny były jeszcze niższe. Jednak w październiku 2023 roku ceny paliw zaczęły ponownie rosnąć, a na przełomie października i listopada 2023 roku tankowanie poniżej 6 zł/l stało się rzadkością."
+        },
+        {
+          "claim": "W okresie lata i jesieni 2023 roku cena baryłki ropy naftowej wynosiła około 100 dolarów, a kurs wymiany dolara wynosił około 4,20 złotego.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "Dane z września 2023 roku wskazują, że średnia cena baryłki ropy naftowej wynosiła 92,15 USD, a średni kurs dolara amerykańskiego względem złotego polskiego wynosił 4,3033 PLN. W październiku 2023 roku średnia cena baryłki ropy naftowej wzrosła do 88,73 USD, a średni kurs dolara spadł do 4,27085 PLN. Chociaż w tych miesiącach ceny były nieco niższe niż 100 USD za baryłkę i kurs dolara nie osiągnął 4,20 PLN, twierdzenie jest w dużej mierze prawdziwe."
+        }
+      ]
+    },
+    "techniques": [],
+    "verdicts_summary": {
+      "TRUE": 6,
+      "MOSTLY_TRUE": 3,
+      "NOT_SEARCHED": 5
+    },
+    "total_views": 214733,
+    "total_rts": 1458,
     "rank": 18
   },
   {
     "handle": "@Morgenstern616",
-    "score": 4.7,
+    "score": 4.8,
     "sub_scores": {
       "falsehood": 4.0,
       "technique": 0.0,
-      "reach": 62.0,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 62.0
     },
     "total_posts": 7,
     "flagged_posts": 0,
@@ -759,7 +722,6 @@
     },
     "total_views": 166377,
     "total_rts": 2177,
-    "community_notes_count": 0,
     "rank": 19
   },
   {
@@ -768,9 +730,8 @@
     "sub_scores": {
       "falsehood": 0.0,
       "technique": 0.0,
-      "reach": 94.0,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 94.0
     },
     "total_posts": 16,
     "flagged_posts": 0,
@@ -799,7 +760,6 @@
     },
     "total_views": 1506145,
     "total_rts": 2303,
-    "community_notes_count": 0,
     "rank": 20
   },
   {
@@ -808,9 +768,8 @@
     "sub_scores": {
       "falsehood": 0.0,
       "technique": 0.0,
-      "reach": 90.2,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 90.2
     },
     "total_posts": 16,
     "flagged_posts": 0,
@@ -838,7 +797,6 @@
     },
     "total_views": 839967,
     "total_rts": 1952,
-    "community_notes_count": 0,
     "rank": 21
   },
   {
@@ -847,9 +805,8 @@
     "sub_scores": {
       "falsehood": 0.0,
       "technique": 0.0,
-      "reach": 88.2,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 88.2
     },
     "total_posts": 6,
     "flagged_posts": 0,
@@ -878,7 +835,6 @@
     },
     "total_views": 684143,
     "total_rts": 723,
-    "community_notes_count": 0,
     "rank": 22
   },
   {
@@ -887,9 +843,8 @@
     "sub_scores": {
       "falsehood": 0.0,
       "technique": 0.0,
-      "reach": 81.2,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 81.2
     },
     "total_posts": 3,
     "flagged_posts": 0,
@@ -917,7 +872,6 @@
     },
     "total_views": 396379,
     "total_rts": 1900,
-    "community_notes_count": 0,
     "rank": 23
   },
   {
@@ -926,9 +880,8 @@
     "sub_scores": {
       "falsehood": 1.4,
       "technique": 0.0,
-      "reach": 60.6,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 60.6
     },
     "total_posts": 18,
     "flagged_posts": 0,
@@ -958,58 +911,16 @@
     },
     "total_views": 161089,
     "total_rts": 1767,
-    "community_notes_count": 0,
     "rank": 24
   },
   {
-    "handle": "@szachmad",
-    "score": 3.3,
-    "sub_scores": {
-      "falsehood": 0.0,
-      "technique": 0.0,
-      "reach": 65.9,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 8,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "U inspektora Krzysztofa Ogrońskiego stabilnie! Zaginęły mu teczki... Nieudacznicy. \n\n\"Teczki z prowadzonej obserwacji zaginęły w Wydziale Techniki Operacyjnej KSP, a po kilku miesiącach intensywnych p",
-      "url": "https://x.com/szachmad/status/2107365152295125347",
-      "views": 7598,
-      "verdicts": [
-        {
-          "claim": "Prokuratura prowadzi postępowanie w sprawie zaginięcia i odnalezienia teczek z Wydziału Techniki Operacyjnej KSP.",
-          "verdict": "NOT_SEARCHED",
-          "evidence_summary": ""
-        },
-        {
-          "claim": "Teczki z prowadzonej obserwacji zaginęły w Wydziale Techniki Operacyjnej Komendy Stołecznej Policji i odnalazły się po kilku miesiącach poszukiwań.",
-          "verdict": "TRUE",
-          "evidence_summary": "W marcu 2025 roku odnaleziono pięć teczek zawierających 22 dokumenty o klauzuli 'poufne' w jednym z pomieszczeń Wydziału Techniki Operacyjnej Komendy Stołecznej Policji. Dokumenty te zaginęły na początku 2025 roku, a ich poszukiwania trwały kilka miesięcy. Sprawa jest obecnie przedmiotem śledztwa prowadzonego przez prokuraturę."
-        }
-      ]
-    },
-    "techniques": [],
-    "verdicts_summary": {
-      "NOT_SEARCHED": 5,
-      "UNVERIFIABLE": 6,
-      "TRUE": 4
-    },
-    "total_views": 181714,
-    "total_rts": 938,
-    "community_notes_count": 0,
-    "rank": 25
-  },
-  {
     "handle": "@widzimysiejutro",
-    "score": 3.3,
+    "score": 3.4,
     "sub_scores": {
       "falsehood": 2.5,
       "technique": 0.0,
-      "reach": 46.3,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 46.3
     },
     "total_posts": 4,
     "flagged_posts": 0,
@@ -1038,7 +949,44 @@
     },
     "total_views": 115727,
     "total_rts": 1173,
-    "community_notes_count": 0,
+    "rank": 25
+  },
+  {
+    "handle": "@szachmad",
+    "score": 3.3,
+    "sub_scores": {
+      "falsehood": 0.0,
+      "technique": 0.0,
+      "repeat": 0.0,
+      "reach": 65.9
+    },
+    "total_posts": 8,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "U inspektora Krzysztofa Ogrońskiego stabilnie! Zaginęły mu teczki... Nieudacznicy. \n\n\"Teczki z prowadzonej obserwacji zaginęły w Wydziale Techniki Operacyjnej KSP, a po kilku miesiącach intensywnych p",
+      "url": "https://x.com/szachmad/status/2107365152295125347",
+      "views": 7598,
+      "verdicts": [
+        {
+          "claim": "Prokuratura prowadzi postępowanie w sprawie zaginięcia i odnalezienia teczek z Wydziału Techniki Operacyjnej KSP.",
+          "verdict": "NOT_SEARCHED",
+          "evidence_summary": ""
+        },
+        {
+          "claim": "Teczki z prowadzonej obserwacji zaginęły w Wydziale Techniki Operacyjnej Komendy Stołecznej Policji i odnalazły się po kilku miesiącach poszukiwań.",
+          "verdict": "TRUE",
+          "evidence_summary": "W marcu 2025 roku odnaleziono pięć teczek zawierających 22 dokumenty o klauzuli 'poufne' w jednym z pomieszczeń Wydziału Techniki Operacyjnej Komendy Stołecznej Policji. Dokumenty te zaginęły na początku 2025 roku, a ich poszukiwania trwały kilka miesięcy. Sprawa jest obecnie przedmiotem śledztwa prowadzonego przez prokuraturę."
+        }
+      ]
+    },
+    "techniques": [],
+    "verdicts_summary": {
+      "NOT_SEARCHED": 5,
+      "UNVERIFIABLE": 6,
+      "TRUE": 4
+    },
+    "total_views": 181714,
+    "total_rts": 938,
     "rank": 26
   },
   {
@@ -1047,9 +995,8 @@
     "sub_scores": {
       "falsehood": 2.4,
       "technique": 0.0,
-      "reach": 44.3,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 44.3
     },
     "total_posts": 34,
     "flagged_posts": 0,
@@ -1074,7 +1021,6 @@
     },
     "total_views": 110360,
     "total_rts": 135,
-    "community_notes_count": 0,
     "rank": 27
   },
   {
@@ -1083,9 +1029,8 @@
     "sub_scores": {
       "falsehood": 0.0,
       "technique": 0.0,
-      "reach": 62.1,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 62.1
     },
     "total_posts": 4,
     "flagged_posts": 0,
@@ -1114,7 +1059,6 @@
     },
     "total_views": 166621,
     "total_rts": 139,
-    "community_notes_count": 0,
     "rank": 28
   },
   {
@@ -1123,9 +1067,8 @@
     "sub_scores": {
       "falsehood": 3.3,
       "technique": 0.0,
-      "reach": 28.7,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 28.7
     },
     "total_posts": 5,
     "flagged_posts": 0,
@@ -1155,58 +1098,16 @@
     },
     "total_views": 76959,
     "total_rts": 1051,
-    "community_notes_count": 0,
     "rank": 29
   },
   {
-    "handle": "@barbaraanowacka",
-    "score": 2.7,
-    "sub_scores": {
-      "falsehood": 0.0,
-      "technique": 0.0,
-      "reach": 53.3,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 4,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "W Szczecinie powstanie Okręgowa Komisja Egzaminacyjna! \nDo tej pory województwo zachodniopomorskie podlegało OKE w Poznaniu. Podjęłam decyzję, że od 1 stycznia 2027 roku nowa OKE w Szczecinie będzie o",
-      "url": "https://x.com/barbaraanowacka/status/2107117609019703599",
-      "views": 4412,
-      "verdicts": [
-        {
-          "claim": "Województwo zachodniopomorskie jest obecnie obsługiwane przez Okręgową Komisję Egzaminacyjną w Poznaniu.",
-          "verdict": "NOT_SEARCHED",
-          "evidence_summary": ""
-        },
-        {
-          "claim": "W Szczecinie ma zostać utworzona Okręgowa Komisja Egzaminacyjna.",
-          "verdict": "TRUE",
-          "evidence_summary": "Minister Edukacji Barbara Nowacka ogłosiła, że od 1 stycznia 2027 roku w Szczecinie rozpocznie działalność Okręgowa Komisja Egzaminacyjna, która będzie obsługiwać województwa zachodniopomorskie i lubuskie. Decyzja ta została ogłoszona podczas konferencji prasowej w dniu 5 października 2026 roku."
-        }
-      ]
-    },
-    "techniques": [],
-    "verdicts_summary": {
-      "NOT_SEARCHED": 4,
-      "TRUE": 2,
-      "UNVERIFIABLE": 1
-    },
-    "total_views": 135899,
-    "total_rts": 315,
-    "community_notes_count": 0,
-    "rank": 30
-  },
-  {
     "handle": "@marekgrobarczyk",
-    "score": 2.7,
+    "score": 2.8,
     "sub_scores": {
       "falsehood": 3.3,
       "technique": 0.0,
-      "reach": 27.5,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 27.5
     },
     "total_posts": 5,
     "flagged_posts": 0,
@@ -1236,7 +1137,44 @@
     },
     "total_views": 74944,
     "total_rts": 2276,
-    "community_notes_count": 0,
+    "rank": 30
+  },
+  {
+    "handle": "@barbaraanowacka",
+    "score": 2.7,
+    "sub_scores": {
+      "falsehood": 0.0,
+      "technique": 0.0,
+      "repeat": 0.0,
+      "reach": 53.3
+    },
+    "total_posts": 4,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "W Szczecinie powstanie Okręgowa Komisja Egzaminacyjna! \nDo tej pory województwo zachodniopomorskie podlegało OKE w Poznaniu. Podjęłam decyzję, że od 1 stycznia 2027 roku nowa OKE w Szczecinie będzie o",
+      "url": "https://x.com/barbaraanowacka/status/2107117609019703599",
+      "views": 4412,
+      "verdicts": [
+        {
+          "claim": "Województwo zachodniopomorskie jest obecnie obsługiwane przez Okręgową Komisję Egzaminacyjną w Poznaniu.",
+          "verdict": "NOT_SEARCHED",
+          "evidence_summary": ""
+        },
+        {
+          "claim": "W Szczecinie ma zostać utworzona Okręgowa Komisja Egzaminacyjna.",
+          "verdict": "TRUE",
+          "evidence_summary": "Minister Edukacji Barbara Nowacka ogłosiła, że od 1 stycznia 2027 roku w Szczecinie rozpocznie działalność Okręgowa Komisja Egzaminacyjna, która będzie obsługiwać województwa zachodniopomorskie i lubuskie. Decyzja ta została ogłoszona podczas konferencji prasowej w dniu 5 października 2026 roku."
+        }
+      ]
+    },
+    "techniques": [],
+    "verdicts_summary": {
+      "NOT_SEARCHED": 4,
+      "TRUE": 2,
+      "UNVERIFIABLE": 1
+    },
+    "total_views": 135899,
+    "total_rts": 315,
     "rank": 31
   },
   {
@@ -1245,9 +1183,8 @@
     "sub_scores": {
       "falsehood": 2.0,
       "technique": 0.0,
-      "reach": 35.6,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 35.6
     },
     "total_posts": 9,
     "flagged_posts": 0,
@@ -1277,8 +1214,41 @@
     },
     "total_views": 90375,
     "total_rts": 313,
-    "community_notes_count": 0,
     "rank": 32
+  },
+  {
+    "handle": "@JSaryuszWolski",
+    "score": 2.6,
+    "sub_scores": {
+      "falsehood": 3.6,
+      "technique": 0.0,
+      "repeat": 0.0,
+      "reach": 21.4
+    },
+    "total_posts": 12,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "„Zacinający się tandem francusko-niemiecki.\n\nPowstaje pytanie, co robić z rozpychającymi się we francusko-niemieckim układzie Niemcami. Francja jest w słabej pozycji – ma olbrzymi dług publiczny i cią",
+      "url": "https://x.com/JSaryuszWolski/status/2107411654002544679",
+      "views": 1694,
+      "verdicts": [
+        {
+          "claim": "Francja ma wysoki poziom długu publicznego i doświadcza częstych zmian rządów.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "Dług publiczny Francji osiągnął rekordowy poziom 119% PKB w 2026 roku, najwyższy od 1946 roku. Wzrost długu jest wynikiem utrzymujących się deficytów budżetowych i rosnących kosztów obsługi długu. W 2026 roku koszty obsługi długu wyniosły około 79 miliardów euro. W 2026 roku Francja doświadczyła zmiany rządu, gdy premier Sébastien Lecornu objął urząd po Emmanuelu Macronie. Jednakże, w porównaniu z innymi krajami, zmiany rządów we Francji nie są szczególnie częste."
+        }
+      ]
+    },
+    "techniques": [],
+    "verdicts_summary": {
+      "UNVERIFIABLE": 3,
+      "MOSTLY_TRUE": 4,
+      "NOT_SEARCHED": 4,
+      "TRUE": 7
+    },
+    "total_views": 65105,
+    "total_rts": 1489,
+    "rank": 33
   },
   {
     "handle": "@Dariusz_Jonski",
@@ -1286,9 +1256,8 @@
     "sub_scores": {
       "falsehood": 3.5,
       "technique": 0.0,
-      "reach": 20.8,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 20.8
     },
     "total_posts": 19,
     "flagged_posts": 0,
@@ -1318,125 +1287,16 @@
     },
     "total_views": 64118,
     "total_rts": 875,
-    "community_notes_count": 0,
-    "rank": 33
-  },
-  {
-    "handle": "@JSaryuszWolski",
-    "score": 2.5,
-    "sub_scores": {
-      "falsehood": 3.6,
-      "technique": 0.0,
-      "reach": 21.4,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 12,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "„Zacinający się tandem francusko-niemiecki.\n\nPowstaje pytanie, co robić z rozpychającymi się we francusko-niemieckim układzie Niemcami. Francja jest w słabej pozycji – ma olbrzymi dług publiczny i cią",
-      "url": "https://x.com/JSaryuszWolski/status/2107411654002544679",
-      "views": 1694,
-      "verdicts": [
-        {
-          "claim": "Francja ma wysoki poziom długu publicznego i doświadcza częstych zmian rządów.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "Dług publiczny Francji osiągnął rekordowy poziom 119% PKB w 2026 roku, najwyższy od 1946 roku. Wzrost długu jest wynikiem utrzymujących się deficytów budżetowych i rosnących kosztów obsługi długu. W 2026 roku koszty obsługi długu wyniosły około 79 miliardów euro. W 2026 roku Francja doświadczyła zmiany rządu, gdy premier Sébastien Lecornu objął urząd po Emmanuelu Macronie. Jednakże, w porównaniu z innymi krajami, zmiany rządów we Francji nie są szczególnie częste."
-        }
-      ]
-    },
-    "techniques": [],
-    "verdicts_summary": {
-      "UNVERIFIABLE": 3,
-      "MOSTLY_TRUE": 4,
-      "NOT_SEARCHED": 4,
-      "TRUE": 7
-    },
-    "total_views": 65105,
-    "total_rts": 1489,
-    "community_notes_count": 0,
     "rank": 34
   },
   {
-    "handle": "@Bart_Wielinski",
-    "score": 2.4,
-    "sub_scores": {
-      "falsehood": 1.1,
-      "technique": 0.0,
-      "reach": 38.3,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 10,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "Były szef BND Hanning miał szpiegować dla Azerbejdżanu...\n\nGorzej nie dało się upaść",
-      "url": "https://x.com/Bart_Wielinski/status/2107572857110696122",
-      "views": 752,
-      "verdicts": [
-        {
-          "claim": "Były szef BND Hanning był oskarżany o szpiegowanie dla Azerbejdżanu.",
-          "verdict": "MOSTLY_TRUE",
-          "evidence_summary": "August Hanning, były szef niemieckiego wywiadu BND, został aresztowany pod zarzutem szpiegostwa i zdrady stanu. Prokuratura federalna oskarża go o przekazywanie tajnych dokumentów wywiadowczych obcemu wywiadowi, w tym przygotowanie analizy dla pracownika zagranicznego aparatu wywiadowczego. Chociaż nie ujawniono, dla którego kraju przygotowano tę analizę, niektóre media sugerują, że mogło to być dla Azerbejdżanu. Niemniej jednak, brak jednoznacznych dowodów na potwierdzenie tej tezy."
-        }
-      ]
-    },
-    "techniques": [],
-    "verdicts_summary": {
-      "MOSTLY_TRUE": 1,
-      "UNVERIFIABLE": 5,
-      "NOT_SEARCHED": 2,
-      "TRUE": 8
-    },
-    "total_views": 96041,
-    "total_rts": 2020,
-    "community_notes_count": 0,
-    "rank": 35
-  },
-  {
-    "handle": "@trzaskowski_",
-    "score": 2.4,
-    "sub_scores": {
-      "falsehood": 0.0,
-      "technique": 0.0,
-      "reach": 47.0,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 4,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "O najważniejszych lokalnych sprawach na Local Trends w Poznaniu - razem z przyjaciółmi z Ruchu Samorządowego @takdlapolski 💪\n\nDzięki za dobre spotkanie i rozmowę. Razem jesteśmy silniejsi, razem możem",
-      "url": "https://x.com/trzaskowski_/status/2105924596247437687",
-      "views": 15980,
-      "verdicts": [
-        {
-          "claim": "Local Trends Europejskie Forum Samorządowe odbędzie się w dniach 1-2 października 2026 w Poznań Congress Center.",
-          "verdict": "TRUE",
-          "evidence_summary": "Local Trends – Europejskie Forum Samorządowe odbędzie się w dniach 1-2 października 2026 roku w Poznań Congress Center.  Wydarzenie to stanowi platformę wymiany doświadczeń oraz budowania współpracy między samorządami, biznesem i sektorem nauki w celu wspierania rozwoju miast i regionów. "
-        }
-      ]
-    },
-    "techniques": [],
-    "verdicts_summary": {
-      "NOT_SEARCHED": 4,
-      "TRUE": 1,
-      "UNVERIFIABLE": 1
-    },
-    "total_views": 117654,
-    "total_rts": 690,
-    "community_notes_count": 0,
-    "rank": 36
-  },
-  {
     "handle": "@XKubiak",
-    "score": 2.3,
+    "score": 2.4,
     "sub_scores": {
       "falsehood": 5.0,
       "technique": 0.0,
-      "reach": 6.9,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 6.9
     },
     "total_posts": 5,
     "flagged_posts": 0,
@@ -1466,18 +1326,83 @@
     },
     "total_views": 26857,
     "total_rts": 231,
-    "community_notes_count": 0,
+    "rank": 35
+  },
+  {
+    "handle": "@Bart_Wielinski",
+    "score": 2.4,
+    "sub_scores": {
+      "falsehood": 1.1,
+      "technique": 0.0,
+      "repeat": 0.0,
+      "reach": 38.3
+    },
+    "total_posts": 10,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "Były szef BND Hanning miał szpiegować dla Azerbejdżanu...\n\nGorzej nie dało się upaść",
+      "url": "https://x.com/Bart_Wielinski/status/2107572857110696122",
+      "views": 752,
+      "verdicts": [
+        {
+          "claim": "Były szef BND Hanning był oskarżany o szpiegowanie dla Azerbejdżanu.",
+          "verdict": "MOSTLY_TRUE",
+          "evidence_summary": "August Hanning, były szef niemieckiego wywiadu BND, został aresztowany pod zarzutem szpiegostwa i zdrady stanu. Prokuratura federalna oskarża go o przekazywanie tajnych dokumentów wywiadowczych obcemu wywiadowi, w tym przygotowanie analizy dla pracownika zagranicznego aparatu wywiadowczego. Chociaż nie ujawniono, dla którego kraju przygotowano tę analizę, niektóre media sugerują, że mogło to być dla Azerbejdżanu. Niemniej jednak, brak jednoznacznych dowodów na potwierdzenie tej tezy."
+        }
+      ]
+    },
+    "techniques": [],
+    "verdicts_summary": {
+      "MOSTLY_TRUE": 1,
+      "UNVERIFIABLE": 5,
+      "NOT_SEARCHED": 2,
+      "TRUE": 8
+    },
+    "total_views": 96041,
+    "total_rts": 2020,
+    "rank": 36
+  },
+  {
+    "handle": "@trzaskowski_",
+    "score": 2.4,
+    "sub_scores": {
+      "falsehood": 0.0,
+      "technique": 0.0,
+      "repeat": 0.0,
+      "reach": 47.0
+    },
+    "total_posts": 4,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "O najważniejszych lokalnych sprawach na Local Trends w Poznaniu - razem z przyjaciółmi z Ruchu Samorządowego @takdlapolski 💪\n\nDzięki za dobre spotkanie i rozmowę. Razem jesteśmy silniejsi, razem możem",
+      "url": "https://x.com/trzaskowski_/status/2105924596247437687",
+      "views": 15980,
+      "verdicts": [
+        {
+          "claim": "Local Trends Europejskie Forum Samorządowe odbędzie się w dniach 1-2 października 2026 w Poznań Congress Center.",
+          "verdict": "TRUE",
+          "evidence_summary": "Local Trends – Europejskie Forum Samorządowe odbędzie się w dniach 1-2 października 2026 roku w Poznań Congress Center.  Wydarzenie to stanowi platformę wymiany doświadczeń oraz budowania współpracy między samorządami, biznesem i sektorem nauki w celu wspierania rozwoju miast i regionów. "
+        }
+      ]
+    },
+    "techniques": [],
+    "verdicts_summary": {
+      "NOT_SEARCHED": 4,
+      "TRUE": 1,
+      "UNVERIFIABLE": 1
+    },
+    "total_views": 117654,
+    "total_rts": 690,
     "rank": 37
   },
   {
     "handle": "@KoronyPolskiej",
-    "score": 2.0,
+    "score": 2.1,
     "sub_scores": {
       "falsehood": 3.3,
       "technique": 0.0,
-      "reach": 14.0,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 14.0
     },
     "total_posts": 14,
     "flagged_posts": 0,
@@ -1502,7 +1427,6 @@
     },
     "total_views": 54813,
     "total_rts": 933,
-    "community_notes_count": 0,
     "rank": 38
   },
   {
@@ -1511,9 +1435,8 @@
     "sub_scores": {
       "falsehood": 0.0,
       "technique": 0.0,
-      "reach": 38.7,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 38.7
     },
     "total_posts": 5,
     "flagged_posts": 0,
@@ -1542,18 +1465,16 @@
     },
     "total_views": 97084,
     "total_rts": 655,
-    "community_notes_count": 0,
     "rank": 39
   },
   {
     "handle": "@a_dziemianowicz",
-    "score": 1.8,
+    "score": 1.9,
     "sub_scores": {
       "falsehood": 3.0,
       "technique": 0.0,
-      "reach": 12.2,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 12.2
     },
     "total_posts": 10,
     "flagged_posts": 0,
@@ -1578,7 +1499,6 @@
     },
     "total_views": 52624,
     "total_rts": 211,
-    "community_notes_count": 0,
     "rank": 40
   },
   {
@@ -1587,9 +1507,8 @@
     "sub_scores": {
       "falsehood": 0.0,
       "technique": 0.0,
-      "reach": 36.4,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 36.4
     },
     "total_posts": 4,
     "flagged_posts": 0,
@@ -1618,7 +1537,6 @@
     },
     "total_views": 92111,
     "total_rts": 949,
-    "community_notes_count": 0,
     "rank": 41
   },
   {
@@ -1627,9 +1545,8 @@
     "sub_scores": {
       "falsehood": 0.0,
       "technique": 0.0,
-      "reach": 28.2,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 28.2
     },
     "total_posts": 3,
     "flagged_posts": 0,
@@ -1657,7 +1574,6 @@
     },
     "total_views": 76056,
     "total_rts": 172,
-    "community_notes_count": 0,
     "rank": 42
   },
   {
@@ -1666,9 +1582,8 @@
     "sub_scores": {
       "falsehood": 2.5,
       "technique": 0.0,
-      "reach": 5.4,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 5.4
     },
     "total_posts": 7,
     "flagged_posts": 0,
@@ -1698,7 +1613,6 @@
     },
     "total_views": 20014,
     "total_rts": 489,
-    "community_notes_count": 0,
     "rank": 43
   },
   {
@@ -1707,9 +1621,8 @@
     "sub_scores": {
       "falsehood": 0.0,
       "technique": 0.0,
-      "reach": 23.7,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 23.7
     },
     "total_posts": 3,
     "flagged_posts": 0,
@@ -1738,7 +1651,6 @@
     },
     "total_views": 68615,
     "total_rts": 1533,
-    "community_notes_count": 0,
     "rank": 44
   },
   {
@@ -1747,9 +1659,8 @@
     "sub_scores": {
       "falsehood": 1.7,
       "technique": 0.0,
-      "reach": 8.7,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 8.7
     },
     "total_posts": 7,
     "flagged_posts": 0,
@@ -1779,53 +1690,16 @@
     },
     "total_views": 38728,
     "total_rts": 721,
-    "community_notes_count": 0,
     "rank": 45
   },
   {
-    "handle": "@jakubiak_marek",
-    "score": 1.1,
-    "sub_scores": {
-      "falsehood": 0.0,
-      "technique": 0.0,
-      "reach": 21.0,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 3,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "Bądźmy fair, Panie Sikorski pokaż Pan Katarskie faktury na 800 000 Euro czy $. https://t.co/BDTgwI5zFQ\n\n[TEKST Z OBRAZKA]: Miała być sensacja a wyszło jak zwykle. Podkręcona przez ekipę szczydło spód ",
-      "url": "https://x.com/jakubiak_marek/status/2107011201620451780",
-      "views": 42884,
-      "verdicts": [
-        {
-          "claim": "Marek Jakubiak zażądał od pana Sikorskiego pokazania faktur katarskich na kwotę 800 000 euro lub dolarów.",
-          "verdict": "TRUE",
-          "evidence_summary": "Marek Jakubiak opublikował na Twitterze wpis, w którym zażądał od Radosława Sikorskiego okazania faktur katarskich na kwotę 800 000 euro lub dolarów. Wpis ten został opublikowany 5 października 2026 roku."
-        }
-      ]
-    },
-    "techniques": [],
-    "verdicts_summary": {
-      "TRUE": 1,
-      "UNVERIFIABLE": 2,
-      "NOT_SEARCHED": 1
-    },
-    "total_views": 64518,
-    "total_rts": 737,
-    "community_notes_count": 0,
-    "rank": 46
-  },
-  {
     "handle": "@Kaminski_M_",
-    "score": 1.0,
+    "score": 1.1,
     "sub_scores": {
       "falsehood": 1.5,
       "technique": 0.0,
-      "reach": 8.5,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 8.5
     },
     "total_posts": 10,
     "flagged_posts": 0,
@@ -1855,7 +1729,39 @@
     },
     "total_views": 37120,
     "total_rts": 907,
-    "community_notes_count": 0,
+    "rank": 46
+  },
+  {
+    "handle": "@jakubiak_marek",
+    "score": 1.1,
+    "sub_scores": {
+      "falsehood": 0.0,
+      "technique": 0.0,
+      "repeat": 0.0,
+      "reach": 21.0
+    },
+    "total_posts": 3,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "Bądźmy fair, Panie Sikorski pokaż Pan Katarskie faktury na 800 000 Euro czy $. https://t.co/BDTgwI5zFQ\n\n[TEKST Z OBRAZKA]: Miała być sensacja a wyszło jak zwykle. Podkręcona przez ekipę szczydło spód ",
+      "url": "https://x.com/jakubiak_marek/status/2107011201620451780",
+      "views": 42884,
+      "verdicts": [
+        {
+          "claim": "Marek Jakubiak zażądał od pana Sikorskiego pokazania faktur katarskich na kwotę 800 000 euro lub dolarów.",
+          "verdict": "TRUE",
+          "evidence_summary": "Marek Jakubiak opublikował na Twitterze wpis, w którym zażądał od Radosława Sikorskiego okazania faktur katarskich na kwotę 800 000 euro lub dolarów. Wpis ten został opublikowany 5 października 2026 roku."
+        }
+      ]
+    },
+    "techniques": [],
+    "verdicts_summary": {
+      "TRUE": 1,
+      "UNVERIFIABLE": 2,
+      "NOT_SEARCHED": 1
+    },
+    "total_views": 64518,
+    "total_rts": 737,
     "rank": 47
   },
   {
@@ -1864,9 +1770,8 @@
     "sub_scores": {
       "falsehood": 0.0,
       "technique": 0.0,
-      "reach": 10.8,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 10.8
     },
     "total_posts": 6,
     "flagged_posts": 0,
@@ -1890,8 +1795,105 @@
     },
     "total_views": 50984,
     "total_rts": 946,
-    "community_notes_count": 0,
     "rank": 48
+  },
+  {
+    "handle": "@Gasiuk_Pihowicz",
+    "score": 0.3,
+    "sub_scores": {
+      "falsehood": 0.0,
+      "technique": 0.0,
+      "repeat": 0.0,
+      "reach": 6.8
+    },
+    "total_posts": 5,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "Szwecja wyśle do Polski systemy Patriot na wschodnią granicę w ramach misji NATO. Tak wygląda solidarność w praktyce: silna Polska, silna Europa i sojusznicy, na których możemy liczyć. Tack Sverige! 🇵",
+      "url": "https://x.com/Gasiuk_Pihowicz/status/2107467946175951256",
+      "views": 2845,
+      "verdicts": [
+        {
+          "claim": "Szwecja zaplanowała wysłanie do Polski systemów Patriot na wschodnią granicę w ramach misji NATO.",
+          "verdict": "TRUE",
+          "evidence_summary": "Szwecja ogłosiła wysłanie systemów obrony powietrznej Patriot oraz około 100 żołnierzy do Polski w ramach misji NATO. Misja rozpocznie się 1 grudnia 2026 roku i potrwa siedem miesięcy. Celem jest ochrona węzła logistycznego NATO na lotnisku w Rzeszowie-Jasionce, kluczowego dla transportu pomocy dla Ukrainy."
+        }
+      ]
+    },
+    "techniques": [],
+    "verdicts_summary": {
+      "TRUE": 6,
+      "UNVERIFIABLE": 2
+    },
+    "total_views": 26212,
+    "total_rts": 152,
+    "rank": 49
+  },
+  {
+    "handle": "@RepublikaTV",
+    "score": 0.3,
+    "sub_scores": {
+      "falsehood": 0.0,
+      "technique": 0.0,
+      "repeat": 0.0,
+      "reach": 6.2
+    },
+    "total_posts": 20,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "Telewizja Republika składa pozew przeciwko ludziom TVN. Chodzi o kłamstwa kolportowane na temat Republiki\n\n#włączprawdę #TVRepublika \n\nhttps://t.co/5iisBLXXDf",
+      "url": "https://x.com/RepublikaTV/status/2107571597124977058",
+      "views": 452,
+      "verdicts": [
+        {
+          "claim": "Telewizja Republika złożyła pozew przeciwko pracownikom TVN.",
+          "verdict": "TRUE",
+          "evidence_summary": "Telewizja Republika złożyła pozew przeciwko TVN w związku z rzekomymi kłamstwami na temat stacji, dotyczącymi wielomilionowych wpłat Zondacrypto. Michał Rachoń potwierdził na platformie X, że oprócz pozwów cywilnych, zawiadomią również odpowiednie instytucje o popełnieniu przestępstw, nieuczciwej konkurencji, domagając się odszkodowań nie tylko od redakcji, ale także od osób zaangażowanych w tę kampanię kłamstw."
+        }
+      ]
+    },
+    "techniques": [],
+    "verdicts_summary": {
+      "UNVERIFIABLE": 9,
+      "TRUE": 13,
+      "NOT_SEARCHED": 6
+    },
+    "total_views": 23419,
+    "total_rts": 97,
+    "rank": 50
+  },
+  {
+    "handle": "@TheCejrowski",
+    "score": 0.3,
+    "sub_scores": {
+      "falsehood": 0.0,
+      "technique": 0.0,
+      "repeat": 0.0,
+      "reach": 5.7
+    },
+    "total_posts": 4,
+    "flagged_posts": 0,
+    "top_fake": {
+      "text": "https://t.co/QGG9N0AzM8 https://t.co/1IkulAeIBy\n\n[TEKST Z OBRAZKA]: \"Antysystem\" na szczycie. Książka Lisickiego i Cejrowskiego numerem 1 w Świecie Książki Dodano: 3 października 20:23 Książka Pawła L",
+      "url": "https://x.com/TheCejrowski/status/2107463315433865700",
+      "views": 3497,
+      "verdicts": [
+        {
+          "claim": "Książka Pawła Lisickiego i Wojciecha Cejrowskiego pt. \"Antysystem\" zajmowała pierwsze miejsce w kategorii literatury faktu na stronie księgarni Świat Książki w dniu 3 października 2026 roku.",
+          "verdict": "TRUE",
+          "evidence_summary": "Książka \"Antysystem\" autorstwa Pawła Lisickiego i Wojciecha Cejrowskiego zajmowała pierwsze miejsce w kategorii literatury faktu na stronie księgarni Świat Książki w dniu 3 października 2026 roku. Informację tę potwierdzają artykuły na stronach Dziennik Polityczny  oraz Do Rzeczy ."
+        }
+      ]
+    },
+    "techniques": [],
+    "verdicts_summary": {
+      "TRUE": 1,
+      "UNVERIFIABLE": 2,
+      "NOT_SEARCHED": 3
+    },
+    "total_views": 20938,
+    "total_rts": 6,
+    "rank": 51
   },
   {
     "handle": "@JanMencwel",
@@ -1899,9 +1901,8 @@
     "sub_scores": {
       "falsehood": 0.0,
       "technique": 0.0,
-      "reach": 5.1,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 5.1
     },
     "total_posts": 5,
     "flagged_posts": 0,
@@ -1930,111 +1931,6 @@
     },
     "total_views": 18686,
     "total_rts": 71,
-    "community_notes_count": 0,
-    "rank": 49
-  },
-  {
-    "handle": "@TheCejrowski",
-    "score": 0.3,
-    "sub_scores": {
-      "falsehood": 0.0,
-      "technique": 0.0,
-      "reach": 5.7,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 4,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "https://t.co/QGG9N0AzM8 https://t.co/1IkulAeIBy\n\n[TEKST Z OBRAZKA]: \"Antysystem\" na szczycie. Książka Lisickiego i Cejrowskiego numerem 1 w Świecie Książki Dodano: 3 października 20:23 Książka Pawła L",
-      "url": "https://x.com/TheCejrowski/status/2107463315433865700",
-      "views": 3497,
-      "verdicts": [
-        {
-          "claim": "Książka Pawła Lisickiego i Wojciecha Cejrowskiego pt. \"Antysystem\" zajmowała pierwsze miejsce w kategorii literatury faktu na stronie księgarni Świat Książki w dniu 3 października 2026 roku.",
-          "verdict": "TRUE",
-          "evidence_summary": "Książka \"Antysystem\" autorstwa Pawła Lisickiego i Wojciecha Cejrowskiego zajmowała pierwsze miejsce w kategorii literatury faktu na stronie księgarni Świat Książki w dniu 3 października 2026 roku. Informację tę potwierdzają artykuły na stronach Dziennik Polityczny  oraz Do Rzeczy ."
-        }
-      ]
-    },
-    "techniques": [],
-    "verdicts_summary": {
-      "TRUE": 1,
-      "UNVERIFIABLE": 2,
-      "NOT_SEARCHED": 3
-    },
-    "total_views": 20938,
-    "total_rts": 6,
-    "community_notes_count": 0,
-    "rank": 50
-  },
-  {
-    "handle": "@RepublikaTV",
-    "score": 0.3,
-    "sub_scores": {
-      "falsehood": 0.0,
-      "technique": 0.0,
-      "reach": 6.2,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 20,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "Telewizja Republika składa pozew przeciwko ludziom TVN. Chodzi o kłamstwa kolportowane na temat Republiki\n\n#włączprawdę #TVRepublika \n\nhttps://t.co/5iisBLXXDf",
-      "url": "https://x.com/RepublikaTV/status/2107571597124977058",
-      "views": 452,
-      "verdicts": [
-        {
-          "claim": "Telewizja Republika złożyła pozew przeciwko pracownikom TVN.",
-          "verdict": "TRUE",
-          "evidence_summary": "Telewizja Republika złożyła pozew przeciwko TVN w związku z rzekomymi kłamstwami na temat stacji, dotyczącymi wielomilionowych wpłat Zondacrypto. Michał Rachoń potwierdził na platformie X, że oprócz pozwów cywilnych, zawiadomią również odpowiednie instytucje o popełnieniu przestępstw, nieuczciwej konkurencji, domagając się odszkodowań nie tylko od redakcji, ale także od osób zaangażowanych w tę kampanię kłamstw."
-        }
-      ]
-    },
-    "techniques": [],
-    "verdicts_summary": {
-      "UNVERIFIABLE": 9,
-      "TRUE": 13,
-      "NOT_SEARCHED": 6
-    },
-    "total_views": 23419,
-    "total_rts": 97,
-    "community_notes_count": 0,
-    "rank": 51
-  },
-  {
-    "handle": "@Gasiuk_Pihowicz",
-    "score": 0.3,
-    "sub_scores": {
-      "falsehood": 0.0,
-      "technique": 0.0,
-      "reach": 6.8,
-      "repeat": 0.0,
-      "community_notes": 0.0
-    },
-    "total_posts": 5,
-    "flagged_posts": 0,
-    "top_fake": {
-      "text": "Szwecja wyśle do Polski systemy Patriot na wschodnią granicę w ramach misji NATO. Tak wygląda solidarność w praktyce: silna Polska, silna Europa i sojusznicy, na których możemy liczyć. Tack Sverige! 🇵",
-      "url": "https://x.com/Gasiuk_Pihowicz/status/2107467946175951256",
-      "views": 2845,
-      "verdicts": [
-        {
-          "claim": "Szwecja zaplanowała wysłanie do Polski systemów Patriot na wschodnią granicę w ramach misji NATO.",
-          "verdict": "TRUE",
-          "evidence_summary": "Szwecja ogłosiła wysłanie systemów obrony powietrznej Patriot oraz około 100 żołnierzy do Polski w ramach misji NATO. Misja rozpocznie się 1 grudnia 2026 roku i potrwa siedem miesięcy. Celem jest ochrona węzła logistycznego NATO na lotnisku w Rzeszowie-Jasionce, kluczowego dla transportu pomocy dla Ukrainy."
-        }
-      ]
-    },
-    "techniques": [],
-    "verdicts_summary": {
-      "TRUE": 6,
-      "UNVERIFIABLE": 2
-    },
-    "total_views": 26212,
-    "total_rts": 152,
-    "community_notes_count": 0,
     "rank": 52
   },
   {
@@ -2043,9 +1939,8 @@
     "sub_scores": {
       "falsehood": 0.0,
       "technique": 0.0,
-      "reach": 1.4,
       "repeat": 0.0,
-      "community_notes": 0.0
+      "reach": 1.4
     },
     "total_posts": 3,
     "flagged_posts": 0,
@@ -2073,7 +1968,6 @@
     },
     "total_views": 5128,
     "total_rts": 109,
-    "community_notes_count": 0,
     "rank": 53
   }
 ]

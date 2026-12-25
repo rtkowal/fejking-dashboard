@@ -18,19 +18,17 @@ export default function StatsCards() {
       ? profiles.reduce((s, p) => s + p.score, 0) / profiles.length
       : 0;
     const totalViews = profiles.reduce((s, p) => s + p.total_views, 0);
-    const totalCN = profiles.reduce((s, p) => s + p.community_notes_count, 0);
 
     return [
       { label: 'Analizowane profile', value: String(totalProfiles), sub: `${totalPosts} postów` },
       { label: 'Oflagowane posty', value: String(totalFlagged), sub: `${totalPosts > 0 ? ((totalFlagged / totalPosts) * 100).toFixed(0) : 0}% wszystkich` },
       { label: 'Średni score', value: avgScore.toFixed(1), sub: 'skala 0–100' },
-      { label: 'Suma wyświetleń', value: totalViews >= 1_000_000 ? `${(totalViews / 1_000_000).toFixed(1)}M` : `${(totalViews / 1_000).toFixed(0)}K`, sub: 'oflagowanych postów' },
-      { label: 'Community Notes', value: String(totalCN), sub: 'na platformie 𝕏' },
+      { label: 'Suma wyświetleń', value: totalViews >= 1_000_000 ? `${(totalViews / 1_000_000).toFixed(1)}M` : `${(totalViews / 1_000).toFixed(0)}K`, sub: 'przeanalizowanych postów' },
     ];
   }, [profiles]);
 
   return (
-    <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+    <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
       {stats.map((s) => (
         <div key={s.label} className="bg-white rounded-lg border border-slate-200 p-4">
           <p className="text-xs text-slate-500 mb-1">{s.label}</p>
