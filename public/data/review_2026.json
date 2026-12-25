@@ -1360,7 +1360,7 @@
   "Zrzuty ekranu zrobiliśmy 25 grudnia 2026 roku. Część z nich pokazuje wpis z fałszywą lub wprowadzającą w błąd informacją, ale nie zawsze jest to pierwszy taki wpis. Pozostałe pokazują sprostowanie, np. gdy oryginału nie dało się otworzyć, zamieściła go osoba prywatna albo było na nim widać dziecko."
  ],
  "names_title": "Komu najczęściej prostowano informacje",
- "names_intro": "Lista obejmuje 23 osoby i organizacje, których fałszywe lub wprowadzające w błąd (dez)informacje najczęściej prostowano w 2026 roku. O kolejności decyduje liczba sprostowań, które od 1 stycznia do 24 grudnia 2026 roku opublikowały na platformie X Demagog, Konkret24, FakeNews.pl i Sprawdzam to.",
+ "names_intro": "Lista obejmuje 23 osoby i organizacje, których fałszywe lub wprowadzające w błąd informacje najczęściej prostowano w 2026 roku. O kolejności decyduje liczba sprostowań, które od 1 stycznia do 24 grudnia 2026 roku opublikowały na platformie X Demagog, Konkret24, FakeNews.pl i Sprawdzam to.",
  "names_limits": "Liczba sprostowań zależy też od tego, kogo redakcje sprawdzały i jak dużo ktoś publikuje. Jeśli podobną wypowiedź sprostowano dwa razy, liczymy oba sprostowania. Lista nie mówi nic o zamiarach tych osób. Pominęliśmy wypowiedzi uznane za prawdziwe lub częściowo prawdziwe oraz wpisy, w których ktoś był tylko wspomniany. Serwis Sprawdzam to prowadzi Telewizja Polska.",
  "names_note": "Pod każdą nazwą są streszczenia informacji, które sprostowano, a nie cytaty. Dokładne słowa i ocenę znajdziesz we wpisie, do którego prowadzi link.",
  "names": [
@@ -1417,7 +1417,7 @@
     {
      "by": "Demagog",
      "url": "https://x.com/DemagogPL/status/2051678308849332446",
-     "text": "Według Włodzimierza Skalika z zapowiedzi Wołodymyra Zełenskiego o eksporcie nadwyżki uzbrojenia wynika, że Ukraina sprzedaje Europejczykom broń uzyskaną za pieniądze Europejczyków."
+     "text": "Z zapowiedzi Wołodymyra Zełenskiego o eksporcie nadwyżki uzbrojenia wynika, że Ukraina sprzedaje Europejczykom broń uzyskaną za pieniądze Europejczyków."
     },
     {
      "by": "Demagog",
@@ -1564,7 +1564,7 @@
     {
      "by": "Sprawdzam to",
      "url": "https://x.com/sprawdzamto_pl/status/2100208089731616827",
-     "text": "Dariusz Matecki z PiS twierdzi, że skoro w polskiej ziemi nie brakuje węgla, to da się go tanio wydobyć i opłacalnie sprzedać, a miliardowe straty krajowego górnictwa wynikają z polityki klimatycznej Brukseli."
+     "text": "Skoro w polskiej ziemi nie brakuje węgla, to da się go tanio wydobyć i opłacalnie sprzedać, a miliardowe straty krajowego górnictwa wynikają z polityki klimatycznej Brukseli."
     },
     {
      "by": "Demagog",
@@ -1728,7 +1728,7 @@
     {
      "by": "Konkret24",
      "url": "https://x.com/konkret24/status/2053481885750177800",
-     "text": "Konrad Berkowicz sugerował, że Warszawa uczciła podpisanie umowy SAFE, wyświetlając europejską symbolikę na Pałacu Kultury i Nauki."
+     "text": "Warszawa uczciła podpisanie umowy SAFE, wyświetlając europejską symbolikę na Pałacu Kultury i Nauki."
     },
     {
      "by": "Demagog",
@@ -1748,7 +1748,7 @@
     {
      "by": "Sprawdzam to",
      "url": "https://x.com/sprawdzamto_pl/status/2128897131587195023",
-     "text": "Poseł Konfederacji Konrad Berkowicz zasugerował, że młoda kobieta zmarła w związku z gołoledzią i że winę za to ponoszą służby."
+     "text": "Sugestia, że młoda kobieta zmarła w związku z gołoledzią i że winę za to ponoszą służby."
     },
     {
      "by": "Demagog",
@@ -1790,7 +1790,7 @@
     {
      "by": "Sprawdzam to",
      "url": "https://x.com/sprawdzamto_pl/status/2064665949609832668",
-     "text": "Michał Woś napisał, że sztab Mai Chwalińskiej nie otrzymał wsparcia od państwa, pomijając, że wnioski zawodniczki odrzucano za kadencji Kamila Bortniczuka ze względu na brak rokowań."
+     "text": "Sztab Mai Chwalińskiej nie otrzymał wsparcia od państwa."
     },
     {
      "by": "Sprawdzam to",
@@ -1842,7 +1842,7 @@
     {
      "by": "Konkret24",
      "url": "https://x.com/konkret24/status/2021201522999296137",
-     "text": "Krzysztof Bosak twierdzi, że już tak zwana Pizzagate, a nie dopiero afera Jeffreya Epsteina, ujawniła pedofilskie praktyki na szczytach elit w USA."
+     "text": "Już tak zwana Pizzagate, a nie dopiero afera Jeffreya Epsteina, ujawniła pedofilskie praktyki na szczytach elit w USA."
     },
     {
      "by": "Demagog",
@@ -1862,7 +1862,7 @@
     {
      "by": "Sprawdzam to",
      "url": "https://x.com/sprawdzamto_pl/status/2064271284515819544",
-     "text": "Krzysztof Bosak stwierdził, że w Krakowie jest o jeden meczet za dużo, a obecność meczetów w tym mieście to narastający problem lokalny."
+     "text": "W Krakowie jest o jeden meczet za dużo, a obecność meczetów w tym mieście to narastający problem lokalny."
     },
     {
      "by": "Sprawdzam to",
@@ -1877,7 +1877,7 @@
     {
      "by": "Sprawdzam to",
      "url": "https://x.com/sprawdzamto_pl/status/2075626106582077874",
-     "text": "Krzysztof Bosak twierdzi, że za rakiety Patriot Ukraińcy dziękują Niemcom, a nie Polsce."
+     "text": "Za rakiety Patriot Ukraińcy dziękują Niemcom, a nie Polsce."
     },
     {
      "by": "Sprawdzam to",
@@ -1914,7 +1914,7 @@
     {
      "by": "Demagog",
      "url": "https://x.com/DemagogPL/status/2073044091877875937",
-     "text": "Ewa Zajączkowska-Hernik twierdzi, że jeśli matka jest całkowicie zdrowa, a dziecko rodzi się naturalnie, nie ma wskazań do zakraplania noworodkowi oczu, bo robi się to tylko przy rzeczywistej chorobie zakaźnej, a lekarze nie informują matek, że zabieg nie jest konieczny, choć potem dzieciom ropieją oczy i mają problemy ze wzrokiem."
+     "text": "Jeśli matka jest całkowicie zdrowa, a dziecko rodzi się naturalnie, nie ma wskazań do zakraplania noworodkowi oczu, bo robi się to tylko przy rzeczywistej chorobie zakaźnej, a lekarze nie informują matek, że zabieg nie jest konieczny, choć potem dzieciom ropieją oczy i mają problemy ze wzrokiem."
     },
     {
      "by": "Konkret24",
@@ -2085,7 +2085,7 @@
     {
      "by": "Sprawdzam to",
      "url": "https://x.com/sprawdzamto_pl/status/2077709832518549834",
-     "text": "Przemysław Czarnek twierdzi, że Bruksela sprzyja Moskwie, a Europa wraca do zakupów surowców energetycznych od Rosji."
+     "text": "Bruksela sprzyja Moskwie, a Europa wraca do zakupów surowców energetycznych od Rosji."
     },
     {
      "by": "Demagog",
@@ -2102,7 +2102,7 @@
     {
      "by": "Demagog",
      "url": "https://x.com/DemagogPL/status/2056751743925653914",
-     "text": "Sławomir Mentzen stwierdził, że utrzymanie Ukraińców w poprawczakach kosztuje Polskę 1,2 mld zł rocznie."
+     "text": "Utrzymanie Ukraińców w poprawczakach kosztuje Polskę 1,2 mld zł rocznie."
     },
     {
      "by": "Sprawdzam to",
@@ -2112,7 +2112,7 @@
     {
      "by": "Sprawdzam to",
      "url": "https://x.com/sprawdzamto_pl/status/2063999501078315500",
-     "text": "Sławomir Mentzen twierdził, że Polska jest bardziej rozrzutna niż Skandynawia, porównując wydatki Polski i państw skandynawskich bez uwzględnienia różnic w liczbie ludności."
+     "text": "Polska jest bardziej rozrzutna niż Skandynawia."
     },
     {
      "by": "Sprawdzam to",
@@ -2127,12 +2127,12 @@
     {
      "by": "Konkret24",
      "url": "https://x.com/konkret24/status/2099883779384827907",
-     "text": "Sławomir Mentzen twierdzi, że lewicowa opozycja w Szwecji zawdzięcza sukces wyborczy imigrantom, a dowodem ma być ulotka w języku arabskim będąca „instrukcją głosowania”, którą dostawali obcokrajowcy."
+     "text": "Lewicowa opozycja w Szwecji zawdzięcza sukces wyborczy imigrantom, a dowodem ma być ulotka w języku arabskim będąca „instrukcją głosowania”, którą dostawali obcokrajowcy."
     },
     {
      "by": "Sprawdzam to",
      "url": "https://x.com/sprawdzamto_pl/status/2105719400745640032",
-     "text": "Sławomir Mentzen, podając liczbę 150 nowo przyjętych do służby w policji osób i pokazując zdjęcia samych policjantek, zasugerował, że nowo przyjęci funkcjonariusze to same kobiety."
+     "text": "Sugestia, że wśród 150 osób nowo przyjętych do służby w policji są same kobiety."
     },
     {
      "by": "Demagog",
@@ -2184,7 +2184,7 @@
     {
      "by": "Demagog",
      "url": "https://x.com/DemagogPL/status/2128441313871671512",
-     "text": "Karol Nawrocki stwierdził, że ustawa o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży uchyla wymóg przeprowadzenia aborcji w szpitalu i otwiera możliwość wykonania jej w dowolnym miejscu, co stanowi bezpośrednie zagrożenie dla życia i zdrowia kobiety."
+     "text": "Ustawa o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży uchyla wymóg przeprowadzenia aborcji w szpitalu i otwiera możliwość wykonania jej w dowolnym miejscu, co stanowi bezpośrednie zagrożenie dla życia i zdrowia kobiety."
     }
    ]
   },
@@ -2201,7 +2201,7 @@
     {
      "by": "Demagog",
      "url": "https://x.com/DemagogPL/status/2026620140498944430",
-     "text": "Wojciech Cejrowski twierdzi, że szczepionki obniżają odporność organizmu na następne choroby."
+     "text": "Szczepionki obniżają odporność organizmu na następne choroby."
     },
     {
      "by": "Demagog",
@@ -2211,7 +2211,7 @@
     {
      "by": "Sprawdzam to",
      "url": "https://x.com/sprawdzamto_pl/status/2060375618273898621",
-     "text": "Wojciech Cejrowski twierdził, że w ramach programu in vitro masowo „niszczy się” dzieci na różnych etapach procedury, a „dzieci” trafiają do kanalizacji."
+     "text": "W ramach programu in vitro masowo „niszczy się” dzieci na różnych etapach procedury, a „dzieci” trafiają do kanalizacji."
     },
     {
      "by": "Sprawdzam to",
@@ -2322,7 +2322,7 @@
     {
      "by": "Demagog",
      "url": "https://x.com/DemagogPL/status/2008203783176638530",
-     "text": "Adam Szłapka stwierdził, że spadek inflacji z 16,6 proc. w grudniu 2022 roku do 2,4 proc. w grudniu 2025 roku jest zasługą rządzenia obecnego rządu."
+     "text": "Spadek inflacji z 16,6 proc. w grudniu 2022 roku do 2,4 proc. w grudniu 2025 roku jest zasługą obecnego rządu."
     },
     {
      "by": "Demagog",
@@ -2332,12 +2332,12 @@
     {
      "by": "Demagog",
      "url": "https://x.com/DemagogPL/status/2037178007505252771",
-     "text": "Adam Szłapka napisał, że umowa offsetowa dla śmigłowców Apache podpisana w marcu 2026 roku jest pierwszą taką umową."
+     "text": "Umowa offsetowa dla śmigłowców Apache podpisana w marcu 2026 roku jest pierwszą taką umową."
     },
     {
      "by": "Demagog",
      "url": "https://x.com/DemagogPL/status/2049141466354618667",
-     "text": "Adam Szłapka stwierdził, że według danych, które posiada, kolejki w systemie ochrony zdrowia są krótsze niż za czasów rządów Prawa i Sprawiedliwości."
+     "text": "Kolejki w systemie ochrony zdrowia są krótsze niż za czasów rządów Prawa i Sprawiedliwości."
     },
     {
      "by": "Demagog",
@@ -2369,7 +2369,7 @@
     {
      "by": "Konkret24",
      "url": "https://x.com/konkret24/status/2098399329237032993",
-     "text": "Patryk Jaki twierdzi, że w drugim co do wielkości mieście Wielkiej Brytanii lokalne władze zakazały mieszkańcom wywieszania flag i chrześcijańskich symboli, a odpowiadają za to wyznawcy islamu."
+     "text": "W drugim co do wielkości mieście Wielkiej Brytanii lokalne władze zakazały mieszkańcom wywieszania flag i chrześcijańskich symboli, a odpowiadają za to wyznawcy islamu."
     },
     {
      "by": "Demagog",
@@ -2379,7 +2379,7 @@
     {
      "by": "Sprawdzam to",
      "url": "https://x.com/sprawdzamto_pl/status/2134000747599868269",
-     "text": "Patryk Jaki w komentarzu o nowych banknotach euro, które mają wejść do obiegu w 2030 roku, błędnie wskazał, jakie budynki są na nich widoczne, i nie wspomniał o konsultacjach społecznych w sprawie ich wzorów."
+     "text": "Komentarz o nowych banknotach euro, w którym pomylono widoczne na nich budynki i pominięto konsultacje społeczne w sprawie ich wzorów."
     }
    ]
   },
@@ -2455,12 +2455,12 @@
     {
      "by": "Konkret24",
      "url": "https://x.com/konkret24/status/2012141323990847992",
-     "text": "Mateusz Morawiecki twierdzi, że w czasach rządów Donalda Tuska luka VAT znowu rośnie."
+     "text": "W czasach rządów Donalda Tuska luka VAT znowu rośnie."
     },
     {
      "by": "Sprawdzam to",
      "url": "https://x.com/sprawdzamto_pl/status/2060352964200722548",
-     "text": "Mateusz Morawiecki przedstawia wzrost zadłużenia samorządów przed 2015 rokiem jako dowód złego zarządzania."
+     "text": "Wzrost zadłużenia samorządów przed 2015 rokiem to dowód złego zarządzania."
     },
     {
      "by": "Demagog",
@@ -2534,7 +2534,7 @@
     {
      "by": "Sprawdzam to",
      "url": "https://x.com/sprawdzamto_pl/status/2108135328426979404",
-     "text": "Jacek Wilk twierdzi, że nowe dane dotyczące amerykańskiej młodzieży dowodzą, że mija „moda na LGBT”."
+     "text": "Nowe dane dotyczące amerykańskiej młodzieży dowodzą, że mija „moda na LGBT”."
     },
     {
      "by": "Demagog",
